@@ -1,0 +1,380 @@
+[
+ {
+  "id": "mj-240",
+  "erro_mm": 0.00015,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "curva-270",
+  "erro_mm": 0.0,
+  "faces": 5292,
+  "partes": 5
+ },
+ {
+  "id": "mj-220",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mc-95",
+  "erro_mm": 0.0,
+  "faces": 1724,
+  "partes": 1
+ },
+ {
+  "id": "ml-42",
+  "erro_mm": 0.0,
+  "faces": 1724,
+  "partes": 1
+ },
+ {
+  "id": "ap-160",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "ba-180",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mc-130",
+  "erro_mm": 0.0,
+  "faces": 3416,
+  "partes": 2
+ },
+ {
+  "id": "mj-300",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-180",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "ap-200",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "curva-320",
+  "erro_mm": 0.0,
+  "faces": 5292,
+  "partes": 5
+ },
+ {
+  "id": "ba-150",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mc-110",
+  "erro_mm": 0.0,
+  "faces": 3852,
+  "partes": 2
+ },
+ {
+  "id": "mc-145",
+  "erro_mm": 0.0,
+  "faces": 4220,
+  "partes": 2
+ },
+ {
+  "id": "mc-120",
+  "erro_mm": 8e-05,
+  "faces": 3416,
+  "partes": 2
+ },
+ {
+  "id": "mc-140",
+  "erro_mm": 0.0,
+  "faces": 3852,
+  "partes": 2
+ },
+ {
+  "id": "mc-85",
+  "erro_mm": 0.0,
+  "faces": 1984,
+  "partes": 1
+ },
+ {
+  "id": "ap-140",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "ap-170",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "ap-180",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "ap-210",
+  "erro_mm": 0.00015,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "ap-120",
+  "erro_mm": 8e-05,
+  "faces": 4700,
+  "partes": 9
+ },
+ {
+  "id": "mj-340",
+  "erro_mm": 0.0,
+  "faces": 7960,
+  "partes": 10
+ },
+ {
+  "id": "mj-360",
+  "erro_mm": 0.0,
+  "faces": 7960,
+  "partes": 10
+ },
+ {
+  "id": "mj-200",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-210",
+  "erro_mm": 0.00015,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-230",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-250",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-260",
+  "erro_mm": 8e-05,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-270",
+  "erro_mm": 8e-05,
+  "faces": 5068,
+  "partes": 9
+ },
+ {
+  "id": "mj-280",
+  "erro_mm": 8e-05,
+  "faces": 5068,
+  "partes": 9
+ },
+ {
+  "id": "mj-290",
+  "erro_mm": 0.0,
+  "faces": 5200,
+  "partes": 9
+ },
+ {
+  "id": "mj-310",
+  "erro_mm": 0.0,
+  "faces": 5536,
+  "partes": 9
+ },
+ {
+  "id": "mj-320",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-190",
+  "erro_mm": 0.0,
+  "faces": 4732,
+  "partes": 9
+ },
+ {
+  "id": "mj-245",
+  "erro_mm": 0.0,
+  "faces": 5068,
+  "partes": 9
+ },
+ {
+  "id": "mj-275",
+  "erro_mm": 8e-05,
+  "faces": 5536,
+  "partes": 9
+ },
+ {
+  "id": "ap-175",
+  "erro_mm": 0.0,
+  "faces": 1692,
+  "partes": 9
+ },
+ {
+  "id": "tora-40",
+  "erro_mm": 0.0,
+  "faces": 1336,
+  "partes": 2
+ },
+ {
+  "id": "ponte-275",
+  "erro_mm": 0.0,
+  "faces": 228,
+  "partes": 3
+ },
+ {
+  "id": "semente-29",
+  "erro_mm": 0.0,
+  "faces": 6040,
+  "partes": 2
+ },
+ {
+  "id": "semente-43",
+  "erro_mm": 0.0,
+  "faces": 6040,
+  "partes": 2
+ },
+ {
+  "id": "semente-49",
+  "erro_mm": 2e-05,
+  "faces": 6040,
+  "partes": 2
+ },
+ {
+  "id": "disco-180",
+  "erro_mm": 0.0,
+  "faces": 1784,
+  "partes": 2
+ },
+ {
+  "id": "disco-160",
+  "erro_mm": 0.0,
+  "faces": 1784,
+  "partes": 2
+ },
+ {
+  "id": "fatia-130",
+  "erro_mm": 0.0,
+  "faces": 1784,
+  "partes": 2
+ },
+ {
+  "id": "fatia-122",
+  "erro_mm": 8e-05,
+  "faces": 1784,
+  "partes": 2
+ },
+ {
+  "id": "triangulo-175",
+  "erro_mm": 0.0,
+  "faces": 1120,
+  "partes": 4
+ },
+ {
+  "id": "gota-70",
+  "erro_mm": 2e-05,
+  "faces": 1480,
+  "partes": 10
+ },
+ {
+  "id": "grao-70",
+  "erro_mm": 0.0,
+  "faces": 1480,
+  "partes": 10
+ },
+ {
+  "id": "prancha-80",
+  "erro_mm": 0.0,
+  "faces": 1580,
+  "partes": 9
+ },
+ {
+  "id": "amplo-145",
+  "erro_mm": 0.0,
+  "faces": 1580,
+  "partes": 9
+ },
+ {
+  "id": "amplo-280",
+  "erro_mm": 0.0,
+  "faces": 1580,
+  "partes": 9
+ },
+ {
+  "id": "fatia-44",
+  "erro_mm": 0.0,
+  "faces": 1480,
+  "partes": 10
+ },
+ {
+  "id": "trevo-125",
+  "erro_mm": 0.0,
+  "faces": 968,
+  "partes": 2
+ },
+ {
+  "id": "natural-120",
+  "erro_mm": 8e-05,
+  "faces": 1580,
+  "partes": 9
+ },
+ {
+  "id": "dobra-445",
+  "erro_mm": 0.00031,
+  "faces": 820,
+  "partes": 9
+ },
+ {
+  "id": "degrau-355",
+  "erro_mm": 0.0,
+  "faces": 912,
+  "partes": 12
+ },
+ {
+  "id": "arco-120",
+  "erro_mm": 8e-05,
+  "faces": 592,
+  "partes": 2
+ },
+ {
+  "id": "poltrona-61",
+  "erro_mm": 0.0,
+  "faces": 456,
+  "partes": 6
+ },
+ {
+  "id": "poltrona-75",
+  "erro_mm": 0.0,
+  "faces": 304,
+  "partes": 4
+ },
+ {
+  "id": "canto-300",
+  "erro_mm": 0.0,
+  "faces": 684,
+  "partes": 9
+ }
+]

@@ -43,7 +43,7 @@ Os blocos usam milímetros e a entidade IfcFurniture. Use-os para conferir arran
 
 ## Para usar no SketchUp
 
-O [conversor Ruby para SketchUp Desktop](sketchup/README.md) foi preparado para as 39 referências. A geometria das fontes passou pela conferência local. A gravação e a reabertura dos componentes ainda precisam de teste no aplicativo. Este conversor experimental não está homologado e não inclui arquivos SKP prontos. As malhas do pacote e as saídas têm [condições específicas de uso](sketchup/RIGHTS.md).
+[Baixe os 63 componentes SKP com textura](https://github.com/lmchenrique/arbo-modelos-3d/releases/download/v1.4.0/arboreal-skp-63.zip) ou [importe os modelos em COLLADA](https://github.com/lmchenrique/arbo-modelos-3d/releases/download/v1.4.0/arboreal-dae-63.zip). Os 39 padrões da fábrica e os 24 estudos de contorno foram reabertos no SketchUp Pro 2021 para Mac sem acesso às imagens de origem. O [guia](intercambio/README.md) explica as unidades e a conferência. O [conversor Ruby anterior](sketchup/README.md) continua experimental. O SKP pronto dispensa scripts.
 
 ## Escolha uma referência
 
@@ -134,7 +134,7 @@ Em um projeto real, desconte a área ocupada pelas cadeiras em uso e o espaço n
 
 ## English
 
-The [experimental SketchUp Desktop converter](sketchup/README.md) targets the same 39 references. Source geometry was checked locally. Saving and reopening components in SketchUp remain untested. No SKP files are included. See the [terms for the packaged meshes and outputs](sketchup/RIGHTS.md).
+[Download 63 textured SKP components](https://github.com/lmchenrique/arbo-modelos-3d/releases/download/v1.4.0/arboreal-skp-63.zip) or [63 COLLADA files with textures](https://github.com/lmchenrique/arbo-modelos-3d/releases/download/v1.4.0/arboreal-dae-63.zip). All SKP components were reopened in SketchUp Pro 2021 for Mac after separating them from the source images. See the [import guide](intercambio/README.md) and [catalogue](intercambio/catalogo.json) for dimensions, attribution and links. No Ruby scripts are required.
 
 [IFC4 for BIM](bim/README.md) includes 39 reference objects in millimetres and a reproducible converter. Verify the scale in your application before placing an item. Credit ArboREAL. The files do not grant manufacturing rights.
 
