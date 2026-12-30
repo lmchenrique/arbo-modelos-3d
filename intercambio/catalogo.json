@@ -1,0 +1,1084 @@
+{
+ "versao": 1,
+ "sketchup": "21.1.331",
+ "unidade_dae": "m",
+ "ordem": [
+  "comprimento",
+  "largura",
+  "altura"
+ ],
+ "licenca": "https://github.com/lmchenrique/arbo-modelos-3d/blob/main/RIGHTS.md",
+ "itens": [
+  {
+   "id": "mj-240",
+   "nome": "Mesa de jantar Arboreal de madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/mj-240/",
+   "credito": "ArboREAL, mj-240, https://www.arboreal.com.br/modelos/mj-240/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    240,
+    100,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-240.skp",
+   "sha256_skp": "6ed949812fc22d31bbeaa4f1385690e958f66db2cca91437f1afc5af4c549b14",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-240.zip",
+   "sha256_dae_zip": "1cda8bccf3bec64c58edb6321cee3e030a01ae49dc2787831b2cf791b074f877"
+  },
+  {
+   "id": "curva-270",
+   "nome": "Mesa Curva Arboreal de madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/curva-270/",
+   "credito": "ArboREAL, curva-270, https://www.arboreal.com.br/modelos/curva-270/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    270,
+    104,
+    77
+   ],
+   "faces": 5292,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/curva-270.skp",
+   "sha256_skp": "16368e988669ccd8790a5d65e3664f275a686a54e0a578195997b9761b95d957",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/curva-270.zip",
+   "sha256_dae_zip": "fba3f8c5952978e2377e8b7e7e31b2df8b8427d8c2d722f7ff56547e12e6d1c7"
+  },
+  {
+   "id": "mj-220",
+   "nome": "Mesa de jantar reta Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/mj-220/",
+   "credito": "ArboREAL, mj-220, https://www.arboreal.com.br/modelos/mj-220/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    220,
+    90,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-220.skp",
+   "sha256_skp": "4218edc6cfca855bbd1bdb8c9f1f04ca37a8ee3e7ed1602d2720e2cefb4d96f3",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-220.zip",
+   "sha256_dae_zip": "17f4784b8e1722cde6825b4b78fdab64be4f89129cc543240b9da4becacf91e4"
+  },
+  {
+   "id": "mc-95",
+   "nome": "Mesa de centro Arboreal em tora",
+   "url": "https://www.arboreal.com.br/modelos/mc-95/",
+   "credito": "ArboREAL, mc-95, https://www.arboreal.com.br/modelos/mc-95/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    95,
+    86,
+    32
+   ],
+   "faces": 1724,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mc-95.skp",
+   "sha256_skp": "5efa3e594b82ea16204cc7def9f1bcf02672ef8a585268e6eda42444377cf1e1",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mc-95.zip",
+   "sha256_dae_zip": "43a7ee3c8fa35c4f226f8bf4cb5d670b1ee83c0c2994b301d1278139bcfda219"
+  },
+  {
+   "id": "ml-42",
+   "nome": "Mesa lateral Arboreal em tora",
+   "url": "https://www.arboreal.com.br/modelos/ml-42/",
+   "credito": "ArboREAL, ml-42, https://www.arboreal.com.br/modelos/ml-42/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    42,
+    42,
+    49
+   ],
+   "faces": 1724,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ml-42.skp",
+   "sha256_skp": "7bf3423d9cbb18487c15abc8b9694ed208671e875986d990d610938d985d2941",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ml-42.zip",
+   "sha256_dae_zip": "33ec36fd2d7d3c87282107dc78b21c800ae97687e3c3701e818ffed4cd96e3fe"
+  },
+  {
+   "id": "ap-160",
+   "nome": "Aparador Arboreal de madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/ap-160/",
+   "credito": "ArboREAL, ap-160, https://www.arboreal.com.br/modelos/ap-160/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    160,
+    43,
+    84
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-160.skp",
+   "sha256_skp": "3b7237e07925cdb95b53e50f792804e93750fa8bd0aa850907653ed07db30b60",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-160.zip",
+   "sha256_dae_zip": "a847a44763146b9b79d3596aa66d71138ac082d475297382d2673de6e6a0900e"
+  },
+  {
+   "id": "ba-180",
+   "nome": "Banco de madeira maciça Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/ba-180/",
+   "credito": "ArboREAL, ba-180, https://www.arboreal.com.br/modelos/ba-180/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    180,
+    40,
+    45
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ba-180.skp",
+   "sha256_skp": "32cf7ecfea3b8990563a3bb016b99e8d47a250dc783615377d8766e932139f88",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ba-180.zip",
+   "sha256_dae_zip": "fb344dedf85e8d706f0bda7959094ac72b255ff163cc9540434d5df4dd7e7af4"
+  },
+  {
+   "id": "mc-130",
+   "nome": "Mesa de centro Arboreal em bloco",
+   "url": "https://www.arboreal.com.br/modelos/mc-130/",
+   "credito": "ArboREAL, mc-130, https://www.arboreal.com.br/modelos/mc-130/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    130,
+    78,
+    34
+   ],
+   "faces": 3416,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mc-130.skp",
+   "sha256_skp": "ea9b8cdff3cee897aac84c2a8cc29303112517bffacf7fbc746a9a6a0978a44f",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mc-130.zip",
+   "sha256_dae_zip": "98f201eff7c937d28c09425ffe51c95ed7af10c028278945cb953c5d5d79f7b5"
+  },
+  {
+   "id": "mj-300",
+   "nome": "Mesa de jantar orgânica Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/mj-300/",
+   "credito": "ArboREAL, mj-300, https://www.arboreal.com.br/modelos/mj-300/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    300,
+    110,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-300.skp",
+   "sha256_skp": "cd6c77e443d6b089591a09ad4b246695c8873368d3aec22bd035be18f82ed1b6",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-300.zip",
+   "sha256_dae_zip": "1805d522ccce16264e30acb70e3d06e29b61ea20891ea19435b4a4df775abf76"
+  },
+  {
+   "id": "mj-180",
+   "nome": "Mesa de jantar Arboreal com uma borda reta",
+   "url": "https://www.arboreal.com.br/modelos/mj-180/",
+   "credito": "ArboREAL, mj-180, https://www.arboreal.com.br/modelos/mj-180/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    180,
+    88,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-180.skp",
+   "sha256_skp": "505b1e91f1cfc07ac87b8319eb779a7aaf0476c5f8920ca827bf1e9dcd6f062d",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-180.zip",
+   "sha256_dae_zip": "351ead87483c366c45b70fae820aa5c9f5d60a7b94d53ea225b9a8bbce05f23b"
+  },
+  {
+   "id": "ap-200",
+   "nome": "Aparador reto Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/ap-200/",
+   "credito": "ArboREAL, ap-200, https://www.arboreal.com.br/modelos/ap-200/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    200,
+    45,
+    85
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-200.skp",
+   "sha256_skp": "a90e48f08d9034e755d56dbf2129ae1b68e8fb120cbbfe8bf08acf8064eafb04",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-200.zip",
+   "sha256_dae_zip": "fe0febe0db0992a451eff5a4eae77dad0d64d8376423e221faecd729be24db88"
+  },
+  {
+   "id": "curva-320",
+   "nome": "Mesa de jantar Curva Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/curva-320/",
+   "credito": "ArboREAL, curva-320, https://www.arboreal.com.br/modelos/curva-320/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    320,
+    115,
+    77
+   ],
+   "faces": 5292,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/curva-320.skp",
+   "sha256_skp": "dd1bb5e351be594e382bcc87f75b3e6e5ace14514beed89a6337fc06c4dedf41",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/curva-320.zip",
+   "sha256_dae_zip": "7e78e78b28a5279b033000d9adfe00864064fb514700895efd2db1d90c04a4a4"
+  },
+  {
+   "id": "ba-150",
+   "nome": "Banco reto Arboreal sem brancal",
+   "url": "https://www.arboreal.com.br/modelos/ba-150/",
+   "credito": "ArboREAL, ba-150, https://www.arboreal.com.br/modelos/ba-150/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    150,
+    36,
+    45
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ba-150.skp",
+   "sha256_skp": "67ce6bb0b886d5aaa2ee86ec05938ec0425d83a602f0848017e5ef0adda82558",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ba-150.zip",
+   "sha256_dae_zip": "f4b416ddbb377fdb64cb5f077811d8ced4c989324d947a75b91d80731e415f68"
+  },
+  {
+   "id": "mc-110",
+   "nome": "Mesa de centro Arboreal com oco natural",
+   "url": "https://www.arboreal.com.br/modelos/mc-110/",
+   "credito": "ArboREAL, mc-110, https://www.arboreal.com.br/modelos/mc-110/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    110,
+    73,
+    33
+   ],
+   "faces": 3852,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mc-110.skp",
+   "sha256_skp": "c82a260f298f74846e9084754478652f38925e5ea6ed0dcea674fbf6a6fc36d2",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mc-110.zip",
+   "sha256_dae_zip": "28382d519db943981b679cef1e977b50540a6bc0532d383795ec39c8761959e0"
+  },
+  {
+   "id": "mc-145",
+   "nome": "Mesa de centro Arboreal com fenda e oco",
+   "url": "https://www.arboreal.com.br/modelos/mc-145/",
+   "credito": "ArboREAL, mc-145, https://www.arboreal.com.br/modelos/mc-145/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    145,
+    78,
+    36
+   ],
+   "faces": 4220,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mc-145.skp",
+   "sha256_skp": "89011a59412578d834e83f9b16f52fc0b9a40f7f703d7e8c3a1d6a86fefdeed2",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mc-145.zip",
+   "sha256_dae_zip": "1c939c44136d235c574ad20e5aa4f1e48ec2d810a4b76983f34ca6289f557353"
+  },
+  {
+   "id": "mc-120",
+   "nome": "Mesa de centro reta Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/mc-120/",
+   "credito": "ArboREAL, mc-120, https://www.arboreal.com.br/modelos/mc-120/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    120,
+    65,
+    35
+   ],
+   "faces": 3416,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mc-120.skp",
+   "sha256_skp": "073708f70e89e69c0c28a9049de9ee820fb9dc95f8621bccfa03910c048e4434",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mc-120.zip",
+   "sha256_dae_zip": "711d8e8af60da403e8225cdbed1cdce1274967f27a4b9ccca3358ba9d8c11061"
+  },
+  {
+   "id": "mc-140",
+   "nome": "Mesa de centro Arboreal sem brancal com oco",
+   "url": "https://www.arboreal.com.br/modelos/mc-140/",
+   "credito": "ArboREAL, mc-140, https://www.arboreal.com.br/modelos/mc-140/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    140,
+    75,
+    34
+   ],
+   "faces": 3852,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mc-140.skp",
+   "sha256_skp": "b0045f9ea3e9d2eacad70ff8107d51830057e4e951eefd112b37457f881051e1",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mc-140.zip",
+   "sha256_dae_zip": "5cbc589249da442f9b35b3dd08e894a74a149cb19083c97c56e0bd76c7129593"
+  },
+  {
+   "id": "mc-85",
+   "nome": "Mesa de centro em tora oca Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/mc-85/",
+   "credito": "ArboREAL, mc-85, https://www.arboreal.com.br/modelos/mc-85/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    85,
+    80,
+    34
+   ],
+   "faces": 1984,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mc-85.skp",
+   "sha256_skp": "71e76587b586fb46445a299813e6711b91c251dbb61e202886ab029cdc311996",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mc-85.zip",
+   "sha256_dae_zip": "2592bda406f84345bd26d94cd1cd6e157d109ae6f34990fd51932180cee0930a"
+  },
+  {
+   "id": "ap-140",
+   "nome": "Aparador reto Arboreal com brancal",
+   "url": "https://www.arboreal.com.br/modelos/ap-140/",
+   "credito": "ArboREAL, ap-140, https://www.arboreal.com.br/modelos/ap-140/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    140,
+    40,
+    83
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-140.skp",
+   "sha256_skp": "d95dd2fe7eaadcacb5a90817d2bc5043faf22e10dc9576c845a78281a166f57f",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-140.zip",
+   "sha256_dae_zip": "2180ed113d36270f308691967b0cb9902b964f8ee41dc8fb6d5079d745e25a43"
+  },
+  {
+   "id": "ap-170",
+   "nome": "Aparador orgânico Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/ap-170/",
+   "credito": "ArboREAL, ap-170, https://www.arboreal.com.br/modelos/ap-170/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    170,
+    43,
+    86
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-170.skp",
+   "sha256_skp": "d43c8660850f2419bfe20d8767d40be9f2ce5f3bae38f546e3160d2e9ad97b66",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-170.zip",
+   "sha256_dae_zip": "6fbbba0ae4665e80769ecf4ed774b9168d037b4e4fa30b0d6819f263ea46cfed"
+  },
+  {
+   "id": "ap-180",
+   "nome": "Aparador Arboreal com casca para cima",
+   "url": "https://www.arboreal.com.br/modelos/ap-180/",
+   "credito": "ArboREAL, ap-180, https://www.arboreal.com.br/modelos/ap-180/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    180,
+    45,
+    84
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-180.skp",
+   "sha256_skp": "e571b70c432060ecee1b9edb81a624a425fd44e06aaa7fab3b0bc83d9e941f07",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-180.zip",
+   "sha256_dae_zip": "c2acfbeafc037dc31bc2326369a93fd1c811ede8d00b20f5baa2298524509cef"
+  },
+  {
+   "id": "ap-210",
+   "nome": "Aparador Arboreal com casca para baixo",
+   "url": "https://www.arboreal.com.br/modelos/ap-210/",
+   "credito": "ArboREAL, ap-210, https://www.arboreal.com.br/modelos/ap-210/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    210,
+    48,
+    86
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-210.skp",
+   "sha256_skp": "8b1fd761e2ed6e1e6e2c4299eb12c1194305958a1e58a7b60cdd72c519494614",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-210.zip",
+   "sha256_dae_zip": "fa67db1e6489834288839d0a6131d01d0565dae7fd8097331386932f65f81f5e"
+  },
+  {
+   "id": "ap-120",
+   "nome": "Aparador Clean Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/ap-120/",
+   "credito": "ArboREAL, ap-120, https://www.arboreal.com.br/modelos/ap-120/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    120,
+    39,
+    82
+   ],
+   "faces": 4700,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-120.skp",
+   "sha256_skp": "e9bcfdada11150e1bc8954f0147c0721bc1bbd07614b3eed6afc15d8a151dac5",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-120.zip",
+   "sha256_dae_zip": "04004e2a31e9ebee43d76f2a05186a625190c0246afc1e897024da0311b440e6"
+  },
+  {
+   "id": "mj-340",
+   "nome": "Mesa de jantar Arboreal em duas pranchas",
+   "url": "https://www.arboreal.com.br/modelos/mj-340/",
+   "credito": "ArboREAL, mj-340, https://www.arboreal.com.br/modelos/mj-340/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    340,
+    124,
+    77
+   ],
+   "faces": 7960,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-340.skp",
+   "sha256_skp": "bdac3c39751dc343801722388ec74bbe5e0d2d4ce687f3f32c99bfc08c4f81ec",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-340.zip",
+   "sha256_dae_zip": "b807d9b342d09666d26b49988a7c3a120e9e4bcb2fc42001d17d46b636189960"
+  },
+  {
+   "id": "mj-360",
+   "nome": "Mesa Clean Arboreal em duas pranchas",
+   "url": "https://www.arboreal.com.br/modelos/mj-360/",
+   "credito": "ArboREAL, mj-360, https://www.arboreal.com.br/modelos/mj-360/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    360,
+    130,
+    77
+   ],
+   "faces": 7960,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-360.skp",
+   "sha256_skp": "d4ce4e18fe6f3ccbc02ffb6958c6f15ca43e00a26e3121099bf7ab81250d887a",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-360.zip",
+   "sha256_dae_zip": "e6d79e2ee6fa000d986b77b61ee8db8abf156e6758820eefdedbe1fa21b65a46"
+  },
+  {
+   "id": "mj-200",
+   "nome": "Mesa de jantar reta Arboreal com brancal",
+   "url": "https://www.arboreal.com.br/modelos/mj-200/",
+   "credito": "ArboREAL, mj-200, https://www.arboreal.com.br/modelos/mj-200/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    200,
+    95,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-200.skp",
+   "sha256_skp": "c752105004465d2b1338873d1c798301e12f726c91b79a129c91d3b7f2083447",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-200.zip",
+   "sha256_dae_zip": "ee63ef3cbdff65a1e04357636312cb4726ef994e31211ef468889cb9db906487"
+  },
+  {
+   "id": "mj-210",
+   "nome": "Mesa Arboreal com borda orgânica e reta",
+   "url": "https://www.arboreal.com.br/modelos/mj-210/",
+   "credito": "ArboREAL, mj-210, https://www.arboreal.com.br/modelos/mj-210/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    210,
+    96,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-210.skp",
+   "sha256_skp": "d35bebed69cad77d84d8f218072d4a04c18c7ef1365ed78eb789f341190e6bf7",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-210.zip",
+   "sha256_dae_zip": "46b9b5a30d15b4b3f3263d7d93ee569531981da8466715c80148a22825ee2e5f"
+  },
+  {
+   "id": "mj-230",
+   "nome": "Mesa Arboreal com uma borda de casca para cima",
+   "url": "https://www.arboreal.com.br/modelos/mj-230/",
+   "credito": "ArboREAL, mj-230, https://www.arboreal.com.br/modelos/mj-230/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    230,
+    98,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-230.skp",
+   "sha256_skp": "e3a49a9d46b6089234979e1400c072d3fa5dccca38ba0c315f5283819ded5610",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-230.zip",
+   "sha256_dae_zip": "d83d747871cebfa40488e130a4a2b219142baf7a463337eb7bb28b044b2decf8"
+  },
+  {
+   "id": "mj-250",
+   "nome": "Mesa de jantar chanfrada Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/mj-250/",
+   "credito": "ArboREAL, mj-250, https://www.arboreal.com.br/modelos/mj-250/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    250,
+    103,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-250.skp",
+   "sha256_skp": "1c0afd16dec3f9d714f5eb5a299272ff6e190a93ad2ce86a77271db4ee5ab02c",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-250.zip",
+   "sha256_dae_zip": "beb507aaa44a7e8b9efe40e5cdb01fbb274dbfa68db69e44e233cae1899d486a"
+  },
+  {
+   "id": "mj-260",
+   "nome": "Mesa Clean Arboreal de madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/mj-260/",
+   "credito": "ArboREAL, mj-260, https://www.arboreal.com.br/modelos/mj-260/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    260,
+    105,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-260.skp",
+   "sha256_skp": "d31f97b266710a135fd35ff7a1149846d6a8e084cc9a65cff7d6bb95f65c88ca",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-260.zip",
+   "sha256_dae_zip": "41898c338e401e32ef34dccab0a01f6174f285472db40f065f9d721110302887"
+  },
+  {
+   "id": "mj-270",
+   "nome": "Mesa de jantar Arboreal com fenda",
+   "url": "https://www.arboreal.com.br/modelos/mj-270/",
+   "credito": "ArboREAL, mj-270, https://www.arboreal.com.br/modelos/mj-270/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    270,
+    106,
+    77
+   ],
+   "faces": 5068,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-270.skp",
+   "sha256_skp": "b2590940352dcba47e9164cccdeb927577c41b408a46600a106446fb3a929fbd",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-270.zip",
+   "sha256_dae_zip": "806dd0cce29ffbde9bb34fdaec827a0bf32f2770c5790dc282a9436a9109229e"
+  },
+  {
+   "id": "mj-280",
+   "nome": "Mesa Clean Arboreal com fenda",
+   "url": "https://www.arboreal.com.br/modelos/mj-280/",
+   "credito": "ArboREAL, mj-280, https://www.arboreal.com.br/modelos/mj-280/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    280,
+    106,
+    77
+   ],
+   "faces": 5068,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-280.skp",
+   "sha256_skp": "04809675272cb639d7bec48254d44557171b3cc753f3e00bd80fcf41ecca19db",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-280.zip",
+   "sha256_dae_zip": "5655c704379bf1d4b3a605c067fef2290b4a9212ce1af0b91c83bb361c34ea86"
+  },
+  {
+   "id": "mj-290",
+   "nome": "Mesa de jantar Arboreal com oco natural",
+   "url": "https://www.arboreal.com.br/modelos/mj-290/",
+   "credito": "ArboREAL, mj-290, https://www.arboreal.com.br/modelos/mj-290/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    290,
+    109,
+    76
+   ],
+   "faces": 5200,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-290.skp",
+   "sha256_skp": "115775d7e03adde258026933476139b6da336a28db6345a5f48ca7831e82580c",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-290.zip",
+   "sha256_dae_zip": "20c5ade4bbbaeb0de9839b40a80c0be60e151e9a5605e76cbec90aae21ddd585"
+  },
+  {
+   "id": "mj-310",
+   "nome": "Mesa de jantar Arboreal com fenda e oco",
+   "url": "https://www.arboreal.com.br/modelos/mj-310/",
+   "credito": "ArboREAL, mj-310, https://www.arboreal.com.br/modelos/mj-310/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    310,
+    113,
+    77
+   ],
+   "faces": 5536,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-310.skp",
+   "sha256_skp": "74a9a1be6d7105faf33e1e2e76c99400a9e182e38eb13465dbefd9c697310e8f",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-310.zip",
+   "sha256_dae_zip": "eee595bef2d8fcc1d493d2402818727316952a878ed35b438ae426a26c34db8c"
+  },
+  {
+   "id": "mj-320",
+   "nome": "Mesa orgânica Arboreal sem brancal",
+   "url": "https://www.arboreal.com.br/modelos/mj-320/",
+   "credito": "ArboREAL, mj-320, https://www.arboreal.com.br/modelos/mj-320/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    320,
+    114,
+    77
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-320.skp",
+   "sha256_skp": "2eeb004465d5c5e109de70636fec97e4375806439d3552451b5626ed25b1653f",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-320.zip",
+   "sha256_dae_zip": "37517e34da32ced4245a0b3f43a9398b83c618991ca358591bb32c9a152f5231"
+  },
+  {
+   "id": "mj-190",
+   "nome": "Mesa Clean Arboreal sem brancal",
+   "url": "https://www.arboreal.com.br/modelos/mj-190/",
+   "credito": "ArboREAL, mj-190, https://www.arboreal.com.br/modelos/mj-190/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    190,
+    93,
+    76
+   ],
+   "faces": 4732,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-190.skp",
+   "sha256_skp": "d86ac54babd7f9e5467c441b4881524de14ff81fd7a56b986e7f1370c9864217",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-190.zip",
+   "sha256_dae_zip": "9ed4bd75c9edfc00013d8085a92b2f37f9e5622e42da8c894cf6ec257bcd59c2"
+  },
+  {
+   "id": "mj-245",
+   "nome": "Mesa Clean Arboreal sem brancal com fenda",
+   "url": "https://www.arboreal.com.br/modelos/mj-245/",
+   "credito": "ArboREAL, mj-245, https://www.arboreal.com.br/modelos/mj-245/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    245,
+    101,
+    76
+   ],
+   "faces": 5068,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-245.skp",
+   "sha256_skp": "d977dd04b8d7dd622a67dee5e997d8239f620d9f754c49c254fc9605a3343e54",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-245.zip",
+   "sha256_dae_zip": "c1fd4d686bf6980e3a68cac1419ff10ccf99f683987e7c5f6b5665a10cd78385"
+  },
+  {
+   "id": "mj-275",
+   "nome": "Mesa Clean Arboreal com fenda e oco",
+   "url": "https://www.arboreal.com.br/modelos/mj-275/",
+   "credito": "ArboREAL, mj-275, https://www.arboreal.com.br/modelos/mj-275/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    275,
+    105,
+    77
+   ],
+   "faces": 5536,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/mj-275.skp",
+   "sha256_skp": "b5b778e2d47d3232f4958ea460840916b5bc3cd66cfdbcb3e24a5e7c38c4934d",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/mj-275.zip",
+   "sha256_dae_zip": "bc50071789fd59e9468147871cb5c8b5d79265b2a38c10e9a1192aa86b63e9c7"
+  },
+  {
+   "id": "ap-175",
+   "nome": "Aparador Arboreal com aresta boleada",
+   "url": "https://www.arboreal.com.br/modelos/ap-175/",
+   "credito": "ArboREAL, ap-175, https://www.arboreal.com.br/modelos/ap-175/",
+   "colecao": "fabrica",
+   "dimensoes_cm": [
+    175,
+    41,
+    85
+   ],
+   "faces": 1692,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ap-175.skp",
+   "sha256_skp": "20ab7754f66d0f46765a8d480a292577b2de98e782aa6d2e1fbfebae4c37d317",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ap-175.zip",
+   "sha256_dae_zip": "f4b0c127372b2311ad44b2672e430a296943f2a17a284b85c44aab0d450685a1"
+  },
+  {
+   "id": "tora-40",
+   "nome": "Banco Arboreal em tora",
+   "url": "https://www.arboreal.com.br/modelos/tora-40/",
+   "credito": "ArboREAL, tora-40, https://www.arboreal.com.br/modelos/tora-40/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    40.0,
+    40.0,
+    45.0
+   ],
+   "faces": 1336,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/tora-40.skp",
+   "sha256_skp": "1aeca1210f9827d56195d612c40025d10e2f0aa1c3338b470c2b7bd4f78b5993",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/tora-40.zip",
+   "sha256_dae_zip": "58b14a872418e8500b834eddff7da346fcd4c4edb712621f0727e209d5847728"
+  },
+  {
+   "id": "ponte-275",
+   "nome": "Banco Arboreal com laterais inteiras",
+   "url": "https://www.arboreal.com.br/modelos/ponte-275/",
+   "credito": "ArboREAL, ponte-275, https://www.arboreal.com.br/modelos/ponte-275/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    275.0,
+    70.0,
+    46.0
+   ],
+   "faces": 228,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ponte-275.skp",
+   "sha256_skp": "0cd189ea8b02c18311d88e154d901cc69c37b0ffbc0eb0662ce75a93531d88df",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ponte-275.zip",
+   "sha256_dae_zip": "088de80054d346b9f5401c6088d4a6341a5889339f348fc3d2e320b172149b0b"
+  },
+  {
+   "id": "semente-29",
+   "nome": "Mesa de centro Arboreal em meia esfera",
+   "url": "https://www.arboreal.com.br/modelos/semente-29/",
+   "credito": "ArboREAL, semente-29, https://www.arboreal.com.br/modelos/semente-29/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    29.0,
+    29.0,
+    23.0
+   ],
+   "faces": 6040,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/semente-29.skp",
+   "sha256_skp": "12af9d3d42bc3202d1b23fe2098051c55330363ec561200ffdc2ded40156358d",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/semente-29.zip",
+   "sha256_dae_zip": "78dbac4fa7a3a86c16e9a6b5529a67d1deb0634c4e8d6392c2d4d2d50f4abb64"
+  },
+  {
+   "id": "semente-43",
+   "nome": "Mesa de centro Arboreal em meia esfera baixa",
+   "url": "https://www.arboreal.com.br/modelos/semente-43/",
+   "credito": "ArboREAL, semente-43, https://www.arboreal.com.br/modelos/semente-43/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    43.0,
+    43.0,
+    22.0
+   ],
+   "faces": 6040,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/semente-43.skp",
+   "sha256_skp": "3b4add16d91bd6330977fe90da415e5349384ba39b3869a7ec8fc8ace7c92c31",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/semente-43.zip",
+   "sha256_dae_zip": "2875c83ea25728c933a7a7a68e91c0cfeb412c8ab2024b3e747ee53f2d0e36fd"
+  },
+  {
+   "id": "semente-49",
+   "nome": "Mesa de centro Arboreal de topo ovalado",
+   "url": "https://www.arboreal.com.br/modelos/semente-49/",
+   "credito": "ArboREAL, semente-49, https://www.arboreal.com.br/modelos/semente-49/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    49.5,
+    48.5,
+    30.0
+   ],
+   "faces": 6040,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/semente-49.skp",
+   "sha256_skp": "7437aeded9deb31636c45519231e1113b319b03c60565265ea907f9463686e96",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/semente-49.zip",
+   "sha256_dae_zip": "e915d2bbafd61331b4189a16009ec1a12c448dac228896317587f5a930117a33"
+  },
+  {
+   "id": "disco-180",
+   "nome": "Mesa redonda Arboreal de madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/disco-180/",
+   "credito": "ArboREAL, disco-180, https://www.arboreal.com.br/modelos/disco-180/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    180.0,
+    180.0,
+    75.0
+   ],
+   "faces": 1784,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/disco-180.skp",
+   "sha256_skp": "27e496b359f361bfab6f1fe5c58de7d1b23c37b95e7abdd98734e4b982521322",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/disco-180.zip",
+   "sha256_dae_zip": "523af2708b6d79955448c81a3258dc999d643e17df225768fa0601718287b26e"
+  },
+  {
+   "id": "disco-160",
+   "nome": "Mesa de jantar redonda Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/disco-160/",
+   "credito": "ArboREAL, disco-160, https://www.arboreal.com.br/modelos/disco-160/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    160.0,
+    160.0,
+    75.0
+   ],
+   "faces": 1784,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/disco-160.skp",
+   "sha256_skp": "1e58728a254ca74235e4ce667fcec08da9b309cfee88d5940a1ee6aad2f112b2",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/disco-160.zip",
+   "sha256_dae_zip": "8a9dafcafa66add0e4f96618365e42ca9509227174afd11fc8f6746868e46074"
+  },
+  {
+   "id": "fatia-130",
+   "nome": "Mesa de jantar Arboreal em fatia de tora",
+   "url": "https://www.arboreal.com.br/modelos/fatia-130/",
+   "credito": "ArboREAL, fatia-130, https://www.arboreal.com.br/modelos/fatia-130/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    130.0,
+    126.0,
+    75.0
+   ],
+   "faces": 1784,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/fatia-130.skp",
+   "sha256_skp": "c1386acf137e4cee6dc9fdf2dc461aaa760e3a1aa599a414114f4d4cc9854617",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/fatia-130.zip",
+   "sha256_dae_zip": "38fce709fa621e10a2c46b7824c359a7eab2ad4938514513f0686fee6af1de95"
+  },
+  {
+   "id": "fatia-122",
+   "nome": "Mesa de jantar Arboreal de contorno natural",
+   "url": "https://www.arboreal.com.br/modelos/fatia-122/",
+   "credito": "ArboREAL, fatia-122, https://www.arboreal.com.br/modelos/fatia-122/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    122.0,
+    120.0,
+    75.0
+   ],
+   "faces": 1784,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/fatia-122.skp",
+   "sha256_skp": "c79123ddb3027573ae2d8a5714d033368a98a3a00ecfe8e1d39bd4d8c0cd67c2",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/fatia-122.zip",
+   "sha256_dae_zip": "487705eed689ae40b9dc54a50ea1de7ac5853c1168efc29b3c381daf948d0c8c"
+  },
+  {
+   "id": "triangulo-175",
+   "nome": "Mesa orgânica Arboreal de cantos arredondados",
+   "url": "https://www.arboreal.com.br/modelos/triangulo-175/",
+   "credito": "ArboREAL, triangulo-175, https://www.arboreal.com.br/modelos/triangulo-175/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    175.0,
+    147.0,
+    75.0
+   ],
+   "faces": 1120,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/triangulo-175.skp",
+   "sha256_skp": "6d400c3ec1a35389dde4b5157697b189fea0bc85018a9dd7b608983835226601",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/triangulo-175.zip",
+   "sha256_dae_zip": "6102250808e29ec8493fb65b37c7e1b39df963a631574d84d506dcbaadd5e507"
+  },
+  {
+   "id": "gota-70",
+   "nome": "Mesa de centro Arboreal em gota",
+   "url": "https://www.arboreal.com.br/modelos/gota-70/",
+   "credito": "ArboREAL, gota-70, https://www.arboreal.com.br/modelos/gota-70/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    70.0,
+    30.0,
+    31.0
+   ],
+   "faces": 1480,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/gota-70.skp",
+   "sha256_skp": "3fae239c50174d6a2e8d603139db1dea1d6ebc335d88262616df613c4696d22a",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/gota-70.zip",
+   "sha256_dae_zip": "0300fd331826122bc906b24592562a551caf37ee5c36cc29ad387fe94f7e6f3f"
+  },
+  {
+   "id": "grao-70",
+   "nome": "Mesa de centro Arboreal em grão",
+   "url": "https://www.arboreal.com.br/modelos/grao-70/",
+   "credito": "ArboREAL, grao-70, https://www.arboreal.com.br/modelos/grao-70/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    70.0,
+    35.0,
+    23.5
+   ],
+   "faces": 1480,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/grao-70.skp",
+   "sha256_skp": "1615726fe6b7defe0397194b1649ce82f53d3e033428b524d9bc6d64c05a7bce",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/grao-70.zip",
+   "sha256_dae_zip": "4ea1907e330ffd1efc477a96d63138192035c7be453d16136773c2030a716a8b"
+  },
+  {
+   "id": "prancha-80",
+   "nome": "Mesa de centro Arboreal de prancha baixa",
+   "url": "https://www.arboreal.com.br/modelos/prancha-80/",
+   "credito": "ArboREAL, prancha-80, https://www.arboreal.com.br/modelos/prancha-80/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    80.0,
+    40.0,
+    31.0
+   ],
+   "faces": 1580,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/prancha-80.skp",
+   "sha256_skp": "d2da9661625d982a295fe290710aaea6a6a9ddf7a817b79158401639892eae0d",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/prancha-80.zip",
+   "sha256_dae_zip": "34d9cb3ac7ac4fa82aff349bb345840ffc80081fd47a3107dd31b237de0bd3c7"
+  },
+  {
+   "id": "amplo-145",
+   "nome": "Aparador Arboreal de tampo amplo",
+   "url": "https://www.arboreal.com.br/modelos/amplo-145/",
+   "credito": "ArboREAL, amplo-145, https://www.arboreal.com.br/modelos/amplo-145/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    145.0,
+    66.0,
+    75.0
+   ],
+   "faces": 1580,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/amplo-145.skp",
+   "sha256_skp": "32ee08e657b033636ec6659437ec9aac2cdfba157429f9d993bb2a2644080a85",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/amplo-145.zip",
+   "sha256_dae_zip": "2dd4572c75b890367dbf4f582c4ae294b967cd9e93927f429fa04e1a7502808b"
+  },
+  {
+   "id": "amplo-280",
+   "nome": "Aparador longo Arboreal de bordas naturais",
+   "url": "https://www.arboreal.com.br/modelos/amplo-280/",
+   "credito": "ArboREAL, amplo-280, https://www.arboreal.com.br/modelos/amplo-280/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    280.0,
+    73.0,
+    75.0
+   ],
+   "faces": 1580,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/amplo-280.skp",
+   "sha256_skp": "4481e8b6b8764c3d53db919191533cab09492481d514a4dfd8cadbfe3e4d57ed",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/amplo-280.zip",
+   "sha256_dae_zip": "eb95da2864842560f6d364daf246af3077026c12dfbc471d818b839afc2a0ee5"
+  },
+  {
+   "id": "fatia-44",
+   "nome": "Mesa de centro Arboreal com pés em grampo",
+   "url": "https://www.arboreal.com.br/modelos/fatia-44/",
+   "credito": "ArboREAL, fatia-44, https://www.arboreal.com.br/modelos/fatia-44/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    44.0,
+    38.0,
+    38.0
+   ],
+   "faces": 1480,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/fatia-44.skp",
+   "sha256_skp": "6afff9fa73be3481ba8a19dc5ed78ac9ed34720cff09dd3fdb8ff7ef3ecf6e19",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/fatia-44.zip",
+   "sha256_dae_zip": "1836fb1912c63aa054186ca76c340a15cbffdc9371bb0e817dc3cb0f5b641b27"
+  },
+  {
+   "id": "trevo-125",
+   "nome": "Mesa de centro Arboreal em bloco orgânico",
+   "url": "https://www.arboreal.com.br/modelos/trevo-125/",
+   "credito": "ArboREAL, trevo-125, https://www.arboreal.com.br/modelos/trevo-125/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    125.0,
+    125.0,
+    34.0
+   ],
+   "faces": 968,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/trevo-125.skp",
+   "sha256_skp": "1303f07edd4206e5cf3ba1a6a0bf062b022f9046d904507d21eef4ff349700c7",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/trevo-125.zip",
+   "sha256_dae_zip": "a1aa5fbfd78fbdf0fde5365cfbe369a33e935177c18cac91f7c2cecccd1abb73"
+  },
+  {
+   "id": "natural-120",
+   "nome": "Mesa de jantar compacta Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/natural-120/",
+   "credito": "ArboREAL, natural-120, https://www.arboreal.com.br/modelos/natural-120/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    120.0,
+    107.0,
+    75.0
+   ],
+   "faces": 1580,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/natural-120.skp",
+   "sha256_skp": "304fa30b39f6475908d4f62d8a37634c308716bdc4e1d5bca41310b5dc1aed85",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/natural-120.zip",
+   "sha256_dae_zip": "bf39b1f52d6181e789143fc26af1e297b44bc816fe31aa9ae9e2ea9f8beead47"
+  },
+  {
+   "id": "dobra-445",
+   "nome": "Banco Curva Arboreal em madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/dobra-445/",
+   "credito": "ArboREAL, dobra-445, https://www.arboreal.com.br/modelos/dobra-445/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    445.0,
+    45.0,
+    45.0
+   ],
+   "faces": 820,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/dobra-445.skp",
+   "sha256_skp": "3e9ac74ac61c038b2b35cc08e544227bddf898f06aa8342f7c5d42c206465337",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/dobra-445.zip",
+   "sha256_dae_zip": "d3f35f629361ebf64178acaed2147d617e1a7947b0ae19316ab510b38f139649"
+  },
+  {
+   "id": "degrau-355",
+   "nome": "Aparador Arboreal em dois níveis",
+   "url": "https://www.arboreal.com.br/modelos/degrau-355/",
+   "credito": "ArboREAL, degrau-355, https://www.arboreal.com.br/modelos/degrau-355/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    355.0,
+    47.0,
+    90.0
+   ],
+   "faces": 912,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/degrau-355.skp",
+   "sha256_skp": "bb23a62241c6bff3ab5288acb4546152fdc9ae95c0240c348974d5bff553cb99",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/degrau-355.zip",
+   "sha256_dae_zip": "47fc76f89b2cb41116d442c2bd31c78d787f71aa838b6caedf5f1cd4c9ee5c2e"
+  },
+  {
+   "id": "arco-120",
+   "nome": "Mesa de centro Arboreal em arco",
+   "url": "https://www.arboreal.com.br/modelos/arco-120/",
+   "credito": "ArboREAL, arco-120, https://www.arboreal.com.br/modelos/arco-120/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    120.0,
+    36.0,
+    46.0
+   ],
+   "faces": 592,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/arco-120.skp",
+   "sha256_skp": "c2210df2f8909e29b581fb23d2a022f8dba0caa21cd59f9d0cad9af085d73372",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/arco-120.zip",
+   "sha256_dae_zip": "131c92a97a1eeec805eaf0d9daa73876794dc20d70e6ee4e9df26e97f16374b4"
+  },
+  {
+   "id": "poltrona-61",
+   "nome": "Poltrona Arboreal com encosto suspenso",
+   "url": "https://www.arboreal.com.br/modelos/poltrona-61/",
+   "credito": "ArboREAL, poltrona-61, https://www.arboreal.com.br/modelos/poltrona-61/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    61.0,
+    56.0,
+    72.0
+   ],
+   "faces": 456,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/poltrona-61.skp",
+   "sha256_skp": "166b3f115e1249159dad4a9c6f21571cd41771f3d92362030f89a699d38691d5",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/poltrona-61.zip",
+   "sha256_dae_zip": "8bf2c23c3410b8ab38f33edddf73620b4b8319e68bf7101ad0f636139d7c1c09"
+  },
+  {
+   "id": "poltrona-75",
+   "nome": "Poltrona Arboreal com braços inteiros",
+   "url": "https://www.arboreal.com.br/modelos/poltrona-75/",
+   "credito": "ArboREAL, poltrona-75, https://www.arboreal.com.br/modelos/poltrona-75/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    75.0,
+    73.0,
+    68.0
+   ],
+   "faces": 304,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/poltrona-75.skp",
+   "sha256_skp": "2c8238c44d86c438ede1fa62e5fb064e6efa3c4ff1959d7feda42e635446540d",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/poltrona-75.zip",
+   "sha256_dae_zip": "c395c69bf0bfd445861e2da4cf03733d6e6925c5f9bf2e5d20eda009a6f8c1d6"
+  },
+  {
+   "id": "canto-300",
+   "nome": "Sofá de canto Arboreal em madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/canto-300/",
+   "credito": "ArboREAL, canto-300, https://www.arboreal.com.br/modelos/canto-300/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    300.0,
+    260.0,
+    77.0
+   ],
+   "faces": 684,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/canto-300.skp",
+   "sha256_skp": "5d38082e3f03cc49ae0e5bbc8374f7e7df9f06d687b7207141dc1ac3893f5dfe",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/canto-300.zip",
+   "sha256_dae_zip": "e0f3a6f4f03f32b349c0c13544ef4d0502dda1625e016f378da0b6991db93e34"
+  }
+ ]
+}
