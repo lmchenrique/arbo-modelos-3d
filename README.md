@@ -32,6 +32,12 @@ São 21 mesas de jantar, sete mesas de centro, uma mesa lateral, oito aparadores
 
 Para especificar uma compra, abra a categoria em `source_url` no [site da ArboREAL](https://www.arboreal.com.br/). Verifique medidas finais, foto da peça, acabamento, estoque, valor, transporte e montagem com o fornecedor. Os arquivos são representações para projeto, sem cálculo estrutural, ferragens executivas ou instruções de fabricação.
 
+## Para projetos BIM
+
+[Baixar os 39 móveis em IFC4](https://github.com/lmchenrique/arbo-modelos-3d/releases/download/v1.1.0/arboreal-ifc-39.zip) · [Guia de importação](bim/README.md) · [Índice IFC4](bim/catalogo-ifc.json)
+
+Os blocos usam milímetros e a entidade IfcFurniture. Use-os para conferir arranjo, dimensões e passagem. Antes de comprar, confirme a peça disponível no site. A validação de geometria foi feita com IfcOpenShell. Não há família RFA nem teste de abertura no Revit nesta versão.
+
 ## Escolha uma referência
 
 As medidas seguem a ordem comprimento × largura máxima × altura em centímetros. Selecione o nome para ver a vista de estúdio ou abra o GLB para carregar o modelo com materiais em um visualizador compatível.
@@ -120,6 +126,8 @@ for modelo in catalogo["models"]:
 Em um projeto real, desconte a área ocupada pelas cadeiras em uso e o espaço necessário para circular, abrir portas e acessar outros móveis antes de definir os limites da busca.
 
 ## English
+
+[IFC4 for BIM](bim/README.md) includes 39 reference objects in millimetres and a reproducible converter. Verify the scale in your application before placing an item. Credit ArboREAL. The files do not grant manufacturing rights.
 
 These ArboREAL assets are full-scale design references based on standard furniture categories. Dimensions are proposed examples. Grain, sapwood, bases, edges and room images are synthetic. Each object extends along X and sits on the floor, centered on its horizontal bounding box. GLB, OBJ and USDZ use meters with Y up. Blender uses meters with Z up. STL coordinates are in millimeters with Z up. Each DXF includes a plan, front elevation and side elevation in millimeters. Select the PLANTA layer for floor planning. Keep the MTL and texture beside the OBJ.
 
