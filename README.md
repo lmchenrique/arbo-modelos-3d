@@ -39,6 +39,8 @@ configs:
 A biblioteca reúne 97 modelos. [15 estudos de volumes orgânicos](organicos/README.md) incluem mesas de raiz, bancos, bases e objetos. Além dos 39 padrões desta página, há [24 formas observadas no catálogo](formas/README.md), incluindo bancos de tora, mesas de jantar redondas, poltronas e sofá de canto. Cada estudo traz imagens de estúdio e ambiente, arquivos de projeto e dimensões próprias. A série de [16 tampos e três mesas](complementos/README.md) tem [downloads individuais para SketchUp](intercambio/complementos.json). Para consultar os 97 modelos, use o [catálogo JSON](https://www.arboreal.com.br/modelos/catalogo.json).
 
 
+**BIM** · [97 modelos em IFC4](https://img.arboreal.com.br/arbo-arch/bim-97-v1/arboreal-ifc4-97.zip) · [Índice de medidas e arquivos](https://img.arboreal.com.br/arbo-arch/bim-97-v1/catalogo-bim.json) · [Guia PT e EN](revit/IFC.md) · [Experimento com pyRevit](revit/README.md)
+
 **CAD** · [Como inserir os 97 pares de DWG 2D e 3D](cad/README.md) · [Baixar ZIP](https://www.arboreal.com.br/modelos/arquivos/dwg/arboreal-dwg-97.zip) · [Índice DWG em milímetros](https://www.arboreal.com.br/modelos/arquivos/dwg/catalogo.json)
 
 [Catálogo JSON](manifest.json) · [Metadados JSONL](metadata.jsonl) · [Condições de uso](RIGHTS.md) · [English](#english)
