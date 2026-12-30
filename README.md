@@ -43,7 +43,9 @@ A biblioteca reúne 97 modelos. [15 estudos de volumes orgânicos](organicos/REA
 
 [Catálogo JSON](manifest.json) · [Metadados JSONL](metadata.jsonl) · [Condições de uso](RIGHTS.md) · [English](#english)
 
-![Mesa Curva Arboreal de madeira maciça, visualização de projeto](images/curva-270-ambient.jpg)
+[Pequiá em três modelos de mesa](pequia/README.md) · [GLB, Blender, imagens e medidas em JSON](pequia/catalogo.json)
+
+![Mesa Curva Arboreal em ambiente ilustrativo criado com IA](https://img.arboreal.com.br/arbo-arch/pequia-v2/curva-270-ambiente.png)
 
 São 21 mesas de jantar, sete mesas de centro, uma mesa lateral, oito aparadores e dois bancos. Cada bloco representa uma família de peças padrão da ArboREAL. As medidas foram escolhidas para estudos de distribuição dos móveis no ambiente. A forma da borda, a base, a tonalidade, os veios e o brancal são aproximações geradas para visualização. As imagens são renders, inclusive os ambientes e objetos de decoração.
 
