@@ -1,0 +1,19 @@
+veio-102|MJ|veio|102|114|75|12|Mesa orgânica Arboreal de veio escuro|Arboreal dark grain organic dining table|Tampo compacto de borda ondulada sobre pedestal ilustrativo. A faixa escura é uma interpretação visual
+larga-189|MJ|larga|189|165|75|7|Mesa ampla Arboreal de madeira maciça|Arboreal broad slab dining table|Prancha quase quadrada com bordas naturais. Apoios e altura de 75 cm apenas para o estudo
+tripe-34|MC|tripe|34|34|28|7|Mesa baixa Arboreal sobre três pés|Arboreal three leg coffee table|Disco de madeira com borda suavizada e três pés escuros
+fatia-43|TP|bolacha|43|37|8|8|Tampo oval Arboreal em fatia de tora|Arboreal oval crosscut slab|Fatia baixa de contorno oval
+anel-47|TP|anel|47|46|11|11|Tampo Arboreal de topo natural|Arboreal natural end grain top|Fatia de tora com perímetro irregular
+anel-45|TP|anel|45|45|11|11|Tampo redondo Arboreal com casca|Arboreal round bark edge top|Corte transversal de borda natural
+anel-46|TP|anel|46|43|11|11|Tampo Arboreal de anéis aparentes|Arboreal growth ring top|Contorno levemente oval com lateral natural
+ramo-69|TP|ramo|69|65|3.5|3.5|Tampo Arboreal ramificado|Arboreal branching wood top|Estudo de ramificações em madeira, sem reproduzir os vazios da raiz
+raiz-79|TP|raiz|79|47|5|5|Tampo Arboreal de raiz alongada|Arboreal long root top|Recortes de raiz com contorno assimétrico
+circulo-41|TP|circulo|41|41|6|6|Tampo circular Arboreal|Arboreal circular wood top|Círculo de madeira com aresta arredondada
+margem-110|TP|margem|110|61|6.5|6.5|Tampo Arboreal com borda livre|Arboreal freeform edge top|Uma lateral reta e outra assimétrica
+seixo-39|TP|seixo|39|39|6.5|6.5|Tampo triangular Arboreal|Arboreal triangular wood top|Três pontas suavizadas e bordas curvas
+estreita-200|TP|estreita|200|33|6|6|Tampo estreito Arboreal de borda livre|Arboreal narrow natural edge plank|Prancha com cintura estreita e extremidades largas
+orla-200|TP|orla|200|30|7|7|Tampo Arboreal em prancha de dois metros|Arboreal two metre wood plank|Bordas naturais de largura variável
+linear-240|TP|linear|240|34|4.5|4.5|Tampo longo Arboreal com lateral reta|Arboreal long straight edge top|Lateral reta e contorno livre na face oposta
+curvo-230|TP|curvo|230|40|4.5|4.5|Tampo Arboreal de perfil sinuoso|Arboreal curved edge slab|Borda sinuosa e extremidades assimétricas
+anel-32|TP|anel|32|32|14|14|Tampo espesso Arboreal em tora|Arboreal thick crosscut top|Fatia alta com perímetro de casca, sem o vazio central da peça fotografada
+sulco-220|TP|sulco|220|44|7|7|Tampo Arboreal de desenho longitudinal|Arboreal split grain top|Prancha com borda de largura variável. A fenda natural não está modelada
+seixo-40|TP|seixo|40|38|6|6|Tampo Arboreal de três cantos|Arboreal rounded triangular top|Triângulo com cantos arredondados e faces lisas

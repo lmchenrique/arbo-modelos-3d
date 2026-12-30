@@ -1,5 +1,6 @@
 """Gera três silhuetas ortogonais em DXF a partir dos STL em milímetros."""
 
+import os
 from pathlib import Path
 import json
 import numpy as np
@@ -9,6 +10,8 @@ from ezdxf.enums import TextEntityAlignment
 from ezdxf import bbox
 
 root = Path(__file__).resolve().parent
+if os.environ.get("ARBO_COMPLEMENTOS") == "1":
+    root = root.parent / "complementos"
 manifest = json.loads((root / "manifest.json").read_text())
 for m in manifest["models"]:
     f = m["files"]

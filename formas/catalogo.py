@@ -1,9 +1,12 @@
 """Gera o catálogo de arquivos, metadados portáveis e somas de conferência."""
 
+import os
 from pathlib import Path
 import json, hashlib
 
 root = Path(__file__).resolve().parent
+if os.environ.get("ARBO_COMPLEMENTOS") == "1":
+    root = root.parent / "complementos"
 
 
 def remover_comentarios_locais(path):

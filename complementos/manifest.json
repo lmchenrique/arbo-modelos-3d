@@ -1,0 +1,954 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "veio-102",
+      "name": "Mesa orgânica Arboreal de veio escuro",
+      "name_en": "Arboreal dark grain organic dining table",
+      "type": "MJ",
+      "standard_key": "forma-veio-livre-0-A",
+      "dimensions_cm": {
+        "length": 102.0,
+        "width": 114.0,
+        "height": 75.0
+      },
+      "thickness_cm": 12.0,
+      "files": {
+        "glb": "models/veio-102.glb",
+        "obj": "models/veio-102.obj",
+        "mtl": "models/veio-102.mtl",
+        "stl": "models/veio-102.stl",
+        "blend": "models/veio-102.blend",
+        "usdz": "models/veio-102.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/veio-102-studio.jpg",
+        "ambient": "images/veio-102-ambient.jpg",
+        "dxf": "models/veio-102.dxf",
+        "ifc": "ifc/veio-102.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Tampo compacto de borda ondulada sobre pedestal ilustrativo. A faixa escura é uma interpretação visual.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "veio",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 1.1628
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "larga-189",
+      "name": "Mesa ampla Arboreal de madeira maciça",
+      "name_en": "Arboreal broad slab dining table",
+      "type": "MJ",
+      "standard_key": "forma-larga-livre-0-A",
+      "dimensions_cm": {
+        "length": 189.0,
+        "width": 165.0,
+        "height": 75.0
+      },
+      "thickness_cm": 7.0,
+      "files": {
+        "glb": "models/larga-189.glb",
+        "obj": "models/larga-189.obj",
+        "mtl": "models/larga-189.mtl",
+        "stl": "models/larga-189.stl",
+        "blend": "models/larga-189.blend",
+        "usdz": "models/larga-189.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/larga-189-studio.jpg",
+        "ambient": "images/larga-189-ambient.jpg",
+        "dxf": "models/larga-189.dxf",
+        "ifc": "ifc/larga-189.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Prancha quase quadrada com bordas naturais. Apoios e altura de 75 cm apenas para o estudo.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "larga",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 3.1185
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "tripe-34",
+      "name": "Mesa baixa Arboreal sobre três pés",
+      "name_en": "Arboreal three leg coffee table",
+      "type": "MC",
+      "standard_key": "forma-tripe-livre-0-A",
+      "dimensions_cm": {
+        "length": 34.0,
+        "width": 34.0,
+        "height": 28.0
+      },
+      "thickness_cm": 7.0,
+      "files": {
+        "glb": "models/tripe-34.glb",
+        "obj": "models/tripe-34.obj",
+        "mtl": "models/tripe-34.mtl",
+        "stl": "models/tripe-34.stl",
+        "blend": "models/tripe-34.blend",
+        "usdz": "models/tripe-34.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/tripe-34-studio.jpg",
+        "ambient": "images/tripe-34-ambient.jpg",
+        "dxf": "models/tripe-34.dxf",
+        "ifc": "ifc/tripe-34.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Disco de madeira com borda suavizada e três pés escuros.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "tripe",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.1156
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "fatia-43",
+      "name": "Tampo oval Arboreal em fatia de tora",
+      "name_en": "Arboreal oval crosscut slab",
+      "type": "TP",
+      "standard_key": "forma-bolacha-livre-0-A",
+      "dimensions_cm": {
+        "length": 43.0,
+        "width": 37.0,
+        "height": 8.0
+      },
+      "thickness_cm": 8.0,
+      "files": {
+        "glb": "models/fatia-43.glb",
+        "obj": "models/fatia-43.obj",
+        "mtl": "models/fatia-43.mtl",
+        "stl": "models/fatia-43.stl",
+        "blend": "models/fatia-43.blend",
+        "usdz": "models/fatia-43.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/fatia-43-studio.jpg",
+        "ambient": "images/fatia-43-ambient.jpg",
+        "dxf": "models/fatia-43.dxf",
+        "ifc": "ifc/fatia-43.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Fatia baixa de contorno oval.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "bolacha",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.1591
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "anel-47",
+      "name": "Tampo Arboreal de topo natural",
+      "name_en": "Arboreal natural end grain top",
+      "type": "TP",
+      "standard_key": "forma-anel-livre-0-A",
+      "dimensions_cm": {
+        "length": 47.0,
+        "width": 46.0,
+        "height": 11.0
+      },
+      "thickness_cm": 11.0,
+      "files": {
+        "glb": "models/anel-47.glb",
+        "obj": "models/anel-47.obj",
+        "mtl": "models/anel-47.mtl",
+        "stl": "models/anel-47.stl",
+        "blend": "models/anel-47.blend",
+        "usdz": "models/anel-47.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/anel-47-studio.jpg",
+        "ambient": "images/anel-47-ambient.jpg",
+        "dxf": "models/anel-47.dxf",
+        "ifc": "ifc/anel-47.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Fatia de tora com perímetro irregular.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "anel",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.2162
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "anel-45",
+      "name": "Tampo redondo Arboreal com casca",
+      "name_en": "Arboreal round bark edge top",
+      "type": "TP",
+      "standard_key": "forma-anel-livre-0-A",
+      "dimensions_cm": {
+        "length": 45.0,
+        "width": 45.0,
+        "height": 11.0
+      },
+      "thickness_cm": 11.0,
+      "files": {
+        "glb": "models/anel-45.glb",
+        "obj": "models/anel-45.obj",
+        "mtl": "models/anel-45.mtl",
+        "stl": "models/anel-45.stl",
+        "blend": "models/anel-45.blend",
+        "usdz": "models/anel-45.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/anel-45-studio.jpg",
+        "ambient": "images/anel-45-ambient.jpg",
+        "dxf": "models/anel-45.dxf",
+        "ifc": "ifc/anel-45.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Corte transversal de borda natural.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "anel",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.2025
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "anel-46",
+      "name": "Tampo Arboreal de anéis aparentes",
+      "name_en": "Arboreal growth ring top",
+      "type": "TP",
+      "standard_key": "forma-anel-livre-0-A",
+      "dimensions_cm": {
+        "length": 46.0,
+        "width": 43.0,
+        "height": 11.0
+      },
+      "thickness_cm": 11.0,
+      "files": {
+        "glb": "models/anel-46.glb",
+        "obj": "models/anel-46.obj",
+        "mtl": "models/anel-46.mtl",
+        "stl": "models/anel-46.stl",
+        "blend": "models/anel-46.blend",
+        "usdz": "models/anel-46.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/anel-46-studio.jpg",
+        "ambient": "images/anel-46-ambient.jpg",
+        "dxf": "models/anel-46.dxf",
+        "ifc": "ifc/anel-46.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Contorno levemente oval com lateral natural.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "anel",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.1978
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "ramo-69",
+      "name": "Tampo Arboreal ramificado",
+      "name_en": "Arboreal branching wood top",
+      "type": "TP",
+      "standard_key": "forma-ramo-livre-0-A",
+      "dimensions_cm": {
+        "length": 69.0,
+        "width": 65.0,
+        "height": 3.5
+      },
+      "thickness_cm": 3.5,
+      "files": {
+        "glb": "models/ramo-69.glb",
+        "obj": "models/ramo-69.obj",
+        "mtl": "models/ramo-69.mtl",
+        "stl": "models/ramo-69.stl",
+        "blend": "models/ramo-69.blend",
+        "usdz": "models/ramo-69.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/ramo-69-studio.jpg",
+        "ambient": "images/ramo-69-ambient.jpg",
+        "dxf": "models/ramo-69.dxf",
+        "ifc": "ifc/ramo-69.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Estudo de ramificações em madeira, sem reproduzir os vazios da raiz.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "ramo",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.4485
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "raiz-79",
+      "name": "Tampo Arboreal de raiz alongada",
+      "name_en": "Arboreal long root top",
+      "type": "TP",
+      "standard_key": "forma-raiz-livre-0-A",
+      "dimensions_cm": {
+        "length": 79.0,
+        "width": 47.0,
+        "height": 5.0
+      },
+      "thickness_cm": 5.0,
+      "files": {
+        "glb": "models/raiz-79.glb",
+        "obj": "models/raiz-79.obj",
+        "mtl": "models/raiz-79.mtl",
+        "stl": "models/raiz-79.stl",
+        "blend": "models/raiz-79.blend",
+        "usdz": "models/raiz-79.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/raiz-79-studio.jpg",
+        "ambient": "images/raiz-79-ambient.jpg",
+        "dxf": "models/raiz-79.dxf",
+        "ifc": "ifc/raiz-79.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Recortes de raiz com contorno assimétrico.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "raiz",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.3713
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "circulo-41",
+      "name": "Tampo circular Arboreal",
+      "name_en": "Arboreal circular wood top",
+      "type": "TP",
+      "standard_key": "forma-circulo-livre-0-A",
+      "dimensions_cm": {
+        "length": 41.0,
+        "width": 41.0,
+        "height": 6.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/circulo-41.glb",
+        "obj": "models/circulo-41.obj",
+        "mtl": "models/circulo-41.mtl",
+        "stl": "models/circulo-41.stl",
+        "blend": "models/circulo-41.blend",
+        "usdz": "models/circulo-41.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/circulo-41-studio.jpg",
+        "ambient": "images/circulo-41-ambient.jpg",
+        "dxf": "models/circulo-41.dxf",
+        "ifc": "ifc/circulo-41.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Círculo de madeira com aresta arredondada.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "circulo",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.1681
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "margem-110",
+      "name": "Tampo Arboreal com borda livre",
+      "name_en": "Arboreal freeform edge top",
+      "type": "TP",
+      "standard_key": "forma-margem-livre-0-A",
+      "dimensions_cm": {
+        "length": 110.0,
+        "width": 61.0,
+        "height": 6.5
+      },
+      "thickness_cm": 6.5,
+      "files": {
+        "glb": "models/margem-110.glb",
+        "obj": "models/margem-110.obj",
+        "mtl": "models/margem-110.mtl",
+        "stl": "models/margem-110.stl",
+        "blend": "models/margem-110.blend",
+        "usdz": "models/margem-110.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/margem-110-studio.jpg",
+        "ambient": "images/margem-110-ambient.jpg",
+        "dxf": "models/margem-110.dxf",
+        "ifc": "ifc/margem-110.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Uma lateral reta e outra assimétrica.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "margem",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.671
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "seixo-39",
+      "name": "Tampo triangular Arboreal",
+      "name_en": "Arboreal triangular wood top",
+      "type": "TP",
+      "standard_key": "forma-seixo-livre-0-A",
+      "dimensions_cm": {
+        "length": 39.0,
+        "width": 39.0,
+        "height": 6.5
+      },
+      "thickness_cm": 6.5,
+      "files": {
+        "glb": "models/seixo-39.glb",
+        "obj": "models/seixo-39.obj",
+        "mtl": "models/seixo-39.mtl",
+        "stl": "models/seixo-39.stl",
+        "blend": "models/seixo-39.blend",
+        "usdz": "models/seixo-39.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/seixo-39-studio.jpg",
+        "ambient": "images/seixo-39-ambient.jpg",
+        "dxf": "models/seixo-39.dxf",
+        "ifc": "ifc/seixo-39.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Três pontas suavizadas e bordas curvas.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "seixo",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.1521
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "estreita-200",
+      "name": "Tampo estreito Arboreal de borda livre",
+      "name_en": "Arboreal narrow natural edge plank",
+      "type": "TP",
+      "standard_key": "forma-estreita-livre-0-A",
+      "dimensions_cm": {
+        "length": 200.0,
+        "width": 33.0,
+        "height": 6.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/estreita-200.glb",
+        "obj": "models/estreita-200.obj",
+        "mtl": "models/estreita-200.mtl",
+        "stl": "models/estreita-200.stl",
+        "blend": "models/estreita-200.blend",
+        "usdz": "models/estreita-200.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/estreita-200-studio.jpg",
+        "ambient": "images/estreita-200-ambient.jpg",
+        "dxf": "models/estreita-200.dxf",
+        "ifc": "ifc/estreita-200.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Prancha com cintura estreita e extremidades largas.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "estreita",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.66
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "orla-200",
+      "name": "Tampo Arboreal em prancha de dois metros",
+      "name_en": "Arboreal two metre wood plank",
+      "type": "TP",
+      "standard_key": "forma-orla-livre-0-A",
+      "dimensions_cm": {
+        "length": 200.0,
+        "width": 30.0,
+        "height": 7.0
+      },
+      "thickness_cm": 7.0,
+      "files": {
+        "glb": "models/orla-200.glb",
+        "obj": "models/orla-200.obj",
+        "mtl": "models/orla-200.mtl",
+        "stl": "models/orla-200.stl",
+        "blend": "models/orla-200.blend",
+        "usdz": "models/orla-200.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/orla-200-studio.jpg",
+        "ambient": "images/orla-200-ambient.jpg",
+        "dxf": "models/orla-200.dxf",
+        "ifc": "ifc/orla-200.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Bordas naturais de largura variável.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "orla",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.6
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "linear-240",
+      "name": "Tampo longo Arboreal com lateral reta",
+      "name_en": "Arboreal long straight edge top",
+      "type": "TP",
+      "standard_key": "forma-linear-livre-0-A",
+      "dimensions_cm": {
+        "length": 240.0,
+        "width": 34.0,
+        "height": 4.5
+      },
+      "thickness_cm": 4.5,
+      "files": {
+        "glb": "models/linear-240.glb",
+        "obj": "models/linear-240.obj",
+        "mtl": "models/linear-240.mtl",
+        "stl": "models/linear-240.stl",
+        "blend": "models/linear-240.blend",
+        "usdz": "models/linear-240.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/linear-240-studio.jpg",
+        "ambient": "images/linear-240-ambient.jpg",
+        "dxf": "models/linear-240.dxf",
+        "ifc": "ifc/linear-240.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Lateral reta e contorno livre na face oposta.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "linear",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.816
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "curvo-230",
+      "name": "Tampo Arboreal de perfil sinuoso",
+      "name_en": "Arboreal curved edge slab",
+      "type": "TP",
+      "standard_key": "forma-curvo-livre-0-A",
+      "dimensions_cm": {
+        "length": 230.0,
+        "width": 40.0,
+        "height": 4.5
+      },
+      "thickness_cm": 4.5,
+      "files": {
+        "glb": "models/curvo-230.glb",
+        "obj": "models/curvo-230.obj",
+        "mtl": "models/curvo-230.mtl",
+        "stl": "models/curvo-230.stl",
+        "blend": "models/curvo-230.blend",
+        "usdz": "models/curvo-230.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/curvo-230-studio.jpg",
+        "ambient": "images/curvo-230-ambient.jpg",
+        "dxf": "models/curvo-230.dxf",
+        "ifc": "ifc/curvo-230.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Borda sinuosa e extremidades assimétricas.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "curvo",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.92
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "anel-32",
+      "name": "Tampo espesso Arboreal em tora",
+      "name_en": "Arboreal thick crosscut top",
+      "type": "TP",
+      "standard_key": "forma-anel-livre-0-A",
+      "dimensions_cm": {
+        "length": 32.0,
+        "width": 32.0,
+        "height": 14.0
+      },
+      "thickness_cm": 14.0,
+      "files": {
+        "glb": "models/anel-32.glb",
+        "obj": "models/anel-32.obj",
+        "mtl": "models/anel-32.mtl",
+        "stl": "models/anel-32.stl",
+        "blend": "models/anel-32.blend",
+        "usdz": "models/anel-32.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/anel-32-studio.jpg",
+        "ambient": "images/anel-32-ambient.jpg",
+        "dxf": "models/anel-32.dxf",
+        "ifc": "ifc/anel-32.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Fatia alta com perímetro de casca, sem o vazio central da peça fotografada.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "anel",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.1024
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "sulco-220",
+      "name": "Tampo Arboreal de desenho longitudinal",
+      "name_en": "Arboreal split grain top",
+      "type": "TP",
+      "standard_key": "forma-sulco-livre-0-A",
+      "dimensions_cm": {
+        "length": 220.0,
+        "width": 44.0,
+        "height": 7.0
+      },
+      "thickness_cm": 7.0,
+      "files": {
+        "glb": "models/sulco-220.glb",
+        "obj": "models/sulco-220.obj",
+        "mtl": "models/sulco-220.mtl",
+        "stl": "models/sulco-220.stl",
+        "blend": "models/sulco-220.blend",
+        "usdz": "models/sulco-220.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/sulco-220-studio.jpg",
+        "ambient": "images/sulco-220-ambient.jpg",
+        "dxf": "models/sulco-220.dxf",
+        "ifc": "ifc/sulco-220.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Prancha com borda de largura variável. A fenda natural não está modelada.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "sulco",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.968
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "seixo-40",
+      "name": "Tampo Arboreal de três cantos",
+      "name_en": "Arboreal rounded triangular top",
+      "type": "TP",
+      "standard_key": "forma-seixo-livre-0-A",
+      "dimensions_cm": {
+        "length": 40.0,
+        "width": 38.0,
+        "height": 6.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/seixo-40.glb",
+        "obj": "models/seixo-40.obj",
+        "mtl": "models/seixo-40.mtl",
+        "stl": "models/seixo-40.stl",
+        "blend": "models/seixo-40.blend",
+        "usdz": "models/seixo-40.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/seixo-40-studio.jpg",
+        "ambient": "images/seixo-40-ambient.jpg",
+        "dxf": "models/seixo-40.dxf",
+        "ifc": "ifc/seixo-40.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Triângulo com cantos arredondados e faces lisas.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "seixo",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "tampo avulso, sem base",
+        "footprint_m2_max": 0.152
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    }
+  ],
+  "units": {
+    "glb": "m",
+    "obj": "m",
+    "stl": "mm",
+    "blend": "m",
+    "usdz": "m",
+    "dxf": "mm",
+    "ifc": "mm"
+  },
+  "up_axis": {
+    "glb": "Y",
+    "obj": "Y",
+    "stl": "Z",
+    "blend": "Z",
+    "usdz": "Y",
+    "dxf": "Z",
+    "ifc": "Z"
+  },
+  "origin": "floor_center",
+  "scope": "design_reference",
+  "brand": "ArboREAL"
+}
