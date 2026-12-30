@@ -1,0 +1,102 @@
+{
+  "versao": 2,
+  "uso": "Referência de projeto. Creditar a ArboREAL e o modelo. Sem autorização de fabricação ou revenda dos arquivos.",
+  "licenca": "https://github.com/lmchenrique/arbo-modelos-3d/blob/main/RIGHTS.md",
+  "modelos": [
+    {
+      "modelo_id": "curva-270",
+      "nome": "Mesa Curva Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/curva-270/",
+      "material_representado": "Pequiá acetinado e aço fosco",
+      "dimensoes_cm": {
+        "comprimento": 270,
+        "largura": 104,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/curva-270.glb",
+          "bytes": 6007736,
+          "sha256": "e290cfc5e2726dcd72e9c4d599901a9068b8fb7418bb54cfa3ff2928da312e47"
+        },
+        "blend": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/curva-270.blend",
+          "bytes": 5506561,
+          "sha256": "72718374e1e231dd3760e82f713497fcb8a88ff9dc6c60afa0416008d6e2148b"
+        },
+        "studio": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/curva-270-studio.jpg",
+          "bytes": 211374,
+          "sha256": "9e36a429f3df726b210f23a54f73425b886fe7604c64c83776704df5ee0fbeb0"
+        },
+        "ambiente_ia": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/curva-270-ambiente.png",
+          "bytes": 2535391,
+          "sha256": "6ed5dd54454e40003fc6ba1d380be761279ca39ed9dc6ffd6771c84514419b5c"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-240",
+      "nome": "Mesa de jantar Arboreal com borda natural",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-240/",
+      "material_representado": "Pequiá acetinado e aço fosco",
+      "dimensoes_cm": {
+        "comprimento": 240,
+        "largura": 100,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/mj-240.glb",
+          "bytes": 5903300,
+          "sha256": "4aac31148d9b0f54e6e1ee94848bad2c98567f8c501153fa357ca83c02123a74"
+        },
+        "blend": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/mj-240.blend",
+          "bytes": 5294539,
+          "sha256": "cc77d0484c3e7dd021ed49ecb9b9bbc9a09715ed85ce80c6ad925ca30a7c5c78"
+        },
+        "studio": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/mj-240-studio.jpg",
+          "bytes": 211205,
+          "sha256": "b7c511f791a2ba191a11c0b119d2a36a5488009b33605cbdad3379bbaed17d84"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-220",
+      "nome": "Mesa de jantar reta Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-220/",
+      "material_representado": "Pequiá acetinado e aço fosco",
+      "dimensoes_cm": {
+        "comprimento": 220,
+        "largura": 90,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/mj-220.glb",
+          "bytes": 5656620,
+          "sha256": "0be09b687e47c88e1500ebace7bc0ae2dda9652a3de87b2689f99d406fd16701"
+        },
+        "blend": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/mj-220.blend",
+          "bytes": 5012757,
+          "sha256": "d811a85e96712920121593bf9563ede6df0740264450c8bae7ad1b5082381fad"
+        },
+        "studio": {
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/mj-220-studio.jpg",
+          "bytes": 214427,
+          "sha256": "32a675760733573d7f4cf06f3a819cb7e903aea0e7770e72930ce5ae6899f5df"
+        }
+      }
+    }
+  ]
+}
