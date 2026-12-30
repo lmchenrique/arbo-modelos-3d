@@ -1,0 +1,24 @@
+tora-40|BA|tora|40|40|45|44|Banco Arboreal em tora|Arboreal log stool|Corte transversal com base recuada e lateral natural
+ponte-275|BA|ponte|275|70|46|7|Banco Arboreal com laterais inteiras|Arboreal waterfall bench|Assento longo entre duas laterais de madeira
+semente-29|MC|semente|29|29|23|23|Mesa de centro Arboreal em meia esfera|Arboreal half sphere coffee table|Corpo torneado grafite com madeira de topo aparente
+semente-43|MC|semente|43|43|22|22|Mesa de centro Arboreal em meia esfera baixa|Arboreal shallow bowl coffee table|Perfil baixo de contorno arredondado com lateral grafite
+semente-49|MC|semente|49.5|48.5|30|30|Mesa de centro Arboreal de topo ovalado|Arboreal oval bowl coffee table|Topo de madeira transversal e lateral escura abaulada
+disco-180|MJ|disco|180|180|75|6|Mesa redonda Arboreal de madeira maciça|Arboreal round solid wood dining table|Tampo redondo de veio longitudinal com pedestal central de estudo
+disco-160|MJ|disco|160|160|75|6|Mesa de jantar redonda Arboreal|Arboreal round dining table|Tampo circular sobre pedestal. A altura de projeto é ilustrativa
+fatia-130|MJ|fatia|130|126|75|12|Mesa de jantar Arboreal em fatia de tora|Arboreal crosscut slab dining table|Corte transversal espesso com borda natural sobre pedestal de referência
+fatia-122|MJ|fatia|122|120|75|8|Mesa de jantar Arboreal de contorno natural|Arboreal organic crosscut dining table|Tampo de contorno irregular e anéis aparentes. Apoio ilustrativo
+triangulo-175|MJ|triangulo|175|147|75|6|Mesa orgânica Arboreal de cantos arredondados|Arboreal rounded triangular dining table|Tampo triangular de contorno contínuo com três apoios de estudo
+gota-70|MC|gota|70|30|31|4|Mesa de centro Arboreal em gota|Arboreal pebble coffee table|Prancha compacta assimétrica com três pés metálicos em grampo
+grao-70|MC|grao|70|35|23.5|3|Mesa de centro Arboreal em grão|Arboreal kidney coffee table|Contorno curvo com uma reentrância e três pés em grampo
+prancha-80|MC|prancha|80|40|31|5|Mesa de centro Arboreal de prancha baixa|Arboreal low slab coffee table|Prancha estreita com dois apoios recuados
+amplo-145|AP|amplo|145|66|75|6.5|Aparador Arboreal de tampo amplo|Arboreal deep console table|Tampo de madeira com duas travessas de apoio ilustrativas
+amplo-280|AP|amplo|280|73|75|7|Aparador longo Arboreal de bordas naturais|Arboreal long live edge console|Prancha longa de bordas irregulares com apoios metálicos de referência
+fatia-44|MC|grampo|44|38|38|9|Mesa de centro Arboreal com pés em grampo|Arboreal hairpin coffee table|Pequeno corte transversal sobre três pés finos
+trevo-125|MC|trevo|125|125|34|31|Mesa de centro Arboreal em bloco orgânico|Arboreal organic block coffee table|Corte transversal com três pontas assimétricas e apoio recuado
+natural-120|MJ|natural|120|107|75|5|Mesa de jantar compacta Arboreal|Arboreal compact live edge dining table|Tampo compacto com borda livre e pés metálicos retangulares
+dobra-445|BA|dobra|445|45|45|6|Banco Curva Arboreal em madeira maciça|Arboreal curved end bench|Uma ponta desce em curva contínua até o piso. Dois apoios intermediários de referência
+degrau-355|AP|degrau|355|47|90|6.5|Aparador Arboreal em dois níveis|Arboreal stepped console|Dois tampos sobrepostos com apoios metálicos e retorno lateral em madeira
+arco-120|MC|arco|120|36|46|44|Mesa de centro Arboreal em arco|Arboreal crescent block table|Bloco maciço com frente curva e fundo plano sobre base recuada
+poltrona-61|PO|cadeira|61|56|72|7|Poltrona Arboreal com encosto suspenso|Arboreal floating back lounge chair|Assento espesso e encosto de prancha sobre estrutura metálica de referência
+poltrona-75|PO|caixa|75|73|68|6|Poltrona Arboreal com braços inteiros|Arboreal slab armchair|Assento baixo com braços laterais e encosto em madeira
+canto-300|SO|canto|300|260|77|6.5|Sofá de canto Arboreal em madeira maciça|Arboreal L-shaped timber sofa|Assento em L e encosto de prancha. Profundidade e posição dos apoios ilustrativas
