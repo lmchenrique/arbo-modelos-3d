@@ -20,11 +20,19 @@ configs:
     data_files:
       - split: train
         path: metadata.jsonl
+  - config_name: formas
+    data_files:
+      - split: train
+        path: formas/metadata.jsonl
+  - config_name: complementos
+    data_files:
+      - split: train
+        path: complementos/metadata.jsonl
 ---
 
 # ArboREAL | Móveis em escala para projetos de interiores
 
-A biblioteca tem duas coleções. Além dos 39 padrões desta página, há [24 formas observadas no catálogo](formas/README.md), incluindo bancos de tora, mesas de jantar redondas, poltronas e sofá de canto. Cada estudo traz imagens de estúdio e ambiente, sete formatos e dimensões próprias. Para consultar todos os 63 modelos, use o [catálogo JSON](https://www.arboreal.com.br/modelos/catalogo.json).
+A biblioteca reúne 82 modelos. Além dos 39 padrões desta página, há [24 formas observadas no catálogo](formas/README.md), incluindo bancos de tora, mesas de jantar redondas, poltronas e sofá de canto. Cada estudo traz imagens de estúdio e ambiente, sete formatos e dimensões próprias. A série de [16 tampos e três mesas](complementos/README.md) tem [downloads individuais para SketchUp](intercambio/complementos.json). Para consultar os 82 modelos, use o [catálogo JSON](https://www.arboreal.com.br/modelos/catalogo.json).
 
 
 [Catálogo JSON](manifest.json) · [Metadados JSONL](metadata.jsonl) · [Condições de uso](RIGHTS.md) · [English](#english)
@@ -133,6 +141,8 @@ for modelo in catalogo["models"]:
 Em um projeto real, desconte a área ocupada pelas cadeiras em uso e o espaço necessário para circular, abrir portas e acessar outros móveis antes de definir os limites da busca.
 
 ## English
+
+The library contains 82 design references. The [19 additional models](complementos/README.md) include 16 standalone wood tops and three tables. Download [individual SKP and DAE files](intercambio/complementos.json). The original 63 remain in the two archives below.
 
 [Download 63 textured SKP components](https://github.com/lmchenrique/arbo-modelos-3d/releases/download/v1.4.0/arboreal-skp-63.zip) or [63 COLLADA files with textures](https://github.com/lmchenrique/arbo-modelos-3d/releases/download/v1.4.0/arboreal-dae-63.zip). All SKP components were reopened in SketchUp Pro 2021 for Mac after separating them from the source images. See the [import guide](intercambio/README.md) and [catalogue](intercambio/catalogo.json) for dimensions, attribution and links. No Ruby scripts are required.
 

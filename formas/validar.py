@@ -1,11 +1,14 @@
 """Importa de volta os cinco formatos e confere a escala no Blender."""
 
+import os
 from pathlib import Path
 import bpy, json, sys
 from mathutils import Vector
 from zipfile import ZipFile
 
 base = Path(__file__).resolve().parent
+if os.environ.get("ARBO_COMPLEMENTOS") == "1":
+    base = base.parent / "complementos"
 catalog = json.loads((base / "manifest.json").read_text())
 checked = 0
 for item in catalog["models"]:

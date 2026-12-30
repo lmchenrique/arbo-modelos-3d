@@ -44,7 +44,7 @@ def readobj(text):
         elif token == "o":
             label = "_".join(values)
         elif token == "usemtl":
-            check(values[0] in {"Pequia", "Grafite"}, values)
+            check(values[0] in {"Pequia", "Grafite", "Cerne_escuro"}, values)
             parts.append((label, values[0], []))
         elif token == "f":
             check(len(values) == 3, "Triangulação")
@@ -101,7 +101,7 @@ def dae(code, text, texture, color):
         if mat == "Pequia":
             add(diff, "texture", texture="woodMap", texcoord="UVMap")
         else:
-            add(diff, "color", color + " 1")
+            add(diff, "color", color[mat] + " 1")
         add(
             add(mats, "material", id=mat, name="ArboREAL_" + code + "_" + mat),
             "instance_effect",
@@ -181,10 +181,10 @@ def dae(code, text, texture, color):
     return tostring(doc, encoding="utf-8", xml_declaration=True), count
 
 
-def build(out):
+def build(out, complementos=False):
     out.mkdir(exist_ok=True, parents=True)
     rows = []
-    for folder in (ROOT, ROOT / "formas"):
+    for folder in ((ROOT / "complementos",) if complementos else (ROOT, ROOT / "formas")):
         hashes = {
             k: v
             for v, k in [
@@ -211,8 +211,8 @@ def build(out):
             tex = Path(model["files"]["texture"]).name
             mtl = read("mtl").decode()
             check("map_Kd " + tex in mtl, "Textura")
-            color = re.search(r"^Kd ([0-9. ]+)$", mtl, re.M)
-            data, n = dae(code, read("obj").decode(), tex, color[1] if color else None)
+            color = dict(re.findall(r"^newmtl (\S+)\n(?:(?!newmtl).)*?^Kd ([0-9. ]+)$", mtl, re.M|re.S))
+            data, n = dae(code, read("obj").decode(), tex, color)
             img = read("texture")
             if (out / tex).exists():
                 check((out / tex).read_bytes() == img, "Textura divergente")
@@ -234,10 +234,10 @@ def build(out):
                     colecao="fabrica" if folder == ROOT else "referencia_visual",
                 )
             )
-    check(len({m["id"] for m in rows}) == len(rows) == 63, "Quantidade")
+    check(len({m["id"] for m in rows}) == len(rows) == (19 if complementos else 63), "Quantidade")
     (out / "modelos.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     print(len(rows), sum(m["faces"] for m in rows))
 
 
 if __name__ == "__main__":
-    build(Path(sys.argv[1]))
+    build(Path(sys.argv[1]), "--complementos" in sys.argv[2:])

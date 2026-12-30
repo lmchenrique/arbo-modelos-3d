@@ -1,10 +1,13 @@
 """Formas da ArboREAL, estudos independentes dos códigos de fabricação. Blender 5.3."""
+import os
 from pathlib import Path
 import bpy, bmesh, math, json, shutil
 import numpy as np
 from math import sin,cos,pi
 from mathutils import Vector
 root=Path(__file__).resolve().parent
+if os.environ.get("ARBO_COMPLEMENTOS") == "1":
+    root = root.parent / "complementos"
 for pasta in ('models','images','ifc'):
     (root/pasta).mkdir(exist_ok=True)
 
@@ -72,7 +75,23 @@ def contour(k):
         x,y=r*cos(a),r*sin(a)
         if k=='grao':y+=.42*cos(2*a)
         if k=='gota':y+=.32*x
+        if k in ('ramo','raiz'):
+            r=1+.39*cos(5*a+.4)+.14*sin(7*a)+.08*cos(14*a)
+            if k=='ramo': r=1+.63*cos(4*a+.33)+.12*sin(7*a)
+            x,y=r*cos(a),r*sin(a)
+        if k=='veio':
+            x*=1+.09*sin(3*a)
+            y*=1+.12*sin(4*a-.43)+.03*cos(7*a)
         pts.append((x,y))
+    profiles={'estreita':(.55,.78),'orla':(.67,.77),'linear':(.88,.94),'curvo':(.75,.85),'sulco':(.59,.84),'margem':(.54,.98)}
+    if k in profiles:
+        low,mid=profiles[k]
+        pts=[]
+        for i in range(61):
+            u=i/60
+            w=np.interp(u,[0,.19,.5,.72,1],[1,.88,mid,low,.87])
+            pts.append((u,-w+.024*sin(17*u)+.008*cos(53*u)))
+        pts+= [(u/60, .036*sin(u*.15) if k in ('estreita','orla') else 0) for u in reversed(range(61))]
     if k=='arco':pts=[(cos(i*pi/64),-sin(i*pi/64)) for i in range(65)]
     if k in ('amplo','natural','prancha'):
         pts=[(i/60,-.5+.035*sin(i*.14)+.02*cos(i*.38)) for i in range(61)]+[(i/60,.5+.024*cos(i*.25))for i in reversed(range(61))]
@@ -96,7 +115,32 @@ def frame(x,h):
 
 def build(k):
     h=H-T
-    if k=='tora':
+    if typ=='TP':
+        shape={'anel':'fatia','bolacha':'disco','seixo':'triangulo'}.get(k,k)
+        slab(shape,[(0,L-.006,W-.006),(.004,L,W),(H-.004,L,W),(H,L-.006,W-.006)])
+    elif k=='tripe':
+        slab('disco',[(h,L-.018,W-.018),(h+.012,L,W),(H-.006,L,W),(H,L-.008,W-.008)])
+        for a in (0,2*pi/3,4*pi/3):
+            x,y=.104*cos(a),.104*sin(a)
+            mesh('Pe', [[(x+.012*cos(i*pi/12),y+.012*sin(i*pi/12),z) for i in range(24)] for z in [0,h]],steel)
+    elif k=='veio':
+        slab(k,[(h,L-.032,W-.032),(h+.06,L,W),(H-.005,L,W),(H-.0002,L-.008,W-.008)])
+        slab('disco',[(0,.5,.5),(.02,.5,.5),(.04,.26,.26),(h,.33,.33)],steel)
+        # Faixa decorativa, sem prescrever um recorte de fabricação.
+        core=material('Cerne escuro',(.048,.017,.009))
+        path=[]
+        for i in range(37):
+            u=i/36
+            x=(u-.5)*L*.81
+            y=.012*sin(21*u)+.004*sin(71*u)
+            b=.046+.009*cos(23*u)
+            path.append([(x,y-b,H-.001),(x,y+b,H-.001),(x,y+b,H),(x,y-b,H)])
+        # A textura do veio fica numa leve recessão simulada.
+        for row in path:
+            for i in (2,3):
+                x,y,z=row[i]; row[i]=(x,y,z)
+        mesh('Veio',path,core)
+    elif k=='tora':
         slab(k,[(.01,L*.92,W*.92),(H*.5,L,W),(H-.005,L*.98,W*.98),(H,L*.96,W*.96)])
         slab('disco',[(0,L*.7,W*.7),(.01,L*.7,W*.7)],steel)
     elif k=='ponte':
@@ -147,7 +191,7 @@ def build(k):
         for x in (-1.15,0,1.2):box(x,.965,0,T,.58,.34)
         for y in (-1,-.05):box(-1.165,y,0,.58,T,.34)
     else:
-        slab(k,[(h,L*.99,W*.99),(h+.009,L,W),(H-.004,L,W),(H,L-.008,W-.008)])
+        slab('natural' if k=='larga' else k,[(h,L*.99,W*.99),(h+.009,L,W),(H-.004,L,W),(H,L-.008,W-.008)])
         if k in ('fatia','disco'):
             r=.43*min(L,W)
             slab('disco',[(0,r,r),(.02,r,r),(.04,r*.65,r*.65),(h,r*.8,r*.8)],steel)
@@ -166,7 +210,7 @@ for row in (root/'formas.txt').read_text().splitlines():
     L,W,H,T=[a/100 for a in [l,w,h,t]]
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.preferences.filepaths.save_version=0
-    radial=k in ('semente','tora','fatia','grampo','trevo')
+    radial=k in ('anel','bolacha','raiz','ramo','semente','tora','fatia','grampo','trevo')
     texture='models/pequia-'+('tora' if radial else 'cerne')+'.jpg'
     shutil.copyfile(root.parent/texture,root/texture)
     steel=material('Grafite',(.026,.022,.019))
@@ -211,8 +255,8 @@ for row in (root/'formas.txt').read_text().splitlines():
         material='Pequiá ilustrativo',description=desc+'.',is_reference=True,sku=None,
         source_url='https://www.arboreal.com.br/modelos/#formas',
         specification=dict(family=k,cut='corte transversal' if radial else 'prancha',
-            surface='forma de estudo',edge='contorno ilustrativo',assembly='apoios ilustrativos',footprint_m2_max=round(l*w/10000,4)),
-        suggested_rooms={'BA':['hall','sala de jantar'],'SO':['sala de estar'],'PO':['sala de estar'],'MJ':['sala de jantar'],'MC':['sala de estar'],'AP':['hall','sala de jantar']}[typ],
+            surface='forma de estudo',edge='contorno ilustrativo',assembly='tampo avulso, sem base' if typ=='TP' else 'apoios ilustrativos',footprint_m2_max=round(l*w/10000,4)),
+        suggested_rooms={'TP':['hall','sala de estar'],'BA':['hall','sala de jantar'],'SO':['sala de estar'],'PO':['sala de estar'],'MJ':['sala de jantar'],'MC':['sala de estar'],'AP':['hall','sala de jantar']}[typ],
         design_context=['brasileiro contemporâneo','madeira maciça','natural']))
     print('PRONTO',slug,flush=True)
 (root/'manifest.json').write_text(json.dumps(dict(version=1,models=models),ensure_ascii=False,indent=2))

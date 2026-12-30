@@ -1,10 +1,13 @@
 """Gera IFC4 e valida EXPRESS, unidades, escala e número de faces de cada forma."""
 import json, sys
+import os
 from pathlib import Path
 root=Path(__file__).resolve().parent
+if os.environ.get("ARBO_COMPLEMENTOS") == "1":
+    root = root.parent / "complementos"
 sys.path.insert(0,str(root.parent/'bim'))
 import exportar as e
-e.CATEGORIES.update(PO='Poltrona',SO='Sofá')
+e.CATEGORIES.update(PO='Poltrona',SO='Sofá',TP='Tampo de madeira')
 rows=[]
 for m in json.loads((root/'manifest.json').read_text())['models']:
     k=m['id']

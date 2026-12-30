@@ -1,0 +1,338 @@
+{
+ "versao": 1,
+ "sketchup": "21.1.331",
+ "unidade_dae": "m",
+ "ordem": [
+  "comprimento",
+  "largura",
+  "altura"
+ ],
+ "licenca": "https://github.com/lmchenrique/arbo-modelos-3d/blob/main/RIGHTS.md",
+ "itens": [
+  {
+   "id": "veio-102",
+   "nome": "Mesa orgânica Arboreal de veio escuro",
+   "url": "https://www.arboreal.com.br/modelos/veio-102/",
+   "credito": "ArboREAL, veio-102, https://www.arboreal.com.br/modelos/veio-102/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    102.0,
+    114.0,
+    75.0
+   ],
+   "faces": 2076,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/veio-102.skp",
+   "sha256_skp": "62db8fff61cb06ab873f1bc7671b27acd907a0c95d13afdb69aaf3e1e145456d",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/veio-102.zip",
+   "sha256_dae_zip": "957fe7ab94807109e3e708da6b897ee2bfea7e715f051a587d9a005b7e371f7c"
+  },
+  {
+   "id": "larga-189",
+   "nome": "Mesa ampla Arboreal de madeira maciça",
+   "url": "https://www.arboreal.com.br/modelos/larga-189/",
+   "credito": "ArboREAL, larga-189, https://www.arboreal.com.br/modelos/larga-189/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    189.0,
+    165.0,
+    75.0
+   ],
+   "faces": 1580,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/larga-189.skp",
+   "sha256_skp": "ee5d47205c44bbce5cf1065f33a34dd2717d7eb3dbddbb15c2a06bbab80ba7c5",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/larga-189.zip",
+   "sha256_dae_zip": "1b03ed6d69a1b6e529c41ff3ac9380102cabab90effdf179fb07729d376b3840"
+  },
+  {
+   "id": "tripe-34",
+   "nome": "Mesa baixa Arboreal sobre três pés",
+   "url": "https://www.arboreal.com.br/modelos/tripe-34/",
+   "credito": "ArboREAL, tripe-34, https://www.arboreal.com.br/modelos/tripe-34/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    34.0,
+    34.0,
+    28.0
+   ],
+   "faces": 1168,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/tripe-34.skp",
+   "sha256_skp": "f68b3f62a36ea3f0ad6443dc2a77e02eb34d5636863928e1f75f454fcba9875b",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/tripe-34.zip",
+   "sha256_dae_zip": "0015d174f4e80372b4108eefdabb216b6492feaaad3647fc7b63fe9aedd7bad9"
+  },
+  {
+   "id": "fatia-43",
+   "nome": "Tampo oval Arboreal em fatia de tora",
+   "url": "https://www.arboreal.com.br/modelos/fatia-43/",
+   "credito": "ArboREAL, fatia-43, https://www.arboreal.com.br/modelos/fatia-43/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    43.0,
+    37.0,
+    8.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/fatia-43.skp",
+   "sha256_skp": "e8eff5690c3edc43eeff22f146e0c8b0f6d6d177a8256d31df055c93373adf33",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/fatia-43.zip",
+   "sha256_dae_zip": "aa1ba3f1aa0210eb12326a8d554f0c825a97e9fd17c279332edd66dfb00f1fa2"
+  },
+  {
+   "id": "anel-47",
+   "nome": "Tampo Arboreal de topo natural",
+   "url": "https://www.arboreal.com.br/modelos/anel-47/",
+   "credito": "ArboREAL, anel-47, https://www.arboreal.com.br/modelos/anel-47/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    47.0,
+    46.0,
+    11.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/anel-47.skp",
+   "sha256_skp": "ddfcd80cbce2b65cc45c1364529ce1a3b3283f732f4c36edba87925b392bf33b",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/anel-47.zip",
+   "sha256_dae_zip": "bba3b12cc79cff0713bde00543a7c41e375ca7f84de160440a493a49fb4fcf27"
+  },
+  {
+   "id": "anel-45",
+   "nome": "Tampo redondo Arboreal com casca",
+   "url": "https://www.arboreal.com.br/modelos/anel-45/",
+   "credito": "ArboREAL, anel-45, https://www.arboreal.com.br/modelos/anel-45/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    45.0,
+    45.0,
+    11.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/anel-45.skp",
+   "sha256_skp": "5a8a48cff9ffa0732a6a49df550ebafb66f89149d5ea8afdaf64827b784814de",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/anel-45.zip",
+   "sha256_dae_zip": "d57d40afe1a32ed47c2ecebb6148408b243cfeec03a74f21ae1c0e176fc50eb5"
+  },
+  {
+   "id": "anel-46",
+   "nome": "Tampo Arboreal de anéis aparentes",
+   "url": "https://www.arboreal.com.br/modelos/anel-46/",
+   "credito": "ArboREAL, anel-46, https://www.arboreal.com.br/modelos/anel-46/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    46.0,
+    43.0,
+    11.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/anel-46.skp",
+   "sha256_skp": "c495319af89ac174ed36323aae8ffca6a9de4f04920aa4efdf334e8e697170ff",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/anel-46.zip",
+   "sha256_dae_zip": "bf7aaf8e0aae107d22abd4cb505df83b3ea18eb57ea2fef5805d6cbca669dc07"
+  },
+  {
+   "id": "ramo-69",
+   "nome": "Tampo Arboreal ramificado",
+   "url": "https://www.arboreal.com.br/modelos/ramo-69/",
+   "credito": "ArboREAL, ramo-69, https://www.arboreal.com.br/modelos/ramo-69/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    69.0,
+    65.0,
+    3.5
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/ramo-69.skp",
+   "sha256_skp": "b2703045c7c0d8afef087c7eac8546371feb2edd068b8c3510cd9ca8a45975d0",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/ramo-69.zip",
+   "sha256_dae_zip": "5b9ebe821b57ccd9be371a49d8c92cb41abdc183c1dcb8132edd4fa0cd6ad017"
+  },
+  {
+   "id": "raiz-79",
+   "nome": "Tampo Arboreal de raiz alongada",
+   "url": "https://www.arboreal.com.br/modelos/raiz-79/",
+   "credito": "ArboREAL, raiz-79, https://www.arboreal.com.br/modelos/raiz-79/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    79.0,
+    47.0,
+    5.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/raiz-79.skp",
+   "sha256_skp": "92d10c311e19a78fe6b8c99fe76c5bbf4c51a668d7b8c0645130ca5ebd5b0caf",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/raiz-79.zip",
+   "sha256_dae_zip": "7508c5d758887d96dca1debde71d9d37f5a69c61d1714b61b79e4888dfb369bb"
+  },
+  {
+   "id": "circulo-41",
+   "nome": "Tampo circular Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/circulo-41/",
+   "credito": "ArboREAL, circulo-41, https://www.arboreal.com.br/modelos/circulo-41/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    41.0,
+    41.0,
+    6.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/circulo-41.skp",
+   "sha256_skp": "5524f38bc6b56b20e0f2a815d227b7d7a8c0d239ff17a4c5503c9afb89a82bfa",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/circulo-41.zip",
+   "sha256_dae_zip": "3a796a4e3a248190eef774d90f605c60979bdf2647d1f9c959acc30e5bd21f61"
+  },
+  {
+   "id": "margem-110",
+   "nome": "Tampo Arboreal com borda livre",
+   "url": "https://www.arboreal.com.br/modelos/margem-110/",
+   "credito": "ArboREAL, margem-110, https://www.arboreal.com.br/modelos/margem-110/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    110.0,
+    61.0,
+    6.5
+   ],
+   "faces": 972,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/margem-110.skp",
+   "sha256_skp": "469273c58ca02c868dd9a2256cb7a0a264a071ad73cef788cd9b0df3c2832b27",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/margem-110.zip",
+   "sha256_dae_zip": "91e591b5f58d3e4a6079df34a440a804a01cf93fd98b8f08a43ac3bbc48d7d9f"
+  },
+  {
+   "id": "seixo-39",
+   "nome": "Tampo triangular Arboreal",
+   "url": "https://www.arboreal.com.br/modelos/seixo-39/",
+   "credito": "ArboREAL, seixo-39, https://www.arboreal.com.br/modelos/seixo-39/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    39.0,
+    39.0,
+    6.5
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/seixo-39.skp",
+   "sha256_skp": "458782df24c0cbab9b282c6e11a73fe53efea17513f6384be7deefc38c780fa5",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/seixo-39.zip",
+   "sha256_dae_zip": "478f472e82573b2394a1e243c9c38112a8b6611dec7e024c832bb1f1e55b0903"
+  },
+  {
+   "id": "estreita-200",
+   "nome": "Tampo estreito Arboreal de borda livre",
+   "url": "https://www.arboreal.com.br/modelos/estreita-200/",
+   "credito": "ArboREAL, estreita-200, https://www.arboreal.com.br/modelos/estreita-200/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    200.0,
+    33.0,
+    6.0
+   ],
+   "faces": 972,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/estreita-200.skp",
+   "sha256_skp": "6657f0fce327d5bc82b39b43729fd7417f209cf1fdf3b338701c53b71d739ac5",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/estreita-200.zip",
+   "sha256_dae_zip": "794a8b8408cad61600187e303227fb6f854e2d53d3e11406269dd1b83e616c41"
+  },
+  {
+   "id": "orla-200",
+   "nome": "Tampo Arboreal em prancha de dois metros",
+   "url": "https://www.arboreal.com.br/modelos/orla-200/",
+   "credito": "ArboREAL, orla-200, https://www.arboreal.com.br/modelos/orla-200/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    200.0,
+    30.0,
+    7.0
+   ],
+   "faces": 972,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/orla-200.skp",
+   "sha256_skp": "3306b4d825fd8d74ee19537905e895442e2766ffa16cebaa0a16b7eaeb132006",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/orla-200.zip",
+   "sha256_dae_zip": "73885540dfcb999c6bb0cf7b793ef6ad094ea5199cf2242e637609cc5cd727c1"
+  },
+  {
+   "id": "linear-240",
+   "nome": "Tampo longo Arboreal com lateral reta",
+   "url": "https://www.arboreal.com.br/modelos/linear-240/",
+   "credito": "ArboREAL, linear-240, https://www.arboreal.com.br/modelos/linear-240/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    240.0,
+    34.0,
+    4.5
+   ],
+   "faces": 972,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/linear-240.skp",
+   "sha256_skp": "c4b01f8fc45696fc6c9a0a9129eb17ae89b3e8447d92e0a0d0b786ddac4e5a04",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/linear-240.zip",
+   "sha256_dae_zip": "38047d94e78910502ab8b5d7af55f5610935d62fded05d107f98d1f4f2d2b0c2"
+  },
+  {
+   "id": "curvo-230",
+   "nome": "Tampo Arboreal de perfil sinuoso",
+   "url": "https://www.arboreal.com.br/modelos/curvo-230/",
+   "credito": "ArboREAL, curvo-230, https://www.arboreal.com.br/modelos/curvo-230/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    230.0,
+    40.0,
+    4.5
+   ],
+   "faces": 972,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/curvo-230.skp",
+   "sha256_skp": "480431135ae47a878da20d31855fcfb26d388bc82584aba3c17158b5eac4ed2c",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/curvo-230.zip",
+   "sha256_dae_zip": "24ffd552f19ef93bb513b1aa8494a377a940349ca822bb9cbee3c5b4d2217e68"
+  },
+  {
+   "id": "anel-32",
+   "nome": "Tampo espesso Arboreal em tora",
+   "url": "https://www.arboreal.com.br/modelos/anel-32/",
+   "credito": "ArboREAL, anel-32, https://www.arboreal.com.br/modelos/anel-32/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    32.0,
+    32.0,
+    14.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/anel-32.skp",
+   "sha256_skp": "c1f56033d40fadbdd3bce72c7a903659017db14eee5713db0b19909bcd49ce46",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/anel-32.zip",
+   "sha256_dae_zip": "73bdbe68dbf44b59f96468dc422510295059ac5fc05811a0c9ded7d35331c7b9"
+  },
+  {
+   "id": "sulco-220",
+   "nome": "Tampo Arboreal de desenho longitudinal",
+   "url": "https://www.arboreal.com.br/modelos/sulco-220/",
+   "credito": "ArboREAL, sulco-220, https://www.arboreal.com.br/modelos/sulco-220/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    220.0,
+    44.0,
+    7.0
+   ],
+   "faces": 972,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/sulco-220.skp",
+   "sha256_skp": "5e6c4cd21605c0f5bed5f406cfc34f6881769119a8673769f82f66c6a961860d",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/sulco-220.zip",
+   "sha256_dae_zip": "f0592e81877b4302c2c4f205ac9570cef0bcbbd225b7b6023ac51e443860d880"
+  },
+  {
+   "id": "seixo-40",
+   "nome": "Tampo Arboreal de três cantos",
+   "url": "https://www.arboreal.com.br/modelos/seixo-40/",
+   "credito": "ArboREAL, seixo-40, https://www.arboreal.com.br/modelos/seixo-40/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    40.0,
+    38.0,
+    6.0
+   ],
+   "faces": 892,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/seixo-40.skp",
+   "sha256_skp": "0d00a4bbc59e741ecd3c171ba89b66470a408e27fecf926a8499d38d0bef9074",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/seixo-40.zip",
+   "sha256_dae_zip": "9106a7c2343d0a1ab9f044ce934e4f301d14eb58073cd7e45e64795f18dd56eb"
+  }
+ ],
+ "verificacao": "SketchUp C API, sem arquivos externos",
+ "observacao": "Nos tampos avulsos TP a altura é a espessura, sem apoios."
+}

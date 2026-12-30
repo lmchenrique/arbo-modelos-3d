@@ -34,7 +34,7 @@ def pack(files):
     return stream.getvalue()
 
 
-def make(work):
+def make(work, complementos=False):
     dae = work / "dae"
     native = work / "final"
     pub = work / "public/modelos/arquivos"
@@ -45,11 +45,17 @@ def make(work):
     tested = json.loads((native / "resultado.json").read_text())
     offline = json.loads((work / "isolado.json").read_text())
     rows = json.loads((dae / "modelos.json").read_text())
-    assert tested["concluido"] and offline["intacto"] and tested["versao"] == "21.1.331"
-    assert len({x["id"] for x in rows}) == len(rows) == 63
+    assert tested["concluido"] and tested["versao"] == "21.1.331"
+    if complementos:
+        assert offline["verificado"] == "SketchUp C API, sem arquivos externos"
+        assert all(min(m["pixels"]) >= 1024 for m in offline["modelos"])
+    else:
+        assert offline["intacto"]
+    assert len({x["id"] for x in rows}) == len(rows) == (19 if complementos else 63)
     rights = (HERE.parent / "RIGHTS.md").read_bytes()
     assert rights == (HERE.parent / "formas/RIGHTS.md").read_bytes()
-    docs = {"RIGHTS.md": rights, "README.md": (HERE / "README.md").read_bytes()}
+    readme = HERE.parent / "complementos/README.md" if complementos else HERE / "README.md"
+    docs = {"RIGHTS.md": rights, "README.md": readme.read_bytes()}
     all_dae = docs.copy()
     all_skp = docs.copy()
     info = []
@@ -117,7 +123,14 @@ def make(work):
         licenca="https://github.com/lmchenrique/arbo-modelos-3d/blob/main/RIGHTS.md",
         itens=info,
     )
+    if complementos:
+        data["verificacao"] = offline["verificado"]
+        data["observacao"] = "Nos tampos avulsos TP a altura é a espessura, sem apoios."
     meta = (json.dumps(data, ensure_ascii=False, indent=1) + "\n").encode()
+    if complementos:
+        (skp / "complementos.json").write_bytes(meta)
+        print(len(info), sum(x["faces"] for x in info))
+        return
     (skp / "catalogo.json").write_bytes(meta)
     for sub, kind, group in [(skp, "skp", all_skp), (collada, "dae", all_dae)]:
         zipdata = pack({**group, "catalogo.json": meta})
@@ -127,4 +140,4 @@ def make(work):
 
 
 if __name__ == "__main__":
-    make(Path(sys.argv[1]).resolve())
+    make(Path(sys.argv[1]).resolve(), "--complementos" in sys.argv[2:])

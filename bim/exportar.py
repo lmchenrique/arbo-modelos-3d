@@ -146,7 +146,7 @@ def export(path, model, parts, source_sha, wood_rgb):
     items = []
     for label, mat, vertices, faces, omitted in parts:
         key = mat["name"]
-        check(key in ("Pequia", "Grafite"), "Material desconhecido")
+        check(key in ("Pequia", "Grafite", "Cerne escuro"), "Material desconhecido")
         if key not in styles:
             if key == "Pequia":
                 rgb = wood_rgb

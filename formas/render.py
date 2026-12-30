@@ -1,11 +1,14 @@
 """Renders próprios de simulação. Blender 5.3 com Cycles e CPU."""
 
 import bpy, math, random, json, sys
+import os
 from pathlib import Path
 from mathutils import Vector
 from math import sin, cos, pi
 
 base = Path(__file__).resolve().parent
+if os.environ.get("ARBO_COMPLEMENTOS") == "1":
+    base = base.parent / "complementos"
 models = json.loads((base / "manifest.json").read_text())["models"]
 
 
@@ -105,11 +108,19 @@ def scene(m, ambient):
     v = Vector((-0.61, -1, 0.44 if ambient else 0.59)).normalized()
     if m["standard_key"].split("-")[3] != "0":
         v = Vector((-0.5, -1, 0.53 if ambient else 0.85)).normalized()
+    if m["type"]=="TP":
+        v=Vector((-.48,-1, .78 if ambient else 1.06)).normalized()
+        if ambient:
+            for o in sc.objects:
+                if o.type=="MESH":
+                    o.location.z+=.66
     bpy.ops.object.camera_add()
     cam = bpy.context.object
     sc.camera = cam
     cam.data.lens = 53 if ambient else 64
     target = Vector((0, 0, H * (0.66 if ambient else 0.55)))
+    if ambient and m["type"]=="TP":
+        target.z+=.63
     d = (L * 0.91 + W * 0.54) * (1.22 if m["type"]=="PO" else 0.92 if m["type"]=="SO" else 1) * 1.27
     d = max(d, (H + 0.3 * L + 0.43 * W) * 1.46)
     cam.location = target + v * (d * cam.data.lens / 36) * (1.32 if ambient else 1)
@@ -118,6 +129,13 @@ def scene(m, ambient):
     white = mat("Branco", (0.86, 0.84, 0.8))
     black = mat("Carvao", (0.042, 0.035, 0.028))
     if ambient:
+        if m["type"]=="TP":
+            # Cenografia separada, os arquivos de projeto levam apenas o tampo.
+            if L>1:
+                for side in (-1,1):
+                    block((side*.32*L,0,.33),(.06,W*.48,.66),black)
+            else:
+                lathe(0,0,0,[(.001,0),(.14,0),(.14,.017),(.045,.03),(.045,.655),(.084,.66),(.001,.66)],black)
         rng = random.Random(34)
         block((0, 0, -0.03), (40, 40, 0.055), black)
         floor = [mat("Carvalho", (a, 0.743 * a, a * 0.52)) for a in (0.43, 0.46, 0.48, 0.45, 0.5, 0.53)]
@@ -155,6 +173,8 @@ def scene(m, ambient):
         if m["type"] in ("BA","SO"):
             x = 0.5 * L + 0.26
             y = W * 0.4
+        if m["type"]=="TP":
+            x,y,top=L*.57+.26,W*.4,0
         lathe(
             x,
             y,
