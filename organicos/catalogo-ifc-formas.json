@@ -1,0 +1,291 @@
+{
+  "esquema": "IFC4",
+  "unidade": "mm",
+  "modelos": [
+    {
+      "id": "forquilha-540",
+      "arquivo": "ifc/forquilha-540.ifc",
+      "sha256": "48f9e635c9de2c771935e9464d1858a6111f88d5f66bc89a152956b3d9d05ba6",
+      "bytes": 36591,
+      "glb_sha256": "d6e5bb149d29a62e8ed9c24ac46fa9cccfa7753b7fa811b43629abd10bfceebf",
+      "guid": "3dByYH8YbVevST$jc6$u17",
+      "medidas_ifc_mm": [
+        5400.000095,
+        1100.000024,
+        750.0
+      ],
+      "erro_maximo_mm": 9.5e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 5,
+      "triangulos_ifc": 760,
+      "triangulos_reconstruidos": 760,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "disco-43",
+      "arquivo": "ifc/disco-43.ifc",
+      "sha256": "939121e96ecfbe02b2aac559592c9acf312553c107ce1d0c7c9234ad4086e538",
+      "bytes": 44584,
+      "glb_sha256": "7df323e335e491e9836c9278f09f10eebf29a9eeea7769ee105188c17a9d2f50",
+      "guid": "0vMm6O$C9G4AlqiX_JPVUB",
+      "medidas_ifc_mm": [
+        430.000007,
+        379.999995,
+        430.000007
+      ],
+      "erro_maximo_mm": 7e-06,
+      "z_minimo_mm": 0.0,
+      "partes": 2,
+      "triangulos_ifc": 952,
+      "triangulos_reconstruidos": 952,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "cerne-276",
+      "arquivo": "ifc/cerne-276.ifc",
+      "sha256": "b8626fc7f7ee94bcdbb14c5c2e502474067198aa85cd6ae141e0770825ef93e1",
+      "bytes": 54248,
+      "glb_sha256": "e9cf9c6c41a5bba13fa81c03c2e61481c2cb676a07f0b3b8b28dadb7f5e56eb2",
+      "guid": "2c9pgd0RXICOGmdhWL_G$Y",
+      "medidas_ifc_mm": [
+        2759.99999,
+        600.000024,
+        910.000026
+      ],
+      "erro_maximo_mm": 2.6e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 3,
+      "triangulos_ifc": 1186,
+      "triangulos_reconstruidos": 1186,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "dupla-174",
+      "arquivo": "ifc/dupla-174.ifc",
+      "sha256": "33a1b39c8717fadbdd2a9bb7e9c26ac5ce9f83108f90950246aedfb81ae38229",
+      "bytes": 40166,
+      "glb_sha256": "fcb9ac88922fcf1c3c03b69f7ff015f365e164e8ceddf2c31bea28510056bff0",
+      "guid": "2W5PLNXtnU8PsQupqHtS2P",
+      "medidas_ifc_mm": [
+        1740.00001,
+        579.999983,
+        750.0
+      ],
+      "erro_maximo_mm": 1.7e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 3,
+      "triangulos_ifc": 864,
+      "triangulos_reconstruidos": 864,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "radicular-135",
+      "arquivo": "ifc/radicular-135.ifc",
+      "sha256": "71012c628a2fa0631580bcec8f106866e2bfd5afd1892cc0f567f74c44cd51e9",
+      "bytes": 674284,
+      "glb_sha256": "532fc3b369997faf88d6a2125f39c783b2191cc8b2468694619d33f61fe4dcff",
+      "guid": "22Aeb$Vk5Lr89gAbF2Dioq",
+      "medidas_ifc_mm": [
+        1350.000024,
+        1340.000033,
+        409.999996
+      ],
+      "erro_maximo_mm": 3.3e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 49,
+      "triangulos_ifc": 15740,
+      "triangulos_reconstruidos": 15740,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "meia-272",
+      "arquivo": "ifc/meia-272.ifc",
+      "sha256": "719fa6724b96dd084ca8b580a7e051b2a3db2470deafa78c2436c7e63f63e8bb",
+      "bytes": 102875,
+      "glb_sha256": "6788b3bb21ab605381a281a03d9047e665c456b88343d0a7431eaec90fd91154",
+      "guid": "0w61J9DfTNRuoKO8zz0iPF",
+      "medidas_ifc_mm": [
+        2720.000029,
+        400.000006,
+        449.999988
+      ],
+      "erro_maximo_mm": 2.9e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 7,
+      "triangulos_ifc": 2302,
+      "triangulos_reconstruidos": 2302,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "feixe-78",
+      "arquivo": "ifc/feixe-78.ifc",
+      "sha256": "a00566765f7721db95416e7e71144224c5e8505c6338ff9f5cd0e924c54cf92f",
+      "bytes": 120245,
+      "glb_sha256": "80a083d9e828e49e90b04def498ec7c1595015aeebf5341128234e9681ba7ee8",
+      "guid": "3VGGrXVVbL3ey6i2Bf7s2l",
+      "medidas_ifc_mm": [
+        779.999971,
+        560.000002,
+        810.000002
+      ],
+      "erro_maximo_mm": 2.9e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 8,
+      "triangulos_ifc": 2848,
+      "triangulos_reconstruidos": 2848,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "prisma-44",
+      "arquivo": "ifc/prisma-44.ifc",
+      "sha256": "0646ced0d0d7edfe17168bfb6d624bd8d9b1b044c5f0164075093797cabd1587",
+      "bytes": 8595,
+      "glb_sha256": "cd9e181ac3bebcbf6f27586adf07fd65aa265c4881959f982bd806250c2c3901",
+      "guid": "2PFhSH78vPtBeJQ5MK4k7G",
+      "medidas_ifc_mm": [
+        439.999998,
+        439.999998,
+        699.999988
+      ],
+      "erro_maximo_mm": 1.2e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 2,
+      "triangulos_ifc": 92,
+      "triangulos_reconstruidos": 92,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "fragmento-35",
+      "arquivo": "ifc/fragmento-35.ifc",
+      "sha256": "b2dfe049e0f4795e947faa93a7a849b1047217b62178ff334b9d5b295a87dfd7",
+      "bytes": 144339,
+      "glb_sha256": "68ef261b5e37ddf591a7be9e51c30a614e6e5baeb7e95faeddfa81492370c721",
+      "guid": "1Y9kvph5LH1ug$goCeth_1",
+      "medidas_ifc_mm": [
+        349.999994,
+        349.999994,
+        349.999994
+      ],
+      "erro_maximo_mm": 6e-06,
+      "z_minimo_mm": 0.0,
+      "partes": 9,
+      "triangulos_ifc": 3420,
+      "triangulos_reconstruidos": 3420,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "recorte-156",
+      "arquivo": "ifc/recorte-156.ifc",
+      "sha256": "92afed8e95cfe49503cfd3d8ae01d840013c80c2062eb3ca36143dc5deab2c9c",
+      "bytes": 76355,
+      "glb_sha256": "144b4ecf214d710512179a08ae899e9224a6395d21215b5fbfa4d771c90e288c",
+      "guid": "0kl9kJmZnO5xdQFkuPxWLu",
+      "medidas_ifc_mm": [
+        1559.999943,
+        639.999986,
+        349.999994
+      ],
+      "erro_maximo_mm": 5.7e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 5,
+      "triangulos_ifc": 1788,
+      "triangulos_reconstruidos": 1788,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "inteiro-350",
+      "arquivo": "ifc/inteiro-350.ifc",
+      "sha256": "f05be301792ca74d29a091b61ed491e9b3c21d3717e816adfc6640875a1fc9ca",
+      "bytes": 53149,
+      "glb_sha256": "d2197c8993a713e89109d58bf731ced4c0f0ec6c26b104ab51bdf2fc41acad02",
+      "guid": "3KANlxJZbPufZaSq$Jqsoi",
+      "medidas_ifc_mm": [
+        3500.0,
+        1120.000005,
+        460.000008
+      ],
+      "erro_maximo_mm": 8e-06,
+      "z_minimo_mm": 0.0,
+      "partes": 3,
+      "triangulos_ifc": 1186,
+      "triangulos_reconstruidos": 1186,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "radicular-220",
+      "arquivo": "ifc/radicular-220.ifc",
+      "sha256": "9ceb5ac1ca168e3937783ffcf978a961752b17a21a1bfa37aa858bd1e808a8bf",
+      "bytes": 920269,
+      "glb_sha256": "1de2b34eefdb586289ccf494e687f715a847b05f517436026d52c5cd3761a805",
+      "guid": "0mysU63RXOGvQBu3oC6zdz",
+      "medidas_ifc_mm": [
+        2200.000048,
+        1899.999976,
+        479.999989
+      ],
+      "erro_maximo_mm": 4.8e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 67,
+      "triangulos_ifc": 21500,
+      "triangulos_reconstruidos": 21500,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "cubas-30",
+      "arquivo": "ifc/cubas-30.ifc",
+      "sha256": "b9b5b16facfa53de74e573e8c5289a40be706713eb716e1cbaa2e87f172527f4",
+      "bytes": 108595,
+      "glb_sha256": "72bb59090617c52a3ee964a3941d639975131ab3089bdf77642b58342f98973f",
+      "guid": "1vWmZMjCrIufhInkySogsi",
+      "medidas_ifc_mm": [
+        300.000012,
+        219.999999,
+        70.0
+      ],
+      "erro_maximo_mm": 1.2e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 4,
+      "triangulos_ifc": 2488,
+      "triangulos_reconstruidos": 2488,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "concha-55",
+      "arquivo": "ifc/concha-55.ifc",
+      "sha256": "97d4d0161ea546a0b9cbbe2d17ca8a6826be820238b34022debe9ec5450abf5b",
+      "bytes": 49427,
+      "glb_sha256": "183a3fb4f2d19a2766eb1498f0b43d68024daf785ff1ce5c51b3a8518268fd2a",
+      "guid": "29afv4ZAzMgR3VJWmFf15C",
+      "medidas_ifc_mm": [
+        550.000012,
+        509.99999,
+        150.000006
+      ],
+      "erro_maximo_mm": 1.2e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 1,
+      "triangulos_ifc": 1052,
+      "triangulos_reconstruidos": 1052,
+      "triangulos_area_zero_omitidos": 0
+    },
+    {
+      "id": "encosto-127",
+      "arquivo": "ifc/encosto-127.ifc",
+      "sha256": "8be6b6b17409be5f1ca0fa12013a0a498cc6480a3dd5997f36abef7bb95d5620",
+      "bytes": 33619,
+      "glb_sha256": "2cb424205a7163c39820316a1ff3b51197ca9b77c0d09e9d541d3250f3f1f3df",
+      "guid": "0q5eW_rIbNWfIRYRvZ7v$k",
+      "medidas_ifc_mm": [
+        1269.999981,
+        629.999995,
+        1549.999952
+      ],
+      "erro_maximo_mm": 4.8e-05,
+      "z_minimo_mm": 0.0,
+      "partes": 1,
+      "triangulos_ifc": 696,
+      "triangulos_reconstruidos": 696,
+      "triangulos_area_zero_omitidos": 0
+    }
+  ]
+}

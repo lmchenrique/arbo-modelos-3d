@@ -12,6 +12,8 @@ from ezdxf import bbox
 root = Path(__file__).resolve().parent
 if os.environ.get("ARBO_COMPLEMENTOS") == "1":
     root = root.parent / "complementos"
+elif os.environ.get("ARBO_ORGANICOS") == "1":
+    root = root.parent / "organicos"
 manifest = json.loads((root / "manifest.json").read_text())
 for m in manifest["models"]:
     f = m["files"]

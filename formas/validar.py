@@ -9,6 +9,8 @@ from zipfile import ZipFile
 base = Path(__file__).resolve().parent
 if os.environ.get("ARBO_COMPLEMENTOS") == "1":
     base = base.parent / "complementos"
+elif os.environ.get("ARBO_ORGANICOS") == "1":
+    base = base.parent / "organicos"
 catalog = json.loads((base / "manifest.json").read_text())
 checked = 0
 for item in catalog["models"]:

@@ -181,10 +181,12 @@ def dae(code, text, texture, color):
     return tostring(doc, encoding="utf-8", xml_declaration=True), count
 
 
-def build(out, complementos=False):
+def build(out, complementos=False, organicos=False):
+    if complementos and organicos:
+        raise ValueError("Selecione uma coleção por vez.")
     out.mkdir(exist_ok=True, parents=True)
     rows = []
-    for folder in ((ROOT / "complementos",) if complementos else (ROOT, ROOT / "formas")):
+    for folder in ((ROOT / "organicos",) if organicos else (ROOT / "complementos",) if complementos else (ROOT, ROOT / "formas")):
         hashes = {
             k: v
             for v, k in [
@@ -234,10 +236,10 @@ def build(out, complementos=False):
                     colecao="fabrica" if folder == ROOT else "referencia_visual",
                 )
             )
-    check(len({m["id"] for m in rows}) == len(rows) == (19 if complementos else 63), "Quantidade")
+    check(len({m["id"] for m in rows}) == len(rows) == (15 if organicos else 19 if complementos else 63), "Quantidade")
     (out / "modelos.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False))
     print(len(rows), sum(m["faces"] for m in rows))
 
 
 if __name__ == "__main__":
-    build(Path(sys.argv[1]), "--complementos" in sys.argv[2:])
+    build(Path(sys.argv[1]), "--complementos" in sys.argv[2:], "--organicos" in sys.argv[2:])

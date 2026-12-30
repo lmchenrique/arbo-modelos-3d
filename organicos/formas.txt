@@ -1,0 +1,15 @@
+forquilha-540|BA|forquilha|540|110|75|0|Banco Arboreal de tronco bifurcado|Arboreal forked log bench|Tronco comprido com ramificação em uma extremidade. Os 75 cm indicam a altura do conjunto e não a do assento
+disco-43|AP|disco|43|38|43|0|Aparador compacto Arboreal em disco|Arboreal compact round stand|Volume circular de topo com contorno assimétrico sobre um apoio central. Confirme o desenho da base na peça disponível
+cerne-276|BL|cerne|276|60|91|0|Bloco Arboreal de tronco longitudinal|Arboreal longitudinal timber block|Tronco deitado com faces planas e marcas escuras no topo da fibra. Os vazios da madeira são sugeridos pela cor
+dupla-174|BT|dupla|174|58|75|0|Base Arboreal de tronco duplo|Arboreal twin trunk base|Dois apoios de corte transversal ligados na parte inferior. A base é mostrada sem tampo
+radicular-135|MC|radicular|135|134|41|0|Mesa de centro Arboreal de raiz compacta|Arboreal compact root coffee table|Raízes ramificadas em volta de um núcleo baixo. A malha não contém vidro. Confira a configuração da peça real
+meia-272|BA|meia|272|40|45|0|Banco Arboreal de meia tora|Arboreal half log bench|Assento comprido de seção arredondada embaixo, com dois apoios metálicos delgados
+feixe-78|BT|feixe|78|56|81|0|Base Arboreal em feixe de troncos|Arboreal bundled trunk base|Conjunto de cortes verticais com borda irregular. O bloco mostra os volumes sem reproduzir a pintura ou o tampo
+prisma-44|BL|prisma|44|44|70|0|Bloco Arboreal em prisma vertical|Arboreal solid wood plinth|Prisma compacto de madeira com veio vertical. A textura é ilustrativa
+fragmento-35|ES|fragmento|35|35|35|0|Escultura Arboreal de madeira natural|Arboreal sculptural wood fragment|Recortes de altura desigual sugerem a silhueta de uma tora aberta no centro
+recorte-156|BA|recorte|156|64|35|0|Banco baixo Arboreal de borda recortada|Arboreal low live edge bench|Assento de contorno livre com quatro pés escuros. A projeção considera a maior largura
+inteiro-350|BA|inteiro|350|112|46|0|Banco Arboreal de tronco inteiro|Arboreal full log bench|Banco longo e maciço com duas faces serradas. O cerne escuro indica a posição aproximada da cavidade
+radicular-220|MC|radicular|220|190|48|0|Mesa de centro Arboreal de raiz ampla|Arboreal broad root coffee table|Estudo de raízes largas com ramificações laterais. A malha não contém vidro. Confira a configuração da peça real
+cubas-30|CO|cubas|30|22|7|0|Comedouro duplo Arboreal de madeira|Arboreal twin pet feeder|Base de madeira inclinada com duas cubas ilustrativas. Confira tamanhos e itens incluídos
+concha-55|GA|concha|55|51|15|0|Gamela Arboreal em concha|Arboreal carved wooden bowl|Bacia rasa de contorno arredondado e bordo assimétrico para compor um ambiente
+encosto-127|PO|encosto|127|63|155|0|Poltrona Arboreal de encosto alto|Arboreal sculpted high back chair|Perfil contínuo inclinado com assento escavado. A altura corresponde ao ponto mais alto do encosto

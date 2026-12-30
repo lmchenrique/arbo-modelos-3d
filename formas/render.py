@@ -9,6 +9,8 @@ from math import sin, cos, pi
 base = Path(__file__).resolve().parent
 if os.environ.get("ARBO_COMPLEMENTOS") == "1":
     base = base.parent / "complementos"
+elif os.environ.get("ARBO_ORGANICOS") == "1":
+    base = base.parent / "organicos"
 models = json.loads((base / "manifest.json").read_text())["models"]
 
 
@@ -114,6 +116,11 @@ def scene(m, ambient):
             for o in sc.objects:
                 if o.type=="MESH":
                     o.location.z+=.66
+    organic=base.name=="organicos"
+    if organic and m['type'] in ('GA','CO','MC','BT','ES'):
+        v=Vector((-.53,-1,.69 if ambient else .86)).normalized()
+    if organic and m['type']=='PO':
+        v=Vector((-.56,-1,.23)).normalized()
     bpy.ops.object.camera_add()
     cam = bpy.context.object
     sc.camera = cam
@@ -122,6 +129,7 @@ def scene(m, ambient):
     if ambient and m["type"]=="TP":
         target.z+=.63
     d = (L * 0.91 + W * 0.54) * (1.22 if m["type"]=="PO" else 0.92 if m["type"]=="SO" else 1) * 1.27
+    if organic and H>L: d=max(d,1.85*H)
     d = max(d, (H + 0.3 * L + 0.43 * W) * 1.46)
     cam.location = target + v * (d * cam.data.lens / 36) * (1.32 if ambient else 1)
     face(cam, target)
@@ -170,7 +178,7 @@ def scene(m, ambient):
         x = L * 0.24 if L > 1.05 else 0.52 * L + 0.25
         y = 0.54 * W + 0.17 if L < 1.05 else W * 0.09
         top = H if L > 1.05 and m["type"] not in ("BA", "SO") else 0
-        if m["type"] in ("BA","SO"):
+        if organic or m["type"] in ("BA","SO"):
             x = 0.5 * L + 0.26
             y = W * 0.4
         if m["type"]=="TP":

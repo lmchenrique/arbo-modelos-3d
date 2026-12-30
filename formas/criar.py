@@ -8,6 +8,8 @@ from mathutils import Vector
 root=Path(__file__).resolve().parent
 if os.environ.get("ARBO_COMPLEMENTOS") == "1":
     root = root.parent / "complementos"
+elif os.environ.get("ARBO_ORGANICOS") == "1":
+    root = root.parent / "organicos"
 for pasta in ('models','images','ifc'):
     (root/pasta).mkdir(exist_ok=True)
 
@@ -20,16 +22,17 @@ def material(nome,cor):
     n.inputs['Roughness'].default_value=.43
     return m
 
-def mesh(nome,loops,m,axis=0):
+def mesh(nome,loops,m,axis=0,loop=False):
     n=len(loops[0])
     verts=sum(loops,[])
     end=len(verts)-n
     faces=[list(reversed(range(n))),list(range(end,end+n))]
-    for k in range(0,end,n):
+    if loop: faces=[]
+    for k in range(0,len(verts) if loop else end,n):
         for i in range(n):
             a=k+i
             b=k+(i+1)%n
-            faces.append([a,b,b+n,a+n])
+            faces.append([a,b,(b+n)%len(verts),(a+n)%len(verts)])
     data=bpy.data.meshes.new(nome)
     data.from_pydata(verts,[],faces)
     bm=bmesh.new()
@@ -210,7 +213,7 @@ for row in (root/'formas.txt').read_text().splitlines():
     L,W,H,T=[a/100 for a in [l,w,h,t]]
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bpy.context.preferences.filepaths.save_version=0
-    radial=k in ('anel','bolacha','raiz','ramo','semente','tora','fatia','grampo','trevo')
+    radial=k in ('disco','dupla','feixe','fragmento','concha','anel','bolacha','raiz','ramo','semente','tora','fatia','grampo','trevo')
     texture='models/pequia-'+('tora' if radial else 'cerne')+'.jpg'
     shutil.copyfile(root.parent/texture,root/texture)
     steel=material('Grafite',(.026,.022,.019))
@@ -218,7 +221,13 @@ for row in (root/'formas.txt').read_text().splitlines():
     tex=wood.node_tree.nodes.new('ShaderNodeTexImage')
     tex.image=bpy.data.images.load(str(root/texture))
     wood.node_tree.links.new(tex.outputs[0],wood.node_tree.nodes.get('Principled BSDF').inputs[0])
-    build(k)
+    if root.name=="organicos":
+        import sys
+        sys.path.insert(0,str(root))
+        import volumes
+        volumes.make(k,L,W,H,mesh,slab,box,wood,steel,material)
+    else:
+        build(k)
     files={ext:'models/'+slug+'.'+ext for ext in ['glb','obj','mtl','stl','blend','usdz']}
     files.update(texture=texture,studio='images/'+slug+'-studio.jpg',ambient='images/'+slug+'-ambient.jpg')
     def dest(ext):
@@ -251,12 +260,12 @@ for row in (root/'formas.txt').read_text().splitlines():
             data = data.replace(segment, b"_" * len(segment))
     path.write_bytes(data)
     models.append(dict(id=slug,name=pt,name_en=en,type=typ,standard_key='forma-'+k+'-livre-0-A',
-        dimensions_cm=dict(length=l,width=w,height=h),thickness_cm=t,files=files,
+        dimensions_cm=dict(length=l,width=w,height=h),thickness_cm=t or None,files=files,
         material='Pequiá ilustrativo',description=desc+'.',is_reference=True,sku=None,
         source_url='https://www.arboreal.com.br/modelos/#formas',
         specification=dict(family=k,cut='corte transversal' if radial else 'prancha',
-            surface='forma de estudo',edge='contorno ilustrativo',assembly='tampo avulso, sem base' if typ=='TP' else 'apoios ilustrativos',footprint_m2_max=round(l*w/10000,4)),
-        suggested_rooms={'TP':['hall','sala de estar'],'BA':['hall','sala de jantar'],'SO':['sala de estar'],'PO':['sala de estar'],'MJ':['sala de jantar'],'MC':['sala de estar'],'AP':['hall','sala de jantar']}[typ],
+            surface='forma de estudo',edge='contorno ilustrativo',assembly='base sem tampo' if typ=='BT' else 'estudo de volume' if root.name=='organicos' else 'tampo avulso, sem base' if typ=='TP' else 'apoios ilustrativos',footprint_m2_max=round(l*w/10000,4)),
+        suggested_rooms={'BT':['sala de jantar'],'BL':['hall'],'ES':['sala de estar'],'GA':['sala de jantar'],'CO':['cozinha'],'TP':['hall','sala de estar'],'BA':['hall','sala de jantar'],'SO':['sala de estar'],'PO':['sala de estar'],'MJ':['sala de jantar'],'MC':['sala de estar'],'AP':['hall','sala de jantar']}[typ],
         design_context=['brasileiro contemporâneo','madeira maciça','natural']))
     print('PRONTO',slug,flush=True)
 (root/'manifest.json').write_text(json.dumps(dict(version=1,models=models),ensure_ascii=False,indent=2))
