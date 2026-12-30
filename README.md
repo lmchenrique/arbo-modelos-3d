@@ -28,7 +28,7 @@ configs:
 
 ![Mesa Curva Arboreal de madeira maciça, visualização de projeto](images/curva-270-ambient.jpg)
 
-São 21 mesas de jantar, sete mesas de centro, uma mesa lateral, sete aparadores e dois bancos. Cada bloco representa uma família de peças padrão da ArboREAL. As medidas foram escolhidas para estudos de distribuição dos móveis no ambiente. A forma da borda, a base, a tonalidade, os veios e o brancal são aproximações geradas para visualização. As imagens são renders, inclusive os ambientes e objetos de decoração.
+São 21 mesas de jantar, sete mesas de centro, uma mesa lateral, oito aparadores e dois bancos. Cada bloco representa uma família de peças padrão da ArboREAL. As medidas foram escolhidas para estudos de distribuição dos móveis no ambiente. A forma da borda, a base, a tonalidade, os veios e o brancal são aproximações geradas para visualização. As imagens são renders, inclusive os ambientes e objetos de decoração.
 
 Para especificar uma compra, abra a categoria em `source_url` no [site da ArboREAL](https://www.arboreal.com.br/). Verifique medidas finais, foto da peça, acabamento, estoque, valor, transporte e montagem com o fornecedor. Os arquivos são representações para projeto, sem cálculo estrutural, ferragens executivas ou instruções de fabricação.
 
@@ -71,6 +71,7 @@ As medidas seguem a ordem comprimento × largura máxima × altura em centímetr
 | [Aparador reto Arboreal com brancal](images/ap-140-studio.jpg) | 140 × 40 × 83 | [GLB](models/ap-140.glb) · [USDZ](models/ap-140.usdz) · [BLEND](models/ap-140.blend) · [STL](models/ap-140.stl) · [OBJ](models/ap-140.obj) · [DXF](models/ap-140.dxf) |
 | [Aparador Arboreal de madeira maciça](images/ap-160-studio.jpg) | 160 × 43 × 84 | [GLB](models/ap-160.glb) · [USDZ](models/ap-160.usdz) · [BLEND](models/ap-160.blend) · [STL](models/ap-160.stl) · [OBJ](models/ap-160.obj) · [DXF](models/ap-160.dxf) |
 | [Aparador orgânico Arboreal](images/ap-170-studio.jpg) | 170 × 43 × 86 | [GLB](models/ap-170.glb) · [USDZ](models/ap-170.usdz) · [BLEND](models/ap-170.blend) · [STL](models/ap-170.stl) · [OBJ](models/ap-170.obj) · [DXF](models/ap-170.dxf) |
+| [Aparador Arboreal com aresta boleada](images/ap-175-studio.jpg) | 175 × 41 × 85 | [GLB](models/ap-175.glb) · [USDZ](models/ap-175.usdz) · [BLEND](models/ap-175.blend) · [STL](models/ap-175.stl) · [OBJ](models/ap-175.obj) · [DXF](models/ap-175.dxf) |
 | [Aparador Arboreal com casca para cima](images/ap-180-studio.jpg) | 180 × 45 × 84 | [GLB](models/ap-180.glb) · [USDZ](models/ap-180.usdz) · [BLEND](models/ap-180.blend) · [STL](models/ap-180.stl) · [OBJ](models/ap-180.obj) · [DXF](models/ap-180.dxf) |
 | [Aparador reto Arboreal](images/ap-200-studio.jpg) | 200 × 45 × 85 | [GLB](models/ap-200.glb) · [USDZ](models/ap-200.usdz) · [BLEND](models/ap-200.blend) · [STL](models/ap-200.stl) · [OBJ](models/ap-200.obj) · [DXF](models/ap-200.dxf) |
 | [Aparador Arboreal com casca para baixo](images/ap-210-studio.jpg) | 210 × 48 × 86 | [GLB](models/ap-210.glb) · [USDZ](models/ap-210.usdz) · [BLEND](models/ap-210.blend) · [STL](models/ap-210.stl) · [OBJ](models/ap-210.obj) · [DXF](models/ap-210.dxf) |

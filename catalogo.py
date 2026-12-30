@@ -46,6 +46,7 @@ for row in manifest["models"]:
             "3": "reta e orgânica",
             "4": "reta e casca para cima",
             "5": "reta e casca para baixo",
+            "7": "arredondada padrão 2, aresta boleada de raio pequeno",
             "9": "chanfro para baixo",
             "A": "Clean",
         }[edge],

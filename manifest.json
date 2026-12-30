@@ -1817,6 +1817,54 @@
         "natural",
         "linhas retas"
       ]
+    },
+    {
+      "id": "ap-175",
+      "name": "Aparador Arboreal com aresta boleada",
+      "name_en": "Bullnose Console Arboreal",
+      "standard_key": "estreito-P-S-0-7",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 175,
+        "width": 41,
+        "height": 85
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá sem brancal",
+      "description": "Prancha, laterais retas com aresta boleada de raio pequeno, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-175.glb",
+        "obj": "models/ap-175.obj",
+        "mtl": "models/ap-175.mtl",
+        "stl": "models/ap-175.stl",
+        "blend": "models/ap-175.blend",
+        "usdz": "models/ap-175.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/ap-175-studio.jpg",
+        "ambient": "images/ap-175-ambient.jpg",
+        "dxf": "models/ap-175.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": false,
+        "surface": "inteiriço",
+        "edge": "arredondada padrão 2, aresta boleada de raio pequeno",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.7175
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
     }
   ],
   "units": {

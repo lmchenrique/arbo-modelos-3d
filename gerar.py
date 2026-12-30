@@ -434,6 +434,10 @@ rows.extend(
         ),
     ]
 )
+rows.append((
+    "ap-175", "AP", "estreito-P-S-0-7", 175, 41, 85, 6,
+    "Aparador Arboreal com aresta boleada", "Bullnose Console Arboreal"
+))
 groups = {
     "MJ": "mesas-de-jantar",
     "MC": "mesas-de-centro",
@@ -580,7 +584,11 @@ def surface(name, loops, side=0):
     o = bpy.data.objects.new(name, d)
     bpy.context.collection.objects.link(o)
     d.materials.append(wood)
-    bevel(o, 0.016 if edge == "A" else 0.004)
+    if edge == "7":
+        # Aresta boleada de referência. O raio executivo varia na produção.
+        bevel(o, 0.0175)
+    else:
+        bevel(o, 0.016 if edge == "A" else 0.004)
     # A largura final é medida nas bordas externas depois da usinagem de referência.
     for axis, length in enumerate([L, W / 2 if side else W]):
         lo = min(v.co[axis] for v in d.vertices)
@@ -665,16 +673,18 @@ def build():
             a = pi * k / 48
             path.append((-L / 2 + R * (1 - cos(a)), H - R + R * sin(a), -cos(a), sin(a)))
     path += [(-L / 2 + R + (L - R) * i / 96, H, 0, 1) for i in range(97)]
+    if edge == "7":
+        path = [path[0], path[-1]]
     loops = []
     for k, (x, z, nx, nz) in enumerate(path):
         a = k / len(path)
         y1 = 0.025 * sin(7 * a + 0.2) + 0.016 * sin(17 * a - 0.4) + 0.003 * cos(46 * a)
         y2 = 0.027 * cos(6 * a - 0.1) - 0.014 * sin(23 * a) + 0.005 * sin(55 * a)
-        if edge in ["2", "9", "A"]:
+        if edge in ["2", "7", "9", "A"]:
             y1 = y2 = 0
         if edge in ["3", "4", "5"]:
             y2 = 0
-        skew = 0 if edge in ["2", "3", "A"] else min(0.033, T * 0.42)
+        skew = 0 if edge in ["2", "3", "7", "A"] else min(0.033, T * 0.42)
         top = skew if edge in ["1", "4"] else 0
         bottom = skew - top
         loops.append(
@@ -767,6 +777,7 @@ for slug, typ, key, l, w, h, t, pt, en in rows:
     path.write_bytes(data)
     wood_name = "Pequiá " + ("com" if pale else "sem") + " brancal"
     shape = {
+        "7": "laterais retas com aresta boleada de raio pequeno",
         "A": "borda Clean com cantos suavizados",
         "9": "chanfro para baixo",
         "3": "uma borda reta e outra orgânica",
