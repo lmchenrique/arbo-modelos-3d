@@ -24,6 +24,9 @@ configs:
 
 # ArboREAL | Móveis em escala para projetos de interiores
 
+A biblioteca tem duas coleções. Além dos 39 padrões desta página, há [24 formas observadas no catálogo](formas/README.md), incluindo bancos de tora, mesas de jantar redondas, poltronas e sofá de canto. Cada estudo traz imagens de estúdio e ambiente, sete formatos e dimensões próprias. Para consultar todos os 63 modelos, use o [catálogo JSON](https://www.arboreal.com.br/modelos/catalogo.json).
+
+
 [Catálogo JSON](manifest.json) · [Metadados JSONL](metadata.jsonl) · [Condições de uso](RIGHTS.md) · [English](#english)
 
 ![Mesa Curva Arboreal de madeira maciça, visualização de projeto](images/curva-270-ambient.jpg)

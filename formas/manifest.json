@@ -1,0 +1,1184 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "tora-40",
+      "name": "Banco Arboreal em tora",
+      "name_en": "Arboreal log stool",
+      "type": "BA",
+      "standard_key": "forma-tora-livre-0-A",
+      "dimensions_cm": {
+        "length": 40.0,
+        "width": 40.0,
+        "height": 45.0
+      },
+      "thickness_cm": 44.0,
+      "files": {
+        "glb": "models/tora-40.glb",
+        "obj": "models/tora-40.obj",
+        "mtl": "models/tora-40.mtl",
+        "stl": "models/tora-40.stl",
+        "blend": "models/tora-40.blend",
+        "usdz": "models/tora-40.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/tora-40-studio.jpg",
+        "ambient": "images/tora-40-ambient.jpg",
+        "dxf": "models/tora-40.dxf",
+        "ifc": "ifc/tora-40.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Corte transversal com base recuada e lateral natural.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "tora",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.16
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "ponte-275",
+      "name": "Banco Arboreal com laterais inteiras",
+      "name_en": "Arboreal waterfall bench",
+      "type": "BA",
+      "standard_key": "forma-ponte-livre-0-A",
+      "dimensions_cm": {
+        "length": 275.0,
+        "width": 70.0,
+        "height": 46.0
+      },
+      "thickness_cm": 7.0,
+      "files": {
+        "glb": "models/ponte-275.glb",
+        "obj": "models/ponte-275.obj",
+        "mtl": "models/ponte-275.mtl",
+        "stl": "models/ponte-275.stl",
+        "blend": "models/ponte-275.blend",
+        "usdz": "models/ponte-275.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/ponte-275-studio.jpg",
+        "ambient": "images/ponte-275-ambient.jpg",
+        "dxf": "models/ponte-275.dxf",
+        "ifc": "ifc/ponte-275.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Assento longo entre duas laterais de madeira.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "ponte",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 1.925
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "semente-29",
+      "name": "Mesa de centro Arboreal em meia esfera",
+      "name_en": "Arboreal half sphere coffee table",
+      "type": "MC",
+      "standard_key": "forma-semente-livre-0-A",
+      "dimensions_cm": {
+        "length": 29.0,
+        "width": 29.0,
+        "height": 23.0
+      },
+      "thickness_cm": 23.0,
+      "files": {
+        "glb": "models/semente-29.glb",
+        "obj": "models/semente-29.obj",
+        "mtl": "models/semente-29.mtl",
+        "stl": "models/semente-29.stl",
+        "blend": "models/semente-29.blend",
+        "usdz": "models/semente-29.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/semente-29-studio.jpg",
+        "ambient": "images/semente-29-ambient.jpg",
+        "dxf": "models/semente-29.dxf",
+        "ifc": "ifc/semente-29.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Corpo torneado grafite com madeira de topo aparente.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "semente",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.0841
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "semente-43",
+      "name": "Mesa de centro Arboreal em meia esfera baixa",
+      "name_en": "Arboreal shallow bowl coffee table",
+      "type": "MC",
+      "standard_key": "forma-semente-livre-0-A",
+      "dimensions_cm": {
+        "length": 43.0,
+        "width": 43.0,
+        "height": 22.0
+      },
+      "thickness_cm": 22.0,
+      "files": {
+        "glb": "models/semente-43.glb",
+        "obj": "models/semente-43.obj",
+        "mtl": "models/semente-43.mtl",
+        "stl": "models/semente-43.stl",
+        "blend": "models/semente-43.blend",
+        "usdz": "models/semente-43.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/semente-43-studio.jpg",
+        "ambient": "images/semente-43-ambient.jpg",
+        "dxf": "models/semente-43.dxf",
+        "ifc": "ifc/semente-43.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Perfil baixo de contorno arredondado com lateral grafite.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "semente",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.1849
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "semente-49",
+      "name": "Mesa de centro Arboreal de topo ovalado",
+      "name_en": "Arboreal oval bowl coffee table",
+      "type": "MC",
+      "standard_key": "forma-semente-livre-0-A",
+      "dimensions_cm": {
+        "length": 49.5,
+        "width": 48.5,
+        "height": 30.0
+      },
+      "thickness_cm": 30.0,
+      "files": {
+        "glb": "models/semente-49.glb",
+        "obj": "models/semente-49.obj",
+        "mtl": "models/semente-49.mtl",
+        "stl": "models/semente-49.stl",
+        "blend": "models/semente-49.blend",
+        "usdz": "models/semente-49.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/semente-49-studio.jpg",
+        "ambient": "images/semente-49-ambient.jpg",
+        "dxf": "models/semente-49.dxf",
+        "ifc": "ifc/semente-49.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Topo de madeira transversal e lateral escura abaulada.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "semente",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.2401
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "disco-180",
+      "name": "Mesa redonda Arboreal de madeira maciça",
+      "name_en": "Arboreal round solid wood dining table",
+      "type": "MJ",
+      "standard_key": "forma-disco-livre-0-A",
+      "dimensions_cm": {
+        "length": 180.0,
+        "width": 180.0,
+        "height": 75.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/disco-180.glb",
+        "obj": "models/disco-180.obj",
+        "mtl": "models/disco-180.mtl",
+        "stl": "models/disco-180.stl",
+        "blend": "models/disco-180.blend",
+        "usdz": "models/disco-180.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/disco-180-studio.jpg",
+        "ambient": "images/disco-180-ambient.jpg",
+        "dxf": "models/disco-180.dxf",
+        "ifc": "ifc/disco-180.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Tampo redondo de veio longitudinal com pedestal central de estudo.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "disco",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 3.24
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "disco-160",
+      "name": "Mesa de jantar redonda Arboreal",
+      "name_en": "Arboreal round dining table",
+      "type": "MJ",
+      "standard_key": "forma-disco-livre-0-A",
+      "dimensions_cm": {
+        "length": 160.0,
+        "width": 160.0,
+        "height": 75.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/disco-160.glb",
+        "obj": "models/disco-160.obj",
+        "mtl": "models/disco-160.mtl",
+        "stl": "models/disco-160.stl",
+        "blend": "models/disco-160.blend",
+        "usdz": "models/disco-160.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/disco-160-studio.jpg",
+        "ambient": "images/disco-160-ambient.jpg",
+        "dxf": "models/disco-160.dxf",
+        "ifc": "ifc/disco-160.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Tampo circular sobre pedestal. A altura de projeto é ilustrativa.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "disco",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 2.56
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "fatia-130",
+      "name": "Mesa de jantar Arboreal em fatia de tora",
+      "name_en": "Arboreal crosscut slab dining table",
+      "type": "MJ",
+      "standard_key": "forma-fatia-livre-0-A",
+      "dimensions_cm": {
+        "length": 130.0,
+        "width": 126.0,
+        "height": 75.0
+      },
+      "thickness_cm": 12.0,
+      "files": {
+        "glb": "models/fatia-130.glb",
+        "obj": "models/fatia-130.obj",
+        "mtl": "models/fatia-130.mtl",
+        "stl": "models/fatia-130.stl",
+        "blend": "models/fatia-130.blend",
+        "usdz": "models/fatia-130.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/fatia-130-studio.jpg",
+        "ambient": "images/fatia-130-ambient.jpg",
+        "dxf": "models/fatia-130.dxf",
+        "ifc": "ifc/fatia-130.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Corte transversal espesso com borda natural sobre pedestal de referência.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "fatia",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 1.638
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "fatia-122",
+      "name": "Mesa de jantar Arboreal de contorno natural",
+      "name_en": "Arboreal organic crosscut dining table",
+      "type": "MJ",
+      "standard_key": "forma-fatia-livre-0-A",
+      "dimensions_cm": {
+        "length": 122.0,
+        "width": 120.0,
+        "height": 75.0
+      },
+      "thickness_cm": 8.0,
+      "files": {
+        "glb": "models/fatia-122.glb",
+        "obj": "models/fatia-122.obj",
+        "mtl": "models/fatia-122.mtl",
+        "stl": "models/fatia-122.stl",
+        "blend": "models/fatia-122.blend",
+        "usdz": "models/fatia-122.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/fatia-122-studio.jpg",
+        "ambient": "images/fatia-122-ambient.jpg",
+        "dxf": "models/fatia-122.dxf",
+        "ifc": "ifc/fatia-122.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Tampo de contorno irregular e anéis aparentes. Apoio ilustrativo.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "fatia",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 1.464
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "triangulo-175",
+      "name": "Mesa orgânica Arboreal de cantos arredondados",
+      "name_en": "Arboreal rounded triangular dining table",
+      "type": "MJ",
+      "standard_key": "forma-triangulo-livre-0-A",
+      "dimensions_cm": {
+        "length": 175.0,
+        "width": 147.0,
+        "height": 75.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/triangulo-175.glb",
+        "obj": "models/triangulo-175.obj",
+        "mtl": "models/triangulo-175.mtl",
+        "stl": "models/triangulo-175.stl",
+        "blend": "models/triangulo-175.blend",
+        "usdz": "models/triangulo-175.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/triangulo-175-studio.jpg",
+        "ambient": "images/triangulo-175-ambient.jpg",
+        "dxf": "models/triangulo-175.dxf",
+        "ifc": "ifc/triangulo-175.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Tampo triangular de contorno contínuo com três apoios de estudo.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "triangulo",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 2.5725
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "gota-70",
+      "name": "Mesa de centro Arboreal em gota",
+      "name_en": "Arboreal pebble coffee table",
+      "type": "MC",
+      "standard_key": "forma-gota-livre-0-A",
+      "dimensions_cm": {
+        "length": 70.0,
+        "width": 30.0,
+        "height": 31.0
+      },
+      "thickness_cm": 4.0,
+      "files": {
+        "glb": "models/gota-70.glb",
+        "obj": "models/gota-70.obj",
+        "mtl": "models/gota-70.mtl",
+        "stl": "models/gota-70.stl",
+        "blend": "models/gota-70.blend",
+        "usdz": "models/gota-70.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/gota-70-studio.jpg",
+        "ambient": "images/gota-70-ambient.jpg",
+        "dxf": "models/gota-70.dxf",
+        "ifc": "ifc/gota-70.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Prancha compacta assimétrica com três pés metálicos em grampo.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "gota",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.21
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "grao-70",
+      "name": "Mesa de centro Arboreal em grão",
+      "name_en": "Arboreal kidney coffee table",
+      "type": "MC",
+      "standard_key": "forma-grao-livre-0-A",
+      "dimensions_cm": {
+        "length": 70.0,
+        "width": 35.0,
+        "height": 23.5
+      },
+      "thickness_cm": 3.0,
+      "files": {
+        "glb": "models/grao-70.glb",
+        "obj": "models/grao-70.obj",
+        "mtl": "models/grao-70.mtl",
+        "stl": "models/grao-70.stl",
+        "blend": "models/grao-70.blend",
+        "usdz": "models/grao-70.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/grao-70-studio.jpg",
+        "ambient": "images/grao-70-ambient.jpg",
+        "dxf": "models/grao-70.dxf",
+        "ifc": "ifc/grao-70.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Contorno curvo com uma reentrância e três pés em grampo.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "grao",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.245
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "prancha-80",
+      "name": "Mesa de centro Arboreal de prancha baixa",
+      "name_en": "Arboreal low slab coffee table",
+      "type": "MC",
+      "standard_key": "forma-prancha-livre-0-A",
+      "dimensions_cm": {
+        "length": 80.0,
+        "width": 40.0,
+        "height": 31.0
+      },
+      "thickness_cm": 5.0,
+      "files": {
+        "glb": "models/prancha-80.glb",
+        "obj": "models/prancha-80.obj",
+        "mtl": "models/prancha-80.mtl",
+        "stl": "models/prancha-80.stl",
+        "blend": "models/prancha-80.blend",
+        "usdz": "models/prancha-80.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/prancha-80-studio.jpg",
+        "ambient": "images/prancha-80-ambient.jpg",
+        "dxf": "models/prancha-80.dxf",
+        "ifc": "ifc/prancha-80.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Prancha estreita com dois apoios recuados.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "prancha",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.32
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "amplo-145",
+      "name": "Aparador Arboreal de tampo amplo",
+      "name_en": "Arboreal deep console table",
+      "type": "AP",
+      "standard_key": "forma-amplo-livre-0-A",
+      "dimensions_cm": {
+        "length": 145.0,
+        "width": 66.0,
+        "height": 75.0
+      },
+      "thickness_cm": 6.5,
+      "files": {
+        "glb": "models/amplo-145.glb",
+        "obj": "models/amplo-145.obj",
+        "mtl": "models/amplo-145.mtl",
+        "stl": "models/amplo-145.stl",
+        "blend": "models/amplo-145.blend",
+        "usdz": "models/amplo-145.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/amplo-145-studio.jpg",
+        "ambient": "images/amplo-145-ambient.jpg",
+        "dxf": "models/amplo-145.dxf",
+        "ifc": "ifc/amplo-145.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Tampo de madeira com duas travessas de apoio ilustrativas.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "amplo",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.957
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "amplo-280",
+      "name": "Aparador longo Arboreal de bordas naturais",
+      "name_en": "Arboreal long live edge console",
+      "type": "AP",
+      "standard_key": "forma-amplo-livre-0-A",
+      "dimensions_cm": {
+        "length": 280.0,
+        "width": 73.0,
+        "height": 75.0
+      },
+      "thickness_cm": 7.0,
+      "files": {
+        "glb": "models/amplo-280.glb",
+        "obj": "models/amplo-280.obj",
+        "mtl": "models/amplo-280.mtl",
+        "stl": "models/amplo-280.stl",
+        "blend": "models/amplo-280.blend",
+        "usdz": "models/amplo-280.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/amplo-280-studio.jpg",
+        "ambient": "images/amplo-280-ambient.jpg",
+        "dxf": "models/amplo-280.dxf",
+        "ifc": "ifc/amplo-280.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Prancha longa de bordas irregulares com apoios metálicos de referência.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "amplo",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 2.044
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "fatia-44",
+      "name": "Mesa de centro Arboreal com pés em grampo",
+      "name_en": "Arboreal hairpin coffee table",
+      "type": "MC",
+      "standard_key": "forma-grampo-livre-0-A",
+      "dimensions_cm": {
+        "length": 44.0,
+        "width": 38.0,
+        "height": 38.0
+      },
+      "thickness_cm": 9.0,
+      "files": {
+        "glb": "models/fatia-44.glb",
+        "obj": "models/fatia-44.obj",
+        "mtl": "models/fatia-44.mtl",
+        "stl": "models/fatia-44.stl",
+        "blend": "models/fatia-44.blend",
+        "usdz": "models/fatia-44.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/fatia-44-studio.jpg",
+        "ambient": "images/fatia-44-ambient.jpg",
+        "dxf": "models/fatia-44.dxf",
+        "ifc": "ifc/fatia-44.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Pequeno corte transversal sobre três pés finos.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "grampo",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.1672
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "trevo-125",
+      "name": "Mesa de centro Arboreal em bloco orgânico",
+      "name_en": "Arboreal organic block coffee table",
+      "type": "MC",
+      "standard_key": "forma-trevo-livre-0-A",
+      "dimensions_cm": {
+        "length": 125.0,
+        "width": 125.0,
+        "height": 34.0
+      },
+      "thickness_cm": 31.0,
+      "files": {
+        "glb": "models/trevo-125.glb",
+        "obj": "models/trevo-125.obj",
+        "mtl": "models/trevo-125.mtl",
+        "stl": "models/trevo-125.stl",
+        "blend": "models/trevo-125.blend",
+        "usdz": "models/trevo-125.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/trevo-125-studio.jpg",
+        "ambient": "images/trevo-125-ambient.jpg",
+        "dxf": "models/trevo-125.dxf",
+        "ifc": "ifc/trevo-125.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Corte transversal com três pontas assimétricas e apoio recuado.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "trevo",
+        "cut": "corte transversal",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 1.5625
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "natural-120",
+      "name": "Mesa de jantar compacta Arboreal",
+      "name_en": "Arboreal compact live edge dining table",
+      "type": "MJ",
+      "standard_key": "forma-natural-livre-0-A",
+      "dimensions_cm": {
+        "length": 120.0,
+        "width": 107.0,
+        "height": 75.0
+      },
+      "thickness_cm": 5.0,
+      "files": {
+        "glb": "models/natural-120.glb",
+        "obj": "models/natural-120.obj",
+        "mtl": "models/natural-120.mtl",
+        "stl": "models/natural-120.stl",
+        "blend": "models/natural-120.blend",
+        "usdz": "models/natural-120.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/natural-120-studio.jpg",
+        "ambient": "images/natural-120-ambient.jpg",
+        "dxf": "models/natural-120.dxf",
+        "ifc": "ifc/natural-120.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Tampo compacto com borda livre e pés metálicos retangulares.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "natural",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 1.284
+      },
+      "suggested_rooms": [
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "dobra-445",
+      "name": "Banco Curva Arboreal em madeira maciça",
+      "name_en": "Arboreal curved end bench",
+      "type": "BA",
+      "standard_key": "forma-dobra-livre-0-A",
+      "dimensions_cm": {
+        "length": 445.0,
+        "width": 45.0,
+        "height": 45.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/dobra-445.glb",
+        "obj": "models/dobra-445.obj",
+        "mtl": "models/dobra-445.mtl",
+        "stl": "models/dobra-445.stl",
+        "blend": "models/dobra-445.blend",
+        "usdz": "models/dobra-445.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/dobra-445-studio.jpg",
+        "ambient": "images/dobra-445-ambient.jpg",
+        "dxf": "models/dobra-445.dxf",
+        "ifc": "ifc/dobra-445.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Uma ponta desce em curva contínua até o piso. Dois apoios intermediários de referência.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "dobra",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 2.0025
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "degrau-355",
+      "name": "Aparador Arboreal em dois níveis",
+      "name_en": "Arboreal stepped console",
+      "type": "AP",
+      "standard_key": "forma-degrau-livre-0-A",
+      "dimensions_cm": {
+        "length": 355.0,
+        "width": 47.0,
+        "height": 90.0
+      },
+      "thickness_cm": 6.5,
+      "files": {
+        "glb": "models/degrau-355.glb",
+        "obj": "models/degrau-355.obj",
+        "mtl": "models/degrau-355.mtl",
+        "stl": "models/degrau-355.stl",
+        "blend": "models/degrau-355.blend",
+        "usdz": "models/degrau-355.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/degrau-355-studio.jpg",
+        "ambient": "images/degrau-355-ambient.jpg",
+        "dxf": "models/degrau-355.dxf",
+        "ifc": "ifc/degrau-355.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Dois tampos sobrepostos com apoios metálicos e retorno lateral em madeira.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "degrau",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 1.6685
+      },
+      "suggested_rooms": [
+        "hall",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "arco-120",
+      "name": "Mesa de centro Arboreal em arco",
+      "name_en": "Arboreal crescent block table",
+      "type": "MC",
+      "standard_key": "forma-arco-livre-0-A",
+      "dimensions_cm": {
+        "length": 120.0,
+        "width": 36.0,
+        "height": 46.0
+      },
+      "thickness_cm": 44.0,
+      "files": {
+        "glb": "models/arco-120.glb",
+        "obj": "models/arco-120.obj",
+        "mtl": "models/arco-120.mtl",
+        "stl": "models/arco-120.stl",
+        "blend": "models/arco-120.blend",
+        "usdz": "models/arco-120.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/arco-120-studio.jpg",
+        "ambient": "images/arco-120-ambient.jpg",
+        "dxf": "models/arco-120.dxf",
+        "ifc": "ifc/arco-120.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Bloco maciço com frente curva e fundo plano sobre base recuada.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "arco",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.432
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "poltrona-61",
+      "name": "Poltrona Arboreal com encosto suspenso",
+      "name_en": "Arboreal floating back lounge chair",
+      "type": "PO",
+      "standard_key": "forma-cadeira-livre-0-A",
+      "dimensions_cm": {
+        "length": 61.0,
+        "width": 56.0,
+        "height": 72.0
+      },
+      "thickness_cm": 7.0,
+      "files": {
+        "glb": "models/poltrona-61.glb",
+        "obj": "models/poltrona-61.obj",
+        "mtl": "models/poltrona-61.mtl",
+        "stl": "models/poltrona-61.stl",
+        "blend": "models/poltrona-61.blend",
+        "usdz": "models/poltrona-61.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/poltrona-61-studio.jpg",
+        "ambient": "images/poltrona-61-ambient.jpg",
+        "dxf": "models/poltrona-61.dxf",
+        "ifc": "ifc/poltrona-61.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Assento espesso e encosto de prancha sobre estrutura metálica de referência.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "cadeira",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.3416
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "poltrona-75",
+      "name": "Poltrona Arboreal com braços inteiros",
+      "name_en": "Arboreal slab armchair",
+      "type": "PO",
+      "standard_key": "forma-caixa-livre-0-A",
+      "dimensions_cm": {
+        "length": 75.0,
+        "width": 73.0,
+        "height": 68.0
+      },
+      "thickness_cm": 6.0,
+      "files": {
+        "glb": "models/poltrona-75.glb",
+        "obj": "models/poltrona-75.obj",
+        "mtl": "models/poltrona-75.mtl",
+        "stl": "models/poltrona-75.stl",
+        "blend": "models/poltrona-75.blend",
+        "usdz": "models/poltrona-75.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/poltrona-75-studio.jpg",
+        "ambient": "images/poltrona-75-ambient.jpg",
+        "dxf": "models/poltrona-75.dxf",
+        "ifc": "ifc/poltrona-75.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Assento baixo com braços laterais e encosto em madeira.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "caixa",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 0.5475
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    },
+    {
+      "id": "canto-300",
+      "name": "Sofá de canto Arboreal em madeira maciça",
+      "name_en": "Arboreal L-shaped timber sofa",
+      "type": "SO",
+      "standard_key": "forma-canto-livre-0-A",
+      "dimensions_cm": {
+        "length": 300.0,
+        "width": 260.0,
+        "height": 77.0
+      },
+      "thickness_cm": 6.5,
+      "files": {
+        "glb": "models/canto-300.glb",
+        "obj": "models/canto-300.obj",
+        "mtl": "models/canto-300.mtl",
+        "stl": "models/canto-300.stl",
+        "blend": "models/canto-300.blend",
+        "usdz": "models/canto-300.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/canto-300-studio.jpg",
+        "ambient": "images/canto-300-ambient.jpg",
+        "dxf": "models/canto-300.dxf",
+        "ifc": "ifc/canto-300.ifc"
+      },
+      "material": "Pequiá ilustrativo",
+      "description": "Assento em L e encosto de prancha. Profundidade e posição dos apoios ilustrativas.",
+      "is_reference": true,
+      "sku": null,
+      "source_url": "https://www.arboreal.com.br/modelos/#formas",
+      "specification": {
+        "family": "canto",
+        "cut": "prancha",
+        "surface": "forma de estudo",
+        "edge": "contorno ilustrativo",
+        "assembly": "apoios ilustrativos",
+        "footprint_m2_max": 7.8
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "madeira maciça",
+        "natural"
+      ],
+      "collection": "reference_shapes"
+    }
+  ],
+  "units": {
+    "glb": "m",
+    "obj": "m",
+    "stl": "mm",
+    "blend": "m",
+    "usdz": "m",
+    "dxf": "mm",
+    "ifc": "mm"
+  },
+  "up_axis": {
+    "glb": "Y",
+    "obj": "Y",
+    "stl": "Z",
+    "blend": "Z",
+    "usdz": "Y",
+    "dxf": "Z",
+    "ifc": "Z"
+  },
+  "origin": "floor_center",
+  "scope": "design_reference",
+  "brand": "ArboREAL"
+}
