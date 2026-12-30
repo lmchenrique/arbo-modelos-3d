@@ -1,0 +1,1841 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "mj-240",
+      "name": "Mesa de jantar Arboreal de madeira maciça",
+      "name_en": "Live Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-0",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 240,
+        "width": 100,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, casca para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-240.glb",
+        "obj": "models/mj-240.obj",
+        "mtl": "models/mj-240.mtl",
+        "stl": "models/mj-240.stl",
+        "blend": "models/mj-240.blend",
+        "usdz": "models/mj-240.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-240-studio.jpg",
+        "ambient": "images/mj-240-ambient.jpg",
+        "dxf": "models/mj-240.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.4
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "curva-270",
+      "name": "Mesa Curva Arboreal de madeira maciça",
+      "name_en": "Waterfall Dining Table Arboreal",
+      "standard_key": "curva-C-P-0-0",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 270,
+        "width": 104,
+        "height": 77
+      },
+      "thickness_cm": 7,
+      "material": "Pequiá com brancal",
+      "description": "Curva contínua até o piso, casca para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/curva-270.glb",
+        "obj": "models/curva-270.obj",
+        "mtl": "models/curva-270.mtl",
+        "stl": "models/curva-270.stl",
+        "blend": "models/curva-270.blend",
+        "usdz": "models/curva-270.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/curva-270-studio.jpg",
+        "ambient": "images/curva-270-ambient.jpg",
+        "dxf": "models/curva-270.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "curva",
+        "cut": "curva",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.808
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-220",
+      "name": "Mesa de jantar reta Arboreal",
+      "name_en": "Straight Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-S-0-2",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 220,
+        "width": 90,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá sem brancal",
+      "description": "Prancha, bordas retas, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-220.glb",
+        "obj": "models/mj-220.obj",
+        "mtl": "models/mj-220.mtl",
+        "stl": "models/mj-220.stl",
+        "blend": "models/mj-220.blend",
+        "usdz": "models/mj-220.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/mj-220-studio.jpg",
+        "ambient": "images/mj-220-ambient.jpg",
+        "dxf": "models/mj-220.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": false,
+        "surface": "inteiriço",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.98
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mc-95",
+      "name": "Mesa de centro Arboreal em tora",
+      "name_en": "Tree Trunk Coffee Table Arboreal",
+      "standard_key": "centro-T-P-0-0",
+      "type": "MC",
+      "dimensions_cm": {
+        "length": 95,
+        "width": 86,
+        "height": 32
+      },
+      "thickness_cm": 32,
+      "material": "Pequiá com brancal",
+      "description": "Tora com corte transversal. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mc-95.glb",
+        "obj": "models/mc-95.obj",
+        "mtl": "models/mc-95.mtl",
+        "stl": "models/mc-95.stl",
+        "blend": "models/mc-95.blend",
+        "usdz": "models/mc-95.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/mc-95-studio.jpg",
+        "ambient": "images/mc-95-ambient.jpg",
+        "dxf": "models/mc-95.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-centro",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "centro",
+        "cut": "tora",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.817
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ml-42",
+      "name": "Mesa lateral Arboreal em tora",
+      "name_en": "Tree Trunk Side Table Arboreal",
+      "standard_key": "lateral-T-P-0-0",
+      "type": "ML",
+      "dimensions_cm": {
+        "length": 42,
+        "width": 42,
+        "height": 49
+      },
+      "thickness_cm": 49,
+      "material": "Pequiá com brancal",
+      "description": "Tora com corte transversal. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ml-42.glb",
+        "obj": "models/ml-42.obj",
+        "mtl": "models/ml-42.mtl",
+        "stl": "models/ml-42.stl",
+        "blend": "models/ml-42.blend",
+        "usdz": "models/ml-42.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/ml-42-studio.jpg",
+        "ambient": "images/ml-42-ambient.jpg",
+        "dxf": "models/ml-42.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-laterais",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "lateral",
+        "cut": "tora",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.1764
+      },
+      "suggested_rooms": [
+        "sala de estar",
+        "quarto"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ap-160",
+      "name": "Aparador Arboreal de madeira maciça",
+      "name_en": "Live Edge Console Arboreal",
+      "standard_key": "estreito-P-P-0-0",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 160,
+        "width": 43,
+        "height": 84
+      },
+      "thickness_cm": 5,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, casca para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-160.glb",
+        "obj": "models/ap-160.obj",
+        "mtl": "models/ap-160.mtl",
+        "stl": "models/ap-160.stl",
+        "blend": "models/ap-160.blend",
+        "usdz": "models/ap-160.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/ap-160-studio.jpg",
+        "ambient": "images/ap-160-ambient.jpg",
+        "dxf": "models/ap-160.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.688
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ba-180",
+      "name": "Banco de madeira maciça Arboreal",
+      "name_en": "Solid Wood Bench Arboreal",
+      "standard_key": "banco-B-P-0-2",
+      "type": "BA",
+      "dimensions_cm": {
+        "length": 180,
+        "width": 40,
+        "height": 45
+      },
+      "thickness_cm": 14,
+      "material": "Pequiá com brancal",
+      "description": "Bloco, bordas retas, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ba-180.glb",
+        "obj": "models/ba-180.obj",
+        "mtl": "models/ba-180.mtl",
+        "stl": "models/ba-180.stl",
+        "blend": "models/ba-180.blend",
+        "usdz": "models/ba-180.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/ba-180-studio.jpg",
+        "ambient": "images/ba-180-ambient.jpg",
+        "dxf": "models/ba-180.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/bancos",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "banco",
+        "cut": "bloco",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.72
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mc-130",
+      "name": "Mesa de centro Arboreal em bloco",
+      "name_en": "Slab Coffee Table Arboreal",
+      "standard_key": "centro-B-P-0-0",
+      "type": "MC",
+      "dimensions_cm": {
+        "length": 130,
+        "width": 78,
+        "height": 34
+      },
+      "thickness_cm": 18,
+      "material": "Pequiá com brancal",
+      "description": "Bloco, casca para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mc-130.glb",
+        "obj": "models/mc-130.obj",
+        "mtl": "models/mc-130.mtl",
+        "stl": "models/mc-130.stl",
+        "blend": "models/mc-130.blend",
+        "usdz": "models/mc-130.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mc-130-studio.jpg",
+        "ambient": "images/mc-130-ambient.jpg",
+        "dxf": "models/mc-130.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-centro",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "centro",
+        "cut": "bloco",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.014
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-300",
+      "name": "Mesa de jantar orgânica Arboreal",
+      "name_en": "Organic Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-1",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 300,
+        "width": 110,
+        "height": 76
+      },
+      "thickness_cm": 8,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, casca para cima, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-300.glb",
+        "obj": "models/mj-300.obj",
+        "mtl": "models/mj-300.mtl",
+        "stl": "models/mj-300.stl",
+        "blend": "models/mj-300.blend",
+        "usdz": "models/mj-300.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-300-studio.jpg",
+        "ambient": "images/mj-300-ambient.jpg",
+        "dxf": "models/mj-300.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para cima",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 3.3
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-180",
+      "name": "Mesa de jantar Arboreal com uma borda reta",
+      "name_en": "Single Live Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-5",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 180,
+        "width": 88,
+        "height": 76
+      },
+      "thickness_cm": 5,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, uma borda reta e outra natural para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-180.glb",
+        "obj": "models/mj-180.obj",
+        "mtl": "models/mj-180.mtl",
+        "stl": "models/mj-180.stl",
+        "blend": "models/mj-180.blend",
+        "usdz": "models/mj-180.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-180-studio.jpg",
+        "ambient": "images/mj-180-ambient.jpg",
+        "dxf": "models/mj-180.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta e casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.584
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ap-200",
+      "name": "Aparador reto Arboreal",
+      "name_en": "Straight Edge Console Arboreal",
+      "standard_key": "estreito-P-S-0-2",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 200,
+        "width": 45,
+        "height": 85
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá sem brancal",
+      "description": "Prancha, bordas retas, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-200.glb",
+        "obj": "models/ap-200.obj",
+        "mtl": "models/ap-200.mtl",
+        "stl": "models/ap-200.stl",
+        "blend": "models/ap-200.blend",
+        "usdz": "models/ap-200.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/ap-200-studio.jpg",
+        "ambient": "images/ap-200-ambient.jpg",
+        "dxf": "models/ap-200.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": false,
+        "surface": "inteiriço",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.9
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "curva-320",
+      "name": "Mesa de jantar Curva Arboreal",
+      "name_en": "Waterfall Table Arboreal",
+      "standard_key": "curva-C-P-0-1",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 320,
+        "width": 115,
+        "height": 77
+      },
+      "thickness_cm": 8,
+      "material": "Pequiá com brancal",
+      "description": "Curva contínua até o piso, casca para cima, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/curva-320.glb",
+        "obj": "models/curva-320.obj",
+        "mtl": "models/curva-320.mtl",
+        "stl": "models/curva-320.stl",
+        "blend": "models/curva-320.blend",
+        "usdz": "models/curva-320.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/curva-320-studio.jpg",
+        "ambient": "images/curva-320-ambient.jpg",
+        "dxf": "models/curva-320.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "curva",
+        "cut": "curva",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para cima",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 3.68
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ba-150",
+      "name": "Banco reto Arboreal sem brancal",
+      "name_en": "Straight Bench Arboreal",
+      "standard_key": "banco-B-S-0-2",
+      "type": "BA",
+      "dimensions_cm": {
+        "length": 150,
+        "width": 36,
+        "height": 45
+      },
+      "thickness_cm": 12,
+      "material": "Pequiá sem brancal",
+      "description": "Bloco, bordas retas, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ba-150.glb",
+        "obj": "models/ba-150.obj",
+        "mtl": "models/ba-150.mtl",
+        "stl": "models/ba-150.stl",
+        "blend": "models/ba-150.blend",
+        "usdz": "models/ba-150.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/ba-150-studio.jpg",
+        "ambient": "images/ba-150-ambient.jpg",
+        "dxf": "models/ba-150.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/bancos",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "banco",
+        "cut": "bloco",
+        "sapwood": false,
+        "surface": "inteiriço",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.54
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mc-110",
+      "name": "Mesa de centro Arboreal com oco natural",
+      "name_en": "Hollow Slab Coffee Table Arboreal",
+      "standard_key": "centro-B-P-2-A",
+      "type": "MC",
+      "dimensions_cm": {
+        "length": 110,
+        "width": 73,
+        "height": 33
+      },
+      "thickness_cm": 16,
+      "material": "Pequiá com brancal",
+      "description": "Bloco, borda Clean com cantos suavizados, base grafite, oco natural aberto. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mc-110.glb",
+        "obj": "models/mc-110.obj",
+        "mtl": "models/mc-110.mtl",
+        "stl": "models/mc-110.stl",
+        "blend": "models/mc-110.blend",
+        "usdz": "models/mc-110.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mc-110-studio.jpg",
+        "ambient": "images/mc-110-ambient.jpg",
+        "dxf": "models/mc-110.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-centro",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "centro",
+        "cut": "bloco",
+        "sapwood": true,
+        "surface": "oco natural",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.803
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mc-145",
+      "name": "Mesa de centro Arboreal com fenda e oco",
+      "name_en": "Split and Hollow Coffee Table Arboreal",
+      "standard_key": "centro-B-P-4-2",
+      "type": "MC",
+      "dimensions_cm": {
+        "length": 145,
+        "width": 78,
+        "height": 36
+      },
+      "thickness_cm": 19,
+      "material": "Pequiá com brancal",
+      "description": "Bloco, bordas retas, base grafite, fenda e oco abertos. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mc-145.glb",
+        "obj": "models/mc-145.obj",
+        "mtl": "models/mc-145.mtl",
+        "stl": "models/mc-145.stl",
+        "blend": "models/mc-145.blend",
+        "usdz": "models/mc-145.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mc-145-studio.jpg",
+        "ambient": "images/mc-145-ambient.jpg",
+        "dxf": "models/mc-145.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-centro",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "centro",
+        "cut": "bloco",
+        "sapwood": true,
+        "surface": "fenda e oco",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.131
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mc-120",
+      "name": "Mesa de centro reta Arboreal",
+      "name_en": "Straight Slab Coffee Table Arboreal",
+      "standard_key": "centro-B-S-0-2",
+      "type": "MC",
+      "dimensions_cm": {
+        "length": 120,
+        "width": 65,
+        "height": 35
+      },
+      "thickness_cm": 17,
+      "material": "Pequiá sem brancal",
+      "description": "Bloco, bordas retas, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mc-120.glb",
+        "obj": "models/mc-120.obj",
+        "mtl": "models/mc-120.mtl",
+        "stl": "models/mc-120.stl",
+        "blend": "models/mc-120.blend",
+        "usdz": "models/mc-120.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/mc-120-studio.jpg",
+        "ambient": "images/mc-120-ambient.jpg",
+        "dxf": "models/mc-120.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-centro",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "centro",
+        "cut": "bloco",
+        "sapwood": false,
+        "surface": "inteiriço",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.78
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mc-140",
+      "name": "Mesa de centro Arboreal sem brancal com oco",
+      "name_en": "Hollow Heartwood Coffee Table Arboreal",
+      "standard_key": "centro-B-S-2-A",
+      "type": "MC",
+      "dimensions_cm": {
+        "length": 140,
+        "width": 75,
+        "height": 34
+      },
+      "thickness_cm": 16,
+      "material": "Pequiá sem brancal",
+      "description": "Bloco, borda Clean com cantos suavizados, base grafite, oco natural aberto. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mc-140.glb",
+        "obj": "models/mc-140.obj",
+        "mtl": "models/mc-140.mtl",
+        "stl": "models/mc-140.stl",
+        "blend": "models/mc-140.blend",
+        "usdz": "models/mc-140.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/mc-140-studio.jpg",
+        "ambient": "images/mc-140-ambient.jpg",
+        "dxf": "models/mc-140.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-centro",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "centro",
+        "cut": "bloco",
+        "sapwood": false,
+        "surface": "oco natural",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.05
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mc-85",
+      "name": "Mesa de centro em tora oca Arboreal",
+      "name_en": "Hollow Trunk Coffee Table Arboreal",
+      "standard_key": "centro-T-P-2-0",
+      "type": "MC",
+      "dimensions_cm": {
+        "length": 85,
+        "width": 80,
+        "height": 34
+      },
+      "thickness_cm": 34,
+      "material": "Pequiá com brancal",
+      "description": "Tora com corte transversal, oco natural aberto. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mc-85.glb",
+        "obj": "models/mc-85.obj",
+        "mtl": "models/mc-85.mtl",
+        "stl": "models/mc-85.stl",
+        "blend": "models/mc-85.blend",
+        "usdz": "models/mc-85.usdz",
+        "texture": "models/pequia-tora.jpg",
+        "studio": "images/mc-85-studio.jpg",
+        "ambient": "images/mc-85-ambient.jpg",
+        "dxf": "models/mc-85.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-centro",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "centro",
+        "cut": "tora",
+        "sapwood": true,
+        "surface": "oco natural",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.68
+      },
+      "suggested_rooms": [
+        "sala de estar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ap-140",
+      "name": "Aparador reto Arboreal com brancal",
+      "name_en": "Straight Sapwood Console Arboreal",
+      "standard_key": "estreito-P-P-0-2",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 140,
+        "width": 40,
+        "height": 83
+      },
+      "thickness_cm": 5,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, bordas retas, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-140.glb",
+        "obj": "models/ap-140.obj",
+        "mtl": "models/ap-140.mtl",
+        "stl": "models/ap-140.stl",
+        "blend": "models/ap-140.blend",
+        "usdz": "models/ap-140.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/ap-140-studio.jpg",
+        "ambient": "images/ap-140-ambient.jpg",
+        "dxf": "models/ap-140.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.56
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "ap-170",
+      "name": "Aparador orgânico Arboreal",
+      "name_en": "Organic Edge Console Arboreal",
+      "standard_key": "estreito-P-P-0-3",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 170,
+        "width": 43,
+        "height": 86
+      },
+      "thickness_cm": 5,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, uma borda reta e outra orgânica, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-170.glb",
+        "obj": "models/ap-170.obj",
+        "mtl": "models/ap-170.mtl",
+        "stl": "models/ap-170.stl",
+        "blend": "models/ap-170.blend",
+        "usdz": "models/ap-170.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/ap-170-studio.jpg",
+        "ambient": "images/ap-170-ambient.jpg",
+        "dxf": "models/ap-170.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta e orgânica",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.731
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ap-180",
+      "name": "Aparador Arboreal com casca para cima",
+      "name_en": "Upturned Live Edge Console Arboreal",
+      "standard_key": "estreito-P-P-0-4",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 180,
+        "width": 45,
+        "height": 84
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, uma borda reta e outra natural para cima, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-180.glb",
+        "obj": "models/ap-180.obj",
+        "mtl": "models/ap-180.mtl",
+        "stl": "models/ap-180.stl",
+        "blend": "models/ap-180.blend",
+        "usdz": "models/ap-180.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/ap-180-studio.jpg",
+        "ambient": "images/ap-180-ambient.jpg",
+        "dxf": "models/ap-180.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta e casca para cima",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.81
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ap-210",
+      "name": "Aparador Arboreal com casca para baixo",
+      "name_en": "Downturned Live Edge Console Arboreal",
+      "standard_key": "estreito-P-P-0-5",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 210,
+        "width": 48,
+        "height": 86
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, uma borda reta e outra natural para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-210.glb",
+        "obj": "models/ap-210.obj",
+        "mtl": "models/ap-210.mtl",
+        "stl": "models/ap-210.stl",
+        "blend": "models/ap-210.blend",
+        "usdz": "models/ap-210.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/ap-210-studio.jpg",
+        "ambient": "images/ap-210-ambient.jpg",
+        "dxf": "models/ap-210.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta e casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.008
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "ap-120",
+      "name": "Aparador Clean Arboreal",
+      "name_en": "Soft Edge Console Arboreal",
+      "standard_key": "estreito-P-P-0-A",
+      "type": "AP",
+      "dimensions_cm": {
+        "length": 120,
+        "width": 39,
+        "height": 82
+      },
+      "thickness_cm": 5,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, borda Clean com cantos suavizados, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/ap-120.glb",
+        "obj": "models/ap-120.obj",
+        "mtl": "models/ap-120.mtl",
+        "stl": "models/ap-120.stl",
+        "blend": "models/ap-120.blend",
+        "usdz": "models/ap-120.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/ap-120-studio.jpg",
+        "ambient": "images/ap-120-ambient.jpg",
+        "dxf": "models/ap-120.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/aparadores",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "estreito",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 0.468
+      },
+      "suggested_rooms": [
+        "hall de entrada",
+        "sala de jantar"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-340",
+      "name": "Mesa de jantar Arboreal em duas pranchas",
+      "name_en": "Joined Live Edge Dining Table Arboreal",
+      "standard_key": "tampo-E-P-0-0",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 340,
+        "width": 124,
+        "height": 77
+      },
+      "thickness_cm": 8,
+      "material": "Pequiá com brancal",
+      "description": "Duas pranchas unidas, casca para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-340.glb",
+        "obj": "models/mj-340.obj",
+        "mtl": "models/mj-340.mtl",
+        "stl": "models/mj-340.stl",
+        "blend": "models/mj-340.blend",
+        "usdz": "models/mj-340.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-340-studio.jpg",
+        "ambient": "images/mj-340-ambient.jpg",
+        "dxf": "models/mj-340.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "pranchas unidas",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 4.216
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-360",
+      "name": "Mesa Clean Arboreal em duas pranchas",
+      "name_en": "Joined Soft Edge Dining Table Arboreal",
+      "standard_key": "tampo-E-P-0-A",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 360,
+        "width": 130,
+        "height": 77
+      },
+      "thickness_cm": 8,
+      "material": "Pequiá com brancal",
+      "description": "Duas pranchas unidas, borda Clean com cantos suavizados, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-360.glb",
+        "obj": "models/mj-360.obj",
+        "mtl": "models/mj-360.mtl",
+        "stl": "models/mj-360.stl",
+        "blend": "models/mj-360.blend",
+        "usdz": "models/mj-360.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-360-studio.jpg",
+        "ambient": "images/mj-360-ambient.jpg",
+        "dxf": "models/mj-360.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "pranchas unidas",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 4.68
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-200",
+      "name": "Mesa de jantar reta Arboreal com brancal",
+      "name_en": "Straight Sapwood Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-2",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 200,
+        "width": 95,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, bordas retas, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-200.glb",
+        "obj": "models/mj-200.obj",
+        "mtl": "models/mj-200.mtl",
+        "stl": "models/mj-200.stl",
+        "blend": "models/mj-200.blend",
+        "usdz": "models/mj-200.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-200-studio.jpg",
+        "ambient": "images/mj-200-ambient.jpg",
+        "dxf": "models/mj-200.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta dos dois lados",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.9
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-210",
+      "name": "Mesa Arboreal com borda orgânica e reta",
+      "name_en": "Single Organic Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-3",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 210,
+        "width": 96,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, uma borda reta e outra orgânica, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-210.glb",
+        "obj": "models/mj-210.obj",
+        "mtl": "models/mj-210.mtl",
+        "stl": "models/mj-210.stl",
+        "blend": "models/mj-210.blend",
+        "usdz": "models/mj-210.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-210-studio.jpg",
+        "ambient": "images/mj-210-ambient.jpg",
+        "dxf": "models/mj-210.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta e orgânica",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.016
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-230",
+      "name": "Mesa Arboreal com uma borda de casca para cima",
+      "name_en": "Single Upturned Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-4",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 230,
+        "width": 98,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, uma borda reta e outra natural para cima, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-230.glb",
+        "obj": "models/mj-230.obj",
+        "mtl": "models/mj-230.mtl",
+        "stl": "models/mj-230.stl",
+        "blend": "models/mj-230.blend",
+        "usdz": "models/mj-230.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-230-studio.jpg",
+        "ambient": "images/mj-230-ambient.jpg",
+        "dxf": "models/mj-230.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "reta e casca para cima",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.254
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-250",
+      "name": "Mesa de jantar chanfrada Arboreal",
+      "name_en": "Beveled Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-9",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 250,
+        "width": 103,
+        "height": 76
+      },
+      "thickness_cm": 7,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, chanfro para baixo, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-250.glb",
+        "obj": "models/mj-250.obj",
+        "mtl": "models/mj-250.mtl",
+        "stl": "models/mj-250.stl",
+        "blend": "models/mj-250.blend",
+        "usdz": "models/mj-250.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-250-studio.jpg",
+        "ambient": "images/mj-250-ambient.jpg",
+        "dxf": "models/mj-250.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "chanfro para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.575
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-260",
+      "name": "Mesa Clean Arboreal de madeira maciça",
+      "name_en": "Soft Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-0-A",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 260,
+        "width": 105,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, borda Clean com cantos suavizados, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-260.glb",
+        "obj": "models/mj-260.obj",
+        "mtl": "models/mj-260.mtl",
+        "stl": "models/mj-260.stl",
+        "blend": "models/mj-260.blend",
+        "usdz": "models/mj-260.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-260-studio.jpg",
+        "ambient": "images/mj-260-ambient.jpg",
+        "dxf": "models/mj-260.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "inteiriço",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.73
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-270",
+      "name": "Mesa de jantar Arboreal com fenda",
+      "name_en": "Split Live Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-1-0",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 270,
+        "width": 106,
+        "height": 77
+      },
+      "thickness_cm": 7,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, casca para baixo, base grafite, fenda aberta. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-270.glb",
+        "obj": "models/mj-270.obj",
+        "mtl": "models/mj-270.mtl",
+        "stl": "models/mj-270.stl",
+        "blend": "models/mj-270.blend",
+        "usdz": "models/mj-270.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-270-studio.jpg",
+        "ambient": "images/mj-270-ambient.jpg",
+        "dxf": "models/mj-270.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "fenda",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.862
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-280",
+      "name": "Mesa Clean Arboreal com fenda",
+      "name_en": "Split Soft Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-1-A",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 280,
+        "width": 106,
+        "height": 77
+      },
+      "thickness_cm": 7,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, borda Clean com cantos suavizados, base grafite, fenda aberta. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-280.glb",
+        "obj": "models/mj-280.obj",
+        "mtl": "models/mj-280.mtl",
+        "stl": "models/mj-280.stl",
+        "blend": "models/mj-280.blend",
+        "usdz": "models/mj-280.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-280-studio.jpg",
+        "ambient": "images/mj-280-ambient.jpg",
+        "dxf": "models/mj-280.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "fenda",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.968
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-290",
+      "name": "Mesa de jantar Arboreal com oco natural",
+      "name_en": "Hollow Live Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-P-2-0",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 290,
+        "width": 109,
+        "height": 76
+      },
+      "thickness_cm": 7,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, casca para baixo, base grafite, oco natural aberto. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-290.glb",
+        "obj": "models/mj-290.obj",
+        "mtl": "models/mj-290.mtl",
+        "stl": "models/mj-290.stl",
+        "blend": "models/mj-290.blend",
+        "usdz": "models/mj-290.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-290-studio.jpg",
+        "ambient": "images/mj-290-ambient.jpg",
+        "dxf": "models/mj-290.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "oco natural",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 3.161
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-310",
+      "name": "Mesa de jantar Arboreal com fenda e oco",
+      "name_en": "Split and Hollow Dining Table Arboreal",
+      "standard_key": "tampo-P-P-4-0",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 310,
+        "width": 113,
+        "height": 77
+      },
+      "thickness_cm": 8,
+      "material": "Pequiá com brancal",
+      "description": "Prancha, casca para baixo, base grafite, fenda e oco abertos. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-310.glb",
+        "obj": "models/mj-310.obj",
+        "mtl": "models/mj-310.mtl",
+        "stl": "models/mj-310.stl",
+        "blend": "models/mj-310.blend",
+        "usdz": "models/mj-310.usdz",
+        "texture": "models/pequia-brancal.jpg",
+        "studio": "images/mj-310-studio.jpg",
+        "ambient": "images/mj-310-ambient.jpg",
+        "dxf": "models/mj-310.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": true,
+        "surface": "fenda e oco",
+        "edge": "casca para baixo",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 3.503
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-320",
+      "name": "Mesa orgânica Arboreal sem brancal",
+      "name_en": "Heartwood Live Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-S-0-1",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 320,
+        "width": 114,
+        "height": 77
+      },
+      "thickness_cm": 8,
+      "material": "Pequiá sem brancal",
+      "description": "Prancha, casca para cima, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-320.glb",
+        "obj": "models/mj-320.obj",
+        "mtl": "models/mj-320.mtl",
+        "stl": "models/mj-320.stl",
+        "blend": "models/mj-320.blend",
+        "usdz": "models/mj-320.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/mj-320-studio.jpg",
+        "ambient": "images/mj-320-ambient.jpg",
+        "dxf": "models/mj-320.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": false,
+        "surface": "inteiriço",
+        "edge": "casca para cima",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 3.648
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "orgânico"
+      ]
+    },
+    {
+      "id": "mj-190",
+      "name": "Mesa Clean Arboreal sem brancal",
+      "name_en": "Heartwood Soft Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-S-0-A",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 190,
+        "width": 93,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá sem brancal",
+      "description": "Prancha, borda Clean com cantos suavizados, base grafite. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-190.glb",
+        "obj": "models/mj-190.obj",
+        "mtl": "models/mj-190.mtl",
+        "stl": "models/mj-190.stl",
+        "blend": "models/mj-190.blend",
+        "usdz": "models/mj-190.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/mj-190-studio.jpg",
+        "ambient": "images/mj-190-ambient.jpg",
+        "dxf": "models/mj-190.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": false,
+        "surface": "inteiriço",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 1.767
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-245",
+      "name": "Mesa Clean Arboreal sem brancal com fenda",
+      "name_en": "Split Heartwood Dining Table Arboreal",
+      "standard_key": "tampo-P-S-1-A",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 245,
+        "width": 101,
+        "height": 76
+      },
+      "thickness_cm": 6,
+      "material": "Pequiá sem brancal",
+      "description": "Prancha, borda Clean com cantos suavizados, base grafite, fenda aberta. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-245.glb",
+        "obj": "models/mj-245.obj",
+        "mtl": "models/mj-245.mtl",
+        "stl": "models/mj-245.stl",
+        "blend": "models/mj-245.blend",
+        "usdz": "models/mj-245.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/mj-245-studio.jpg",
+        "ambient": "images/mj-245-ambient.jpg",
+        "dxf": "models/mj-245.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": false,
+        "surface": "fenda",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.4745
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    },
+    {
+      "id": "mj-275",
+      "name": "Mesa Clean Arboreal com fenda e oco",
+      "name_en": "Split and Hollow Soft Edge Dining Table Arboreal",
+      "standard_key": "tampo-P-S-4-A",
+      "type": "MJ",
+      "dimensions_cm": {
+        "length": 275,
+        "width": 105,
+        "height": 77
+      },
+      "thickness_cm": 7,
+      "material": "Pequiá sem brancal",
+      "description": "Prancha, borda Clean com cantos suavizados, base grafite, fenda e oco abertos. Proporções de referência para estudo de ambiente.",
+      "files": {
+        "glb": "models/mj-275.glb",
+        "obj": "models/mj-275.obj",
+        "mtl": "models/mj-275.mtl",
+        "stl": "models/mj-275.stl",
+        "blend": "models/mj-275.blend",
+        "usdz": "models/mj-275.usdz",
+        "texture": "models/pequia-cerne.jpg",
+        "studio": "images/mj-275-studio.jpg",
+        "ambient": "images/mj-275-ambient.jpg",
+        "dxf": "models/mj-275.dxf"
+      },
+      "source_url": "https://www.arboreal.com.br/pecas/mesas-de-jantar",
+      "is_reference": true,
+      "sku": null,
+      "specification": {
+        "family": "tampo",
+        "cut": "prancha",
+        "sapwood": false,
+        "surface": "fenda e oco",
+        "edge": "Clean",
+        "assembly": "representação ilustrativa",
+        "footprint_m2_max": 2.8875
+      },
+      "suggested_rooms": [
+        "sala de jantar",
+        "varanda gourmet coberta"
+      ],
+      "design_context": [
+        "brasileiro contemporâneo",
+        "natural",
+        "linhas retas"
+      ]
+    }
+  ],
+  "units": {
+    "glb": "m",
+    "obj": "m",
+    "stl": "mm",
+    "blend": "m",
+    "usdz": "m",
+    "dxf": "mm"
+  },
+  "up_axis": {
+    "glb": "Y",
+    "obj": "Y",
+    "stl": "Z",
+    "blend": "Z",
+    "usdz": "Y",
+    "dxf": "Z"
+  },
+  "origin": "floor_center",
+  "scope": "design_reference",
+  "brand": "ArboREAL"
+}

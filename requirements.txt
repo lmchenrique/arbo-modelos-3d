@@ -1,0 +1,4 @@
+# Dependências do gerador de vistas CAD (desenhos.py)
+numpy>=2.0,<3
+shapely>=2.1,<3
+ezdxf>=1.4,<2
