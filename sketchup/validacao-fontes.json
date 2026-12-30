@@ -1,0 +1,612 @@
+{
+  "etapa": "Verificação das fontes sem SketchUp",
+  "ruby": "2.6.10",
+  "skp_gravado": false,
+  "skp_reaberto": false,
+  "total": 39,
+  "totais": {
+    "partes": 286,
+    "faces": 178468,
+    "vertices": 89792,
+    "omitidos": 32
+  },
+  "erro_maximo_mm": 9.5e-05,
+  "maior_desvio_piso_mm": 0.0,
+  "casos_recusados": [
+    "Escala incorreta",
+    "Piso deslocado",
+    "Eixos trocados",
+    "Arquivo divergente",
+    "Espelhamento",
+    "Ponto removido",
+    "Componente aberto",
+    "Exportação externa ao SketchUp"
+  ],
+  "modelos": [
+    {
+      "medidas_mm": [
+        2400.000095,
+        1000.0,
+        759.99999
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "mj-240",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2700.000048,
+        1039.999962,
+        769.999981
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "curva-270",
+      "partes": 5,
+      "faces": 5292,
+      "vertices": 2656,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2200.000048,
+        899.999976,
+        759.99999
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mj-220",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        949.999988,
+        860.000014,
+        319.999993
+      ],
+      "erro_max_mm": 1.4e-05,
+      "piso_mm": 0.0,
+      "id": "mc-95",
+      "partes": 1,
+      "faces": 1724,
+      "vertices": 864,
+      "omitidos": 0,
+      "menor_aresta_mm": 1.985520867
+    },
+    {
+      "medidas_mm": [
+        419.999987,
+        419.999987,
+        490.00001
+      ],
+      "erro_max_mm": 1.3e-05,
+      "piso_mm": 0.0,
+      "id": "ml-42",
+      "partes": 1,
+      "faces": 1724,
+      "vertices": 864,
+      "omitidos": 0,
+      "menor_aresta_mm": 2.046667907
+    },
+    {
+      "medidas_mm": [
+        1600.000024,
+        430.000007,
+        839.999974
+      ],
+      "erro_max_mm": 2.6e-05,
+      "piso_mm": 0.0,
+      "id": "ap-160",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1799.999952,
+        400.000006,
+        449.999988
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "ba-180",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1299.999952,
+        779.999971,
+        340.000004
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mc-130",
+      "partes": 2,
+      "faces": 3416,
+      "vertices": 1712,
+      "omitidos": 0,
+      "menor_aresta_mm": 1.096387044
+    },
+    {
+      "medidas_mm": [
+        3000.0,
+        1100.000024,
+        759.99999
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "mj-300",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1799.999952,
+        879.999995,
+        759.99999
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mj-180",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2000.0,
+        449.999988,
+        850.000024
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "ap-200",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        3200.000048,
+        1149.999976,
+        769.999981
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "curva-320",
+      "partes": 5,
+      "faces": 5292,
+      "vertices": 2656,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1500.0,
+        360.000014,
+        449.999988
+      ],
+      "erro_max_mm": 1.4e-05,
+      "piso_mm": 0.0,
+      "id": "ba-150",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584737474
+    },
+    {
+      "medidas_mm": [
+        1100.000024,
+        730.000019,
+        330.000013
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "mc-110",
+      "partes": 2,
+      "faces": 3852,
+      "vertices": 1928,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.008649864
+    },
+    {
+      "medidas_mm": [
+        1450.000048,
+        779.999971,
+        360.000014
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mc-145",
+      "partes": 2,
+      "faces": 4220,
+      "vertices": 2112,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.029121052
+    },
+    {
+      "medidas_mm": [
+        1200.000048,
+        649.999976,
+        349.999994
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mc-120",
+      "partes": 2,
+      "faces": 3416,
+      "vertices": 1712,
+      "omitidos": 0,
+      "menor_aresta_mm": 1.096387044
+    },
+    {
+      "medidas_mm": [
+        1399.999976,
+        750.0,
+        340.000004
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "mc-140",
+      "partes": 2,
+      "faces": 3852,
+      "vertices": 1928,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.01104175
+    },
+    {
+      "medidas_mm": [
+        850.000024,
+        800.000012,
+        340.000004
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "mc-85",
+      "partes": 1,
+      "faces": 1984,
+      "vertices": 992,
+      "omitidos": 0,
+      "menor_aresta_mm": 1.999222977
+    },
+    {
+      "medidas_mm": [
+        1399.999976,
+        400.000006,
+        829.999983
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "ap-140",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1700.000048,
+        430.000007,
+        860.000014
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "ap-170",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1799.999952,
+        449.999988,
+        839.999974
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "ap-180",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2099.999905,
+        479.999989,
+        860.000014
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "ap-210",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1200.000048,
+        389.999986,
+        819.999993
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "ap-120",
+      "partes": 9,
+      "faces": 4700,
+      "vertices": 2368,
+      "omitidos": 32,
+      "menor_aresta_mm": 0.009433659
+    },
+    {
+      "medidas_mm": [
+        3400.000095,
+        1240.00001,
+        769.999981
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "mj-340",
+      "partes": 10,
+      "faces": 7960,
+      "vertices": 4000,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        3599.999905,
+        1299.999952,
+        769.999981
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "mj-360",
+      "partes": 10,
+      "faces": 7960,
+      "vertices": 4000,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2000.0,
+        949.999988,
+        759.99999
+      ],
+      "erro_max_mm": 1.2e-05,
+      "piso_mm": 0.0,
+      "id": "mj-200",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584739779
+    },
+    {
+      "medidas_mm": [
+        2099.999905,
+        959.999979,
+        759.99999
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "mj-210",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2299.999952,
+        980.000019,
+        759.99999
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mj-230",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2500.0,
+        1029.999971,
+        759.99999
+      ],
+      "erro_max_mm": 2.9e-05,
+      "piso_mm": 0.0,
+      "id": "mj-250",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2599.999905,
+        1049.999952,
+        759.99999
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "mj-260",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2700.000048,
+        1059.999943,
+        769.999981
+      ],
+      "erro_max_mm": 5.7e-05,
+      "piso_mm": 0.0,
+      "id": "mj-270",
+      "partes": 9,
+      "faces": 5068,
+      "vertices": 2552,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2799.999952,
+        1059.999943,
+        769.999981
+      ],
+      "erro_max_mm": 5.7e-05,
+      "piso_mm": 0.0,
+      "id": "mj-280",
+      "partes": 9,
+      "faces": 5068,
+      "vertices": 2552,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2900.000095,
+        1090.000033,
+        759.99999
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "mj-290",
+      "partes": 9,
+      "faces": 5200,
+      "vertices": 2616,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.057717492
+    },
+    {
+      "medidas_mm": [
+        3099.999905,
+        1129.999995,
+        769.999981
+      ],
+      "erro_max_mm": 9.5e-05,
+      "piso_mm": 0.0,
+      "id": "mj-310",
+      "partes": 9,
+      "faces": 5536,
+      "vertices": 2784,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.061676993
+    },
+    {
+      "medidas_mm": [
+        3200.000048,
+        1139.999986,
+        769.999981
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mj-320",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        1899.999976,
+        930.000007,
+        759.99999
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "mj-190",
+      "partes": 9,
+      "faces": 4732,
+      "vertices": 2384,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    },
+    {
+      "medidas_mm": [
+        2450.000048,
+        1009.99999,
+        759.99999
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mj-245",
+      "partes": 9,
+      "faces": 5068,
+      "vertices": 2552,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584739779
+    },
+    {
+      "medidas_mm": [
+        2750.0,
+        1049.999952,
+        769.999981
+      ],
+      "erro_max_mm": 4.8e-05,
+      "piso_mm": 0.0,
+      "id": "mj-275",
+      "partes": 9,
+      "faces": 5536,
+      "vertices": 2784,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.054756604
+    },
+    {
+      "medidas_mm": [
+        1750.0,
+        409.999996,
+        850.000024
+      ],
+      "erro_max_mm": 2.4e-05,
+      "piso_mm": 0.0,
+      "id": "ap-175",
+      "partes": 9,
+      "faces": 1692,
+      "vertices": 864,
+      "omitidos": 0,
+      "menor_aresta_mm": 0.584740108
+    }
+  ]
+}

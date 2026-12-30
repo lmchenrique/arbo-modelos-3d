@@ -38,6 +38,10 @@ Para especificar uma compra, abra a categoria em `source_url` no [site da ArboRE
 
 Os blocos usam milímetros e a entidade IfcFurniture. Use-os para conferir arranjo, dimensões e passagem. Antes de comprar, confirme a peça disponível no site. A validação de geometria foi feita com IfcOpenShell. Não há família RFA nem teste de abertura no Revit nesta versão.
 
+## Para usar no SketchUp
+
+O [conversor Ruby para SketchUp Desktop](sketchup/README.md) foi preparado para as 39 referências. A geometria das fontes passou pela conferência local. A gravação e a reabertura dos componentes ainda precisam de teste no aplicativo. Este conversor experimental não está homologado e não inclui arquivos SKP prontos. As malhas do pacote e as saídas têm [condições específicas de uso](sketchup/RIGHTS.md).
+
 ## Escolha uma referência
 
 As medidas seguem a ordem comprimento × largura máxima × altura em centímetros. Selecione o nome para ver a vista de estúdio ou abra o GLB para carregar o modelo com materiais em um visualizador compatível.
@@ -126,6 +130,8 @@ for modelo in catalogo["models"]:
 Em um projeto real, desconte a área ocupada pelas cadeiras em uso e o espaço necessário para circular, abrir portas e acessar outros móveis antes de definir os limites da busca.
 
 ## English
+
+The [experimental SketchUp Desktop converter](sketchup/README.md) targets the same 39 references. Source geometry was checked locally. Saving and reopening components in SketchUp remain untested. No SKP files are included. See the [terms for the packaged meshes and outputs](sketchup/RIGHTS.md).
 
 [IFC4 for BIM](bim/README.md) includes 39 reference objects in millimetres and a reproducible converter. Verify the scale in your application before placing an item. Credit ArboREAL. The files do not grant manufacturing rights.
 
