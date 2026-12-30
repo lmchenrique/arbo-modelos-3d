@@ -1,0 +1,270 @@
+{
+ "versao": 1,
+ "sketchup": "21.1.331",
+ "unidade_dae": "m",
+ "ordem": [
+  "comprimento",
+  "largura",
+  "altura"
+ ],
+ "licenca": "https://github.com/lmchenrique/arbo-modelos-3d/blob/main/RIGHTS.md",
+ "itens": [
+  {
+   "id": "forquilha-540",
+   "nome": "Banco Arboreal de tronco bifurcado",
+   "url": "https://www.arboreal.com.br/modelos/forquilha-540/",
+   "credito": "ArboREAL, forquilha-540, https://www.arboreal.com.br/modelos/forquilha-540/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    540.0,
+    110.0,
+    75.0
+   ],
+   "faces": 760,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/forquilha-540.skp",
+   "sha256_skp": "590af88b63748e10f30fe58ed6a497256e227986abfe568e2259baafb0bffc73",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/forquilha-540.zip",
+   "sha256_dae_zip": "ed7dea4540cae9fe4b77c62c7ec4e893efd487137e4084912f61f534dbb647fa"
+  },
+  {
+   "id": "disco-43",
+   "nome": "Aparador compacto Arboreal em disco",
+   "url": "https://www.arboreal.com.br/modelos/disco-43/",
+   "credito": "ArboREAL, disco-43, https://www.arboreal.com.br/modelos/disco-43/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    43.0,
+    38.0,
+    43.0
+   ],
+   "faces": 952,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/disco-43.skp",
+   "sha256_skp": "4468ece84df473535a0729a9b61ac3c4e23ea68c18d977cfdfec2bf3a74a1176",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/disco-43.zip",
+   "sha256_dae_zip": "1dfcd8c41e863bfc82f955d18378e3818732a26d360d7f214394893ec0bb1ecf"
+  },
+  {
+   "id": "cerne-276",
+   "nome": "Bloco Arboreal de tronco longitudinal",
+   "url": "https://www.arboreal.com.br/modelos/cerne-276/",
+   "credito": "ArboREAL, cerne-276, https://www.arboreal.com.br/modelos/cerne-276/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    276.0,
+    60.0,
+    91.0
+   ],
+   "faces": 1186,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/cerne-276.skp",
+   "sha256_skp": "4e89eaff0eb0c2ce7c84a161b03ab1c740d29161a712e49849c1c16a9f32469b",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/cerne-276.zip",
+   "sha256_dae_zip": "74ae7a4e260de306f67aa370d68ec25ac8933fc231a566f443fe35f83076a168"
+  },
+  {
+   "id": "dupla-174",
+   "nome": "Base Arboreal de tronco duplo",
+   "url": "https://www.arboreal.com.br/modelos/dupla-174/",
+   "credito": "ArboREAL, dupla-174, https://www.arboreal.com.br/modelos/dupla-174/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    174.0,
+    58.0,
+    75.0
+   ],
+   "faces": 864,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/dupla-174.skp",
+   "sha256_skp": "2b1071268f1e4948bdcc9615abaec75b41a50c7b7ceb26f03c9524e1341cfa83",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/dupla-174.zip",
+   "sha256_dae_zip": "208c2e2f1b7bc4dd2a4c2c17080987ef88a3af2e8861529e03598a138f1656fd"
+  },
+  {
+   "id": "radicular-135",
+   "nome": "Mesa de centro Arboreal de raiz compacta",
+   "url": "https://www.arboreal.com.br/modelos/radicular-135/",
+   "credito": "ArboREAL, radicular-135, https://www.arboreal.com.br/modelos/radicular-135/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    135.0,
+    134.0,
+    41.0
+   ],
+   "faces": 15740,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/radicular-135.skp",
+   "sha256_skp": "ed3f796921eb859aec75eeabc97a568ceea9c99329cb38a114b3cb09ed482da0",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/radicular-135.zip",
+   "sha256_dae_zip": "309d4c6d10bdc0c78e9698812f44666fd49a30122af8bab71798564f1d90cce3"
+  },
+  {
+   "id": "meia-272",
+   "nome": "Banco Arboreal de meia tora",
+   "url": "https://www.arboreal.com.br/modelos/meia-272/",
+   "credito": "ArboREAL, meia-272, https://www.arboreal.com.br/modelos/meia-272/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    272.0,
+    40.0,
+    45.0
+   ],
+   "faces": 2302,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/meia-272.skp",
+   "sha256_skp": "1db83fafce2572b201e399acca8b8f5a5c04e01a072b67ece26de2c8bb51d01b",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/meia-272.zip",
+   "sha256_dae_zip": "f83fe8d26391db414608c0e3bf8b58376936572a23e7ff2c043cebc0afbb57f4"
+  },
+  {
+   "id": "feixe-78",
+   "nome": "Base Arboreal em feixe de troncos",
+   "url": "https://www.arboreal.com.br/modelos/feixe-78/",
+   "credito": "ArboREAL, feixe-78, https://www.arboreal.com.br/modelos/feixe-78/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    78.0,
+    56.0,
+    81.0
+   ],
+   "faces": 2848,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/feixe-78.skp",
+   "sha256_skp": "eef52c5e0e050ec2d8b7970141696ba3848f8677edef579d5846b2a073a17130",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/feixe-78.zip",
+   "sha256_dae_zip": "c614fcf7c3ed1272c686ac8ec98cdc0e4ab0005f289d359c3fd9008e4758340c"
+  },
+  {
+   "id": "prisma-44",
+   "nome": "Bloco Arboreal em prisma vertical",
+   "url": "https://www.arboreal.com.br/modelos/prisma-44/",
+   "credito": "ArboREAL, prisma-44, https://www.arboreal.com.br/modelos/prisma-44/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    44.0,
+    44.0,
+    70.0
+   ],
+   "faces": 92,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/prisma-44.skp",
+   "sha256_skp": "2fb19d737458f622c3a7dde2582ff8864de21a1f4547155e7cd49de3d1707f8b",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/prisma-44.zip",
+   "sha256_dae_zip": "56522e1ae2a7875221e24a59384c5d6993ce0ed7addd10f94807a98d72d0a7eb"
+  },
+  {
+   "id": "fragmento-35",
+   "nome": "Escultura Arboreal de madeira natural",
+   "url": "https://www.arboreal.com.br/modelos/fragmento-35/",
+   "credito": "ArboREAL, fragmento-35, https://www.arboreal.com.br/modelos/fragmento-35/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    35.0,
+    35.0,
+    35.0
+   ],
+   "faces": 3420,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/fragmento-35.skp",
+   "sha256_skp": "d4c3ee4ecc83f4516e7527ee8910d8a3d07e47b6b5e3a0d3c87a45feb787f989",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/fragmento-35.zip",
+   "sha256_dae_zip": "e7223525db360c1cd0d87e8d129e4b45fb4ba20192f880af6a12993884791ed5"
+  },
+  {
+   "id": "recorte-156",
+   "nome": "Banco baixo Arboreal de borda recortada",
+   "url": "https://www.arboreal.com.br/modelos/recorte-156/",
+   "credito": "ArboREAL, recorte-156, https://www.arboreal.com.br/modelos/recorte-156/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    156.0,
+    64.0,
+    35.0
+   ],
+   "faces": 1788,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/recorte-156.skp",
+   "sha256_skp": "f73c00d6530028820a04432b3b3351b4d0e541b66757c73e852f05460d018503",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/recorte-156.zip",
+   "sha256_dae_zip": "c08dbeeb2124c2abbb476681f5336f72900a3e298be0d033db2845171bdd81ef"
+  },
+  {
+   "id": "inteiro-350",
+   "nome": "Banco Arboreal de tronco inteiro",
+   "url": "https://www.arboreal.com.br/modelos/inteiro-350/",
+   "credito": "ArboREAL, inteiro-350, https://www.arboreal.com.br/modelos/inteiro-350/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    350.0,
+    112.0,
+    46.0
+   ],
+   "faces": 1186,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/inteiro-350.skp",
+   "sha256_skp": "130fd71865df464e3133caf1a91a7adcc82a2be015937a061861adeb9ba8fe96",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/inteiro-350.zip",
+   "sha256_dae_zip": "5e954f0d13fc6ce64da4b10b2ec92e77b6ee73c7a3f82a91b76e3a6d2f4033b4"
+  },
+  {
+   "id": "radicular-220",
+   "nome": "Mesa de centro Arboreal de raiz ampla",
+   "url": "https://www.arboreal.com.br/modelos/radicular-220/",
+   "credito": "ArboREAL, radicular-220, https://www.arboreal.com.br/modelos/radicular-220/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    220.0,
+    190.0,
+    48.0
+   ],
+   "faces": 21500,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/radicular-220.skp",
+   "sha256_skp": "cf5ff2013d2abe63ac44835a50fb8b0709b3049d2d0f0f874259a924459433bd",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/radicular-220.zip",
+   "sha256_dae_zip": "bbc3c30d9f7d83d65cbb6658d3dca719a6eea5559e292950126a9e29d88130a9"
+  },
+  {
+   "id": "cubas-30",
+   "nome": "Comedouro duplo Arboreal de madeira",
+   "url": "https://www.arboreal.com.br/modelos/cubas-30/",
+   "credito": "ArboREAL, cubas-30, https://www.arboreal.com.br/modelos/cubas-30/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    30.0,
+    22.0,
+    7.0
+   ],
+   "faces": 2488,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/cubas-30.skp",
+   "sha256_skp": "3e48f3423d9e295621d76edf2544b65180defa69c29b7dd13a94935048016c2c",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/cubas-30.zip",
+   "sha256_dae_zip": "4c8b638c3260317dcc86f53c04b7c403590665f5a8584eaa179189aeb2095c1a"
+  },
+  {
+   "id": "concha-55",
+   "nome": "Gamela Arboreal em concha",
+   "url": "https://www.arboreal.com.br/modelos/concha-55/",
+   "credito": "ArboREAL, concha-55, https://www.arboreal.com.br/modelos/concha-55/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    55.0,
+    51.0,
+    15.0
+   ],
+   "faces": 1052,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/concha-55.skp",
+   "sha256_skp": "24567a5fdb8621a072afee30256344d0f11b812028d5851cf0fa48a7d76d4c61",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/concha-55.zip",
+   "sha256_dae_zip": "e0ced38cbf2f13b2b1e0aa9f9f37ce4d618efe0d30b9437ae8f7fa994686ae97"
+  },
+  {
+   "id": "encosto-127",
+   "nome": "Poltrona Arboreal de encosto alto",
+   "url": "https://www.arboreal.com.br/modelos/encosto-127/",
+   "credito": "ArboREAL, encosto-127, https://www.arboreal.com.br/modelos/encosto-127/",
+   "colecao": "referencia_visual",
+   "dimensoes_cm": [
+    127.0,
+    63.0,
+    155.0
+   ],
+   "faces": 696,
+   "skp": "https://www.arboreal.com.br/modelos/arquivos/sketchup/encosto-127.skp",
+   "sha256_skp": "06d344ee73ae1fd9ac5d12314b1937d0faa39727138d0f1ef85f8904907b0bda",
+   "dae_zip": "https://www.arboreal.com.br/modelos/arquivos/collada/encosto-127.zip",
+   "sha256_dae_zip": "13da26561a01e811ec4ef2f2bf3bfdacd7425008c0cf5f9d3ea4ed48917da9d7"
+  }
+ ],
+ "verificacao": "SketchUp C API, sem arquivos externos",
+ "observacao": "Estudos de volume. Bases sem tampo. Mesas de raiz sem vidro no arquivo."
+}

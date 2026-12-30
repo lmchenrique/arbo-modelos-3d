@@ -7,6 +7,8 @@ import json, hashlib
 root = Path(__file__).resolve().parent
 if os.environ.get("ARBO_COMPLEMENTOS") == "1":
     root = root.parent / "complementos"
+elif os.environ.get("ARBO_ORGANICOS") == "1":
+    root = root.parent / "organicos"
 
 
 def remover_comentarios_locais(path):

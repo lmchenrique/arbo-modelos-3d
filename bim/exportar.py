@@ -195,8 +195,9 @@ def export(path, model, parts, source_sha, wood_rgb):
         ("Licenca","IfcText",TERMS), ("SHA256_GLB","IfcIdentifier",source_sha),
         ("Uso","IfcText","Referência para interiores e visualização com crédito. "
          "Sem autorização para venda do arquivo ou fabricação comercial."),
-        ("Espessura","IfcLengthMeasure",float(model["thickness_cm"]*10)),
     ]
+    if model.get("thickness_cm") is not None:
+        props.append(("Espessura","IfcLengthMeasure",float(model["thickness_cm"]*10)))
     props.extend((key, "IfcLengthMeasure", float(value)) for key, value in
                  zip(("Comprimento","Largura","Altura"), dimensions(model)))
     for k, key in (("cut","Corte"), ("edge","Borda"), ("surface","Superficie")):

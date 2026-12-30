@@ -5,9 +5,11 @@ from pathlib import Path
 root=Path(__file__).resolve().parent
 if os.environ.get("ARBO_COMPLEMENTOS") == "1":
     root = root.parent / "complementos"
+elif os.environ.get("ARBO_ORGANICOS") == "1":
+    root = root.parent / "organicos"
 sys.path.insert(0,str(root.parent/'bim'))
 import exportar as e
-e.CATEGORIES.update(PO='Poltrona',SO='Sofá',TP='Tampo de madeira')
+e.CATEGORIES.update(BT='Base de tampo',BL='Bloco',ES='Escultura',CO='Comedouro',GA='Gamela',PO='Poltrona',SO='Sofá',TP='Tampo de madeira')
 rows=[]
 for m in json.loads((root/'manifest.json').read_text())['models']:
     k=m['id']
