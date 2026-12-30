@@ -43,7 +43,7 @@ A biblioteca reúne 97 modelos. [15 estudos de volumes orgânicos](organicos/REA
 
 [Catálogo JSON](manifest.json) · [Metadados JSONL](metadata.jsonl) · [Condições de uso](RIGHTS.md) · [English](#english)
 
-[Pequiá em três modelos de mesa](pequia/README.md) · [GLB, Blender, imagens e medidas em JSON](pequia/catalogo.json)
+[Estudos de pequiá para 97 modelos](pequia/README.md) · [GLB, Blender, imagens e medidas em JSON](pequia/catalogo.json)
 
 ![Mesa Curva Arboreal em ambiente ilustrativo criado com IA](https://img.arboreal.com.br/arbo-arch/pequia-v2/curva-270-ambiente.png)
 

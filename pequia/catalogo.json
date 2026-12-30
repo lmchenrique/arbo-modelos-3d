@@ -1,5 +1,5 @@
 {
-  "versao": 2,
+  "versao": 3,
   "uso": "Referência de projeto. Creditar a ArboREAL e o modelo. Sem autorização de fabricação ou revenda dos arquivos.",
   "licenca": "https://github.com/lmchenrique/arbo-modelos-3d/blob/main/RIGHTS.md",
   "modelos": [
@@ -95,6 +95,2826 @@
           "url": "https://img.arboreal.com.br/arbo-arch/pequia-v2/mj-220-studio.jpg",
           "bytes": 214427,
           "sha256": "32a675760733573d7f4cf06f3a819cb7e903aea0e7770e72930ce5ae6899f5df"
+        }
+      }
+    },
+    {
+      "modelo_id": "amplo-145",
+      "nome": "Aparador Arboreal de tampo amplo",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/amplo-145/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 145.0,
+        "largura": 66.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "83d7d45106118ce2e562ad21cd4288bf9b3558cd6b37581e5bf1c30674382551",
+          "bytes": 2798148,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/amplo-145.glb"
+        },
+        "blend": {
+          "sha256": "4e40523843cc45ec5e5daca6b67ed9024b8c3c6d8b7ebb6123ca4d4d5f034c00",
+          "bytes": 2834641,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/amplo-145.blend"
+        },
+        "studio": {
+          "sha256": "b59bcb267acd290fe7684f7e5915d7aac1c321ce1bafa181be0d297d294842b4",
+          "bytes": 133509,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/amplo-145-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "amplo-280",
+      "nome": "Aparador longo Arboreal de bordas naturais",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/amplo-280/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 280.0,
+        "largura": 73.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "9f1f0b1ceb03d6b3c185641cc293cf1f8bad5d97c453afb4c60011a3e468e54b",
+          "bytes": 2800844,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/amplo-280.glb"
+        },
+        "blend": {
+          "sha256": "1f396337387205630a292fa3cb1857dc1a33ff286370305d0b5cd71e6aacd7b6",
+          "bytes": 2834011,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/amplo-280.blend"
+        },
+        "studio": {
+          "sha256": "87e7a0958deff244c66866259f244d2780cf56a797e130075daf50a035dfc191",
+          "bytes": 112972,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/amplo-280-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "anel-32",
+      "nome": "Tampo espesso Arboreal em tora",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/anel-32/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 32.0,
+        "largura": 32.0,
+        "altura": 14.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "2d861062866a8d6db56cb24ce14903453b33dc5bc8dc97cca6a0279e6e509167",
+          "bytes": 2414976,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-32.glb"
+        },
+        "blend": {
+          "sha256": "1de89e4f00be80213dfaf3d2cea38de3aae1b731777404bbfedb7dc102948c82",
+          "bytes": 2488838,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-32.blend"
+        },
+        "studio": {
+          "sha256": "2ea8880bed4712cbff39be7a7497ad0c08a5d7a66316a95cae3977583ccf34aa",
+          "bytes": 166676,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-32-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "anel-45",
+      "nome": "Tampo redondo Arboreal com casca",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/anel-45/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 45.0,
+        "largura": 45.0,
+        "altura": 11.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "3c9c0eb162e04f7ee77c4c4ea1c260b4f57276a4254ccf5fc2dc8f737bada3bc",
+          "bytes": 2447860,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-45.glb"
+        },
+        "blend": {
+          "sha256": "14050b405ee7054312a9d40f55a6b096c41f88a96c534f047dc9d1b52e3dcd92",
+          "bytes": 2521366,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-45.blend"
+        },
+        "studio": {
+          "sha256": "d43cd042d5e54779eafc954282921dfbbf75dce5095680e0bed2a4e1e564ca43",
+          "bytes": 186233,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-45-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "anel-46",
+      "nome": "Tampo Arboreal de anéis aparentes",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/anel-46/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 46.0,
+        "largura": 43.0,
+        "altura": 11.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "96214eb2c9118f8963720274f92eade6a61025df688767b72dd4af9f92377a69",
+          "bytes": 2447908,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-46.glb"
+        },
+        "blend": {
+          "sha256": "a13e2515d99e9b724b734e713b033ebc6c0de3cccf54df8cc2e49d55e19abc4a",
+          "bytes": 2521754,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-46.blend"
+        },
+        "studio": {
+          "sha256": "7bd7dbd684acf046e40d2f0508ca6c8ef3d9d672e895dcaa6a9f7c8a6cff4d8f",
+          "bytes": 184363,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-46-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "anel-47",
+      "nome": "Tampo Arboreal de topo natural",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/anel-47/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 47.0,
+        "largura": 46.0,
+        "altura": 11.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "7358cadd5d9176d9b7a34a3367cdffb45a905502a770535649f913c3f46830f8",
+          "bytes": 2414980,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-47.glb"
+        },
+        "blend": {
+          "sha256": "ec191e52c54a5d0eb6ff9274bba888e2e038387ce60ceb7f0a30ec433a52bb7f",
+          "bytes": 2489005,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-47.blend"
+        },
+        "studio": {
+          "sha256": "72d83629deaeb904c40af50a7c086ed054731475d8cf2e97bdff8a1b0162c675",
+          "bytes": 184529,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/anel-47-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-120",
+      "nome": "Aparador Clean Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-120/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 120,
+        "largura": 39,
+        "altura": 82
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "db580d160e9181c902dac15a259921bb763412448277719e150803a60e11be70",
+          "bytes": 2977572,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-120.glb"
+        },
+        "blend": {
+          "sha256": "6acae3cd45d515bed1dbc55181cde651fd9792c5ed2ab3e2b62eca8f5036f851",
+          "bytes": 2867123,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-120.blend"
+        },
+        "studio": {
+          "sha256": "ea9dc3fc77a6c2275f77aa2622f25cb321b4ff0da4d34dda913fc7fa89536863",
+          "bytes": 112065,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-120-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-140",
+      "nome": "Aparador reto Arboreal com brancal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-140/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 140,
+        "largura": 40,
+        "altura": 83
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "7cb9fd2b1f3a1090d42708913081902c28e4c5512aba99c28f4fb9756c2d62c2",
+          "bytes": 2992300,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-140.glb"
+        },
+        "blend": {
+          "sha256": "ca997a7ea0bea1732c9db8e4cc810b1b2fe4927b166ed2d9c0418cedf606739f",
+          "bytes": 2858285,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-140.blend"
+        },
+        "studio": {
+          "sha256": "acf6f84ff65c8774d074d84a1c8d3d0fe529ab4e5481997f39185767c93d80a0",
+          "bytes": 116190,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-140-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-160",
+      "nome": "Aparador Arboreal de madeira maciça",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-160/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 160,
+        "largura": 43,
+        "altura": 84
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "1c7ba6c2347bb685566ed22e076788afa19046f2325a192f96f3bb0005d2820a",
+          "bytes": 2999484,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-160.glb"
+        },
+        "blend": {
+          "sha256": "f810d7ed849caa932a31b148bd6648c25b89bef7b609543596d23faa0a472451",
+          "bytes": 2895738,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-160.blend"
+        },
+        "studio": {
+          "sha256": "8167d934147914eb164b139fdc579c1e25ce0e7ab795c6cc5f17329e9413ce38",
+          "bytes": 111372,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-160-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-170",
+      "nome": "Aparador orgânico Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-170/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 170,
+        "largura": 43,
+        "altura": 86
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "b160b0ac7c329259b2fe41d08b4d7df049110f9088f7fc470101091960b09a05",
+          "bytes": 2990936,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-170.glb"
+        },
+        "blend": {
+          "sha256": "f1544bd37f8c1ee4ed921022ad02f354d93e42f2c0f871697282e2049b4d5e45",
+          "bytes": 2874358,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-170.blend"
+        },
+        "studio": {
+          "sha256": "95b3ea7ec16265ecb9a2580deda9f7dff36cff521901c2805ae7b68ae0006906",
+          "bytes": 110647,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-170-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-175",
+      "nome": "Aparador Arboreal com aresta boleada",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-175/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 175,
+        "largura": 41,
+        "altura": 85
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "f22a3efab9d37601444e44ee591cc4b3ddc7462432aca04170bf8cb8ae008099",
+          "bytes": 2843400,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-175.glb"
+        },
+        "blend": {
+          "sha256": "3c8e333601fecc54581731793c8278e824bdd5c47883b2aa71da9d0b8519647a",
+          "bytes": 2777155,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-175.blend"
+        },
+        "studio": {
+          "sha256": "fbfd54485243e5cca4ed1fb6f5ddd05073a46eb7acda0e23e89c52c1fc13071c",
+          "bytes": 112447,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-175-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-180",
+      "nome": "Aparador Arboreal com casca para cima",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-180/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 180,
+        "largura": 45,
+        "altura": 84
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "1f0735cd56ac8bb854184ad0a872d25383afdf1b5b650c26d845fd6354828b7e",
+          "bytes": 2982828,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-180.glb"
+        },
+        "blend": {
+          "sha256": "92f70de00cd79279111d1fa3b759fb3684fd055028cb9fc5308b81e4e76987fc",
+          "bytes": 2870708,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-180.blend"
+        },
+        "studio": {
+          "sha256": "7cae1d1ee27a781cfffea7b8bcdb0a8ba35bc9fc7866bd2ef10b67872934757d",
+          "bytes": 113537,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-180-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-200",
+      "nome": "Aparador reto Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-200/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 200,
+        "largura": 45,
+        "altura": 85
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "aed71adc0264b017c05141f2486e0adb58dfffd0dcbb8c75b4bbd2ca1ba32c7b",
+          "bytes": 2957808,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-200.glb"
+        },
+        "blend": {
+          "sha256": "5a918b25c5cf88affdea1073bbc1f648d8a53204840b4889dab098a796d57d2d",
+          "bytes": 2823607,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-200.blend"
+        },
+        "studio": {
+          "sha256": "750cca487e9c836d4fbb71895020f5b6595b550854ebe9a1c23789779faeb059",
+          "bytes": 111718,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-200-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ap-210",
+      "nome": "Aparador Arboreal com casca para baixo",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ap-210/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 210,
+        "largura": 48,
+        "altura": 86
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "73b35a8ad62e67c20abe6338697d87cf3e68cece691a44eff92be84f9f68125c",
+          "bytes": 2995968,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-210.glb"
+        },
+        "blend": {
+          "sha256": "eb9ef2f436473318ca8335a5113d484fdf5d1b618d1583deade7c36704cef3db",
+          "bytes": 2881339,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-210.blend"
+        },
+        "studio": {
+          "sha256": "798b5fe5be98d2201c86c10649a484d67c111134ca2cd4de8a5c9d5db214aace",
+          "bytes": 108297,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ap-210-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "arco-120",
+      "nome": "Mesa de centro Arboreal em arco",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/arco-120/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 120.0,
+        "largura": 36.0,
+        "altura": 46.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "4ac021db3a2f7b3873198da41736c373291df504bf16d26acb9c4f2600c4104f",
+          "bytes": 2711260,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/arco-120.glb"
+        },
+        "blend": {
+          "sha256": "01922c946d59f569f9c046307b44339c5b1cd902d0afdb8491e6f1832c278cef",
+          "bytes": 2797610,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/arco-120.blend"
+        },
+        "studio": {
+          "sha256": "5299d912043d88ce54391c25d440a0bd7f74f75c3e98da146503723ae5e748f1",
+          "bytes": 151221,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/arco-120-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ba-150",
+      "nome": "Banco reto Arboreal sem brancal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ba-150/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 150,
+        "largura": 36,
+        "altura": 45
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "1a32c1c32936c762a60e779864c5931434388150835827f9061e7d925bdb1f24",
+          "bytes": 2956632,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ba-150.glb"
+        },
+        "blend": {
+          "sha256": "d031fecd1571cbc7502c604975b741267777ad5054adbcfa5779381934cbd90f",
+          "bytes": 2817906,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ba-150.blend"
+        },
+        "studio": {
+          "sha256": "79e5ae0a3e4f06db29e8a02372803ef50fd23c5ac28c65bae653a92807007af3",
+          "bytes": 123591,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ba-150-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ba-180",
+      "nome": "Banco de madeira maciça Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ba-180/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 180,
+        "largura": 40,
+        "altura": 45
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "9cbfb453c825b32b4cc1ea9aa227f29bfb461836a5a50624a35c53a2da648c83",
+          "bytes": 2984472,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ba-180.glb"
+        },
+        "blend": {
+          "sha256": "58f1ec8c1e8f770106bffc99494efd238a5bd84f4b0df435aee90050968cc1a1",
+          "bytes": 2848755,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ba-180.blend"
+        },
+        "studio": {
+          "sha256": "47a35c471e5a7282e9bb1b697d3b868b69e9d4effe07e640ed76a6464207405c",
+          "bytes": 124091,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ba-180-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "canto-300",
+      "nome": "Sofá de canto Arboreal em madeira maciça",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/canto-300/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 300.0,
+        "largura": 260.0,
+        "altura": 77.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "170e5ebb8a02e0090ed6f00e30bdd4ea3f4b86f4e48fe60cd10fa1f022618738",
+          "bytes": 2776972,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/canto-300.glb"
+        },
+        "blend": {
+          "sha256": "3eab9a33701a9b3a2dd9b2cf3e1f92a279a9585c3fd2a5731d84933d9f5996ec",
+          "bytes": 2828875,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/canto-300.blend"
+        },
+        "studio": {
+          "sha256": "1106d7b06248c5edc65b5f0f03600e680a7f744b1bb8cb57fa449a8768168de8",
+          "bytes": 138653,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/canto-300-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "cerne-276",
+      "nome": "Bloco Arboreal de tronco longitudinal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/cerne-276/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 276.0,
+        "largura": 60.0,
+        "altura": 91.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "1e308a2f518eac7b10f50bc93cff6e84bbd153f0c9bf4591b2041b3335954cd4",
+          "bytes": 2774092,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/cerne-276.glb"
+        },
+        "blend": {
+          "sha256": "15ef51677960b52b7e3888063078e98944b199a92e998ad976e1422442bb6a5a",
+          "bytes": 2827870,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/cerne-276.blend"
+        },
+        "studio": {
+          "sha256": "7e61b812fe9999c31dbd0ce2a3d5fbf69c5e5bd3b8c2350066e8f8e2ed9a633d",
+          "bytes": 157853,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/cerne-276-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "circulo-41",
+      "nome": "Tampo circular Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/circulo-41/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 41.0,
+        "largura": 41.0,
+        "altura": 6.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "e175ab60fd311a33414ea69c4097e6a3633a3693466c3c0b7578b67bcd687318",
+          "bytes": 2750432,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/circulo-41.glb"
+        },
+        "blend": {
+          "sha256": "81f0a6c9dc00d976e4b8cd16267fec9c8a5c6c980aba1d99935fdb6747b07a6d",
+          "bytes": 2812599,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/circulo-41.blend"
+        },
+        "studio": {
+          "sha256": "88485082e41daf0e0e1a79cb48f9fae497c89ecb4cff39a4a50587becbe71720",
+          "bytes": 223053,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/circulo-41-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "concha-55",
+      "nome": "Gamela Arboreal em concha",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/concha-55/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 55.0,
+        "largura": 51.0,
+        "altura": 15.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "98ca50bd3653eaa1be93de65d3c6366c851cc96c503fbd1fca593084bbab8f2b",
+          "bytes": 2434476,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/concha-55.glb"
+        },
+        "blend": {
+          "sha256": "d3944474f70731b233758a81e0ee943a5a7d67eecba3e6d764dc454d6f5de550",
+          "bytes": 2523123,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/concha-55.blend"
+        },
+        "studio": {
+          "sha256": "c77c689412e871ea53d978c6f5cf46e1df2f0702af38773514be336b30a8cd9c",
+          "bytes": 166265,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/concha-55-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "cubas-30",
+      "nome": "Comedouro duplo Arboreal de madeira",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/cubas-30/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 30.0,
+        "largura": 22.0,
+        "altura": 7.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "da82eccf4c2ffc6e927ec876fa813e7eabf8dcdc00a376a74163e892032041da",
+          "bytes": 2954348,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/cubas-30.glb"
+        },
+        "blend": {
+          "sha256": "bf3184b6405609d1453a97e8cd67c57caa78872e1d2092a74d5211b74df0a9ff",
+          "bytes": 2842166,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/cubas-30.blend"
+        },
+        "studio": {
+          "sha256": "8acd655808f2a1d02f36a65c2578f0f7cfbf33059c4c2b9db8e6745b989a4206",
+          "bytes": 160378,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/cubas-30-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "curva-320",
+      "nome": "Mesa de jantar Curva Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/curva-320/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 320,
+        "largura": 115,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "2bd8af1738c84a98defd109d2aa96e56608f33644501224c02b0de97b7d337c4",
+          "bytes": 2964076,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/curva-320.glb"
+        },
+        "blend": {
+          "sha256": "fc8a7c9b0441210d503c45096482de2e61ed863d5e9ff810e7a384693eac6141",
+          "bytes": 2921130,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/curva-320.blend"
+        },
+        "studio": {
+          "sha256": "2dbf79ebfa979b2f044af74a202abc421e64b22d8abf58adf54132c9186c7699",
+          "bytes": 122425,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/curva-320-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "curvo-230",
+      "nome": "Tampo Arboreal de perfil sinuoso",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/curvo-230/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 230.0,
+        "largura": 40.0,
+        "altura": 4.5
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "713fad96247ca9f0f1bbc0cdee893f0addf713d7de4145d41fef4221dacf3fb1",
+          "bytes": 2749772,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/curvo-230.glb"
+        },
+        "blend": {
+          "sha256": "e1600d00510d66999d015e15d55cdfb24c80b7c9636dd4b705c51223dd2c8766",
+          "bytes": 2816301,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/curvo-230.blend"
+        },
+        "studio": {
+          "sha256": "c34cadc1ee33d31107af2c9b96955e0fbcdd46ea5535d012221c335af695a45e",
+          "bytes": 90699,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/curvo-230-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "degrau-355",
+      "nome": "Aparador Arboreal em dois níveis",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/degrau-355/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 355.0,
+        "largura": 47.0,
+        "altura": 90.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "b6593d2e94012c05c955e133e023723296db0b7ec15aa19d5b360f2cf91ed009",
+          "bytes": 2788660,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/degrau-355.glb"
+        },
+        "blend": {
+          "sha256": "ff7a5683406726ecdbdb26ff1f1a5cedebbb7b79e2aca04ee65766ad6a6c4ba2",
+          "bytes": 2805427,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/degrau-355.blend"
+        },
+        "studio": {
+          "sha256": "6e4e4a08a1f33decb7c6bc3e9c0a89141ab8a1d638b9882d1084e71e7d5660ed",
+          "bytes": 106429,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/degrau-355-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "disco-160",
+      "nome": "Mesa de jantar redonda Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/disco-160/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 160.0,
+        "largura": 160.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "2f6f6f2a19d96c46f24c337f6f1d383aab3e18f0d8bf1d42d801b5dfce16aaaa",
+          "bytes": 2808600,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-160.glb"
+        },
+        "blend": {
+          "sha256": "6a3abc8f464f7176d7ebca2f9e1fccff4521f8936fa381509708e31a5da94abc",
+          "bytes": 2813184,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-160.blend"
+        },
+        "studio": {
+          "sha256": "98fd7d85f2fef018d067dd323a2ca0d565f45b5cce5b8e2df69a2bcfde2940ec",
+          "bytes": 181893,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-160-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "disco-180",
+      "nome": "Mesa redonda Arboreal de madeira maciça",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/disco-180/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 180.0,
+        "largura": 180.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "2f131056115553b090cc254edda64f74669d597fae05c6c3102af99db4ba0f1a",
+          "bytes": 2807680,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-180.glb"
+        },
+        "blend": {
+          "sha256": "a2b12d44f2d1dc5e635b8ab5a23a5f301a67eab88a4d4b515daa2e2a4c66504b",
+          "bytes": 2811953,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-180.blend"
+        },
+        "studio": {
+          "sha256": "4138d3a0499316cc5db371b96c2cd60f823bef68b56ff5144c564f13631a146a",
+          "bytes": 192958,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-180-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "disco-43",
+      "nome": "Aparador compacto Arboreal em disco",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/disco-43/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 43.0,
+        "largura": 38.0,
+        "altura": 43.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "e2ecdeba11efdc11e82aa0af489d59ae6d276aa158f6cb7243e9aedda0029107",
+          "bytes": 2455644,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-43.glb"
+        },
+        "blend": {
+          "sha256": "1667624c82a6b604754bd887575af898ad075467dfefa34742ae1867d558c76a",
+          "bytes": 2529352,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-43.blend"
+        },
+        "studio": {
+          "sha256": "cd494e22dfd104880a78302551f38deacc54d6a6c01f424a03226a4ea9444308",
+          "bytes": 126633,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/disco-43-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "dobra-445",
+      "nome": "Banco Curva Arboreal em madeira maciça",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/dobra-445/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 445.0,
+        "largura": 45.0,
+        "altura": 45.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "3157eb701306852417c46fad7401e3414fedadcc016a29a90c6c7ff0096900aa",
+          "bytes": 2782412,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/dobra-445.glb"
+        },
+        "blend": {
+          "sha256": "15ff186fc6b8796198f739df503c2cd93e3ace85228aade934710f0ce054fff6",
+          "bytes": 2799427,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/dobra-445.blend"
+        },
+        "studio": {
+          "sha256": "b01257bb24f63db81b376b6062bb3220b07eb6e0d06148f0f2fc6a5293c6e15a",
+          "bytes": 91488,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/dobra-445-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "dupla-174",
+      "nome": "Base Arboreal de tronco duplo",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/dupla-174/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 174.0,
+        "largura": 58.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "f23d1175cf9ce2c703449f4e33ad3a79d371dc8f187d5c60da479d270f303892",
+          "bytes": 2477400,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/dupla-174.glb"
+        },
+        "blend": {
+          "sha256": "80a3cb194d2acdfe8c811b15ff2673585409932ae3be8e6561dbd68e751d9369",
+          "bytes": 2551391,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/dupla-174.blend"
+        },
+        "studio": {
+          "sha256": "4cfbe671634a0de940f47a9d92fc23347d096e16a239c134b0b264d2c7f04be6",
+          "bytes": 178424,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/dupla-174-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "encosto-127",
+      "nome": "Poltrona Arboreal de encosto alto",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/encosto-127/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 127.0,
+        "largura": 63.0,
+        "altura": 155.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "21a18972f0327fba1eabca631fbf505666a68dcaacb80749c4ffcd9d66d1c419",
+          "bytes": 2718572,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/encosto-127.glb"
+        },
+        "blend": {
+          "sha256": "615ab3e3b2c309dfceb79fc4947d809a1762e3050dbda49470dd6d88f2758445",
+          "bytes": 2800361,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/encosto-127.blend"
+        },
+        "studio": {
+          "sha256": "0de4764e7de0976eda27f9e74a4f155b35511569a9a4e935bc518fdaca644d0b",
+          "bytes": 115165,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/encosto-127-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "estreita-200",
+      "nome": "Tampo estreito Arboreal de borda livre",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/estreita-200/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 200.0,
+        "largura": 33.0,
+        "altura": 6.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "71fcdf388006979b4cb3dd4110aaf4ec09a68673666a5ef50cf2eabd24b7d40d",
+          "bytes": 2749652,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/estreita-200.glb"
+        },
+        "blend": {
+          "sha256": "0bfae0ac7ae22a51747404ce5826cfd717e82a48020f78ef9c95d84e77299131",
+          "bytes": 2821117,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/estreita-200.blend"
+        },
+        "studio": {
+          "sha256": "78210de2326bb40a99491a712255ba28ba59c1411c5c12109db0b010234b5099",
+          "bytes": 90588,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/estreita-200-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "fatia-122",
+      "nome": "Mesa de jantar Arboreal de contorno natural",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/fatia-122/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 122.0,
+        "largura": 120.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "34b757ecf17c92f5c94a8684f4c7db513eec0ffccc80aafa41a8b3aa0826724d",
+          "bytes": 2550336,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-122.glb"
+        },
+        "blend": {
+          "sha256": "5a2ac24590441b01bf068c419b61c8f08d55962950e4f9d01be2cba2115766a5",
+          "bytes": 2565524,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-122.blend"
+        },
+        "studio": {
+          "sha256": "ffee2fdf9e66be7fb1479757abecdfd4d69a3101d6a7e9616dbaeff2382ffab9",
+          "bytes": 138376,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-122-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "fatia-130",
+      "nome": "Mesa de jantar Arboreal em fatia de tora",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/fatia-130/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 130.0,
+        "largura": 126.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "953f6820dbf51a25c2b62dbe7d28e14f151a03c56040db2375a1fc596b183a45",
+          "bytes": 2517760,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-130.glb"
+        },
+        "blend": {
+          "sha256": "e6971bad8fde66714d151e042bc24b5710abccef6c42c1ab5210b38bd88b5a40",
+          "bytes": 2534280,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-130.blend"
+        },
+        "studio": {
+          "sha256": "de1fa0f79851955940fd51e794e9321a36ea3072e831ab2a85172cd82ee2eedd",
+          "bytes": 147078,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-130-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "fatia-43",
+      "nome": "Tampo oval Arboreal em fatia de tora",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/fatia-43/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 43.0,
+        "largura": 37.0,
+        "altura": 8.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "88898d16a592061d561481982faac1c9acf43e3feb578fd1a426c8e8b1c1d228",
+          "bytes": 2478092,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-43.glb"
+        },
+        "blend": {
+          "sha256": "769427b74f8a60df7b10d2e9e37094f1a9c9987113dd45d6994b98396b0c6ba4",
+          "bytes": 2544316,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-43.blend"
+        },
+        "studio": {
+          "sha256": "2c87c83e184a533ecfdd24a1e21fa7bf24484890a2ead2c1fab1b41c3d94d994",
+          "bytes": 184083,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-43-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "fatia-44",
+      "nome": "Mesa de centro Arboreal com pés em grampo",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/fatia-44/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 44.0,
+        "largura": 38.0,
+        "altura": 38.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "5bf1248cddd24c23268ccf43384c75b9b8f22b1b990c02013ee5fc1a07c156b0",
+          "bytes": 2466204,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-44.glb"
+        },
+        "blend": {
+          "sha256": "09e336a39e9b15e56c5d7d3f76cd58339f2c882c675d6469f52be25b54ecf7a5",
+          "bytes": 2493238,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-44.blend"
+        },
+        "studio": {
+          "sha256": "25a17dcec41f10af159a58c90d9cd2f71008f6838cbb733d7deb685949deee61",
+          "bytes": 128353,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fatia-44-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "feixe-78",
+      "nome": "Base Arboreal em feixe de troncos",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/feixe-78/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 78.0,
+        "largura": 56.0,
+        "altura": 81.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "cc685a4a12b371402a669916b12b93f4c245fdf5ca66ccf0a8992a0817b805ef",
+          "bytes": 2627756,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/feixe-78.glb"
+        },
+        "blend": {
+          "sha256": "e7ab0612a385217cd977e06a185c4177252d83d5754190664a73b08317f3a89e",
+          "bytes": 2647844,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/feixe-78.blend"
+        },
+        "studio": {
+          "sha256": "f7f22185636d8b8f784d42adcd631f13e8859befabeb17916c5b7d0f23417fca",
+          "bytes": 152969,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/feixe-78-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "forquilha-540",
+      "nome": "Banco Arboreal de tronco bifurcado",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/forquilha-540/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 540.0,
+        "largura": 110.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "8cd7975fdffae27c53fb80097474f5c88e65684042b4a600ef66733485af479e",
+          "bytes": 2755152,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/forquilha-540.glb"
+        },
+        "blend": {
+          "sha256": "83d248441950065ac56d635328a3c968946845117e208f10608aa799b2728863",
+          "bytes": 2816168,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/forquilha-540.blend"
+        },
+        "studio": {
+          "sha256": "58ab4cce9ce846dae341a573fc95cf88f0c464e4bd88ef5b25b34ec6e185ca73",
+          "bytes": 100539,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/forquilha-540-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "fragmento-35",
+      "nome": "Escultura Arboreal de madeira natural",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/fragmento-35/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 35.0,
+        "largura": 35.0,
+        "altura": 35.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "c34fa638901677d07d4c2cd95e8b03cfb12ac045424c159cdcc988213c226dee",
+          "bytes": 2647848,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fragmento-35.glb"
+        },
+        "blend": {
+          "sha256": "7e9699484829832bf50a47a589f587a028df32621f5e0a003bdac6512583ef50",
+          "bytes": 2592841,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fragmento-35.blend"
+        },
+        "studio": {
+          "sha256": "ca0efef151de1e91aafc15d2e6d1a859de37b653aa036cc5e263de725dbeb1d2",
+          "bytes": 125558,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/fragmento-35-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "gota-70",
+      "nome": "Mesa de centro Arboreal em gota",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/gota-70/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 70.0,
+        "largura": 30.0,
+        "altura": 31.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "b50b7a452dbdb89ffb311e3cb09dcc45cca2e8e02036812d469acefa0b01862d",
+          "bytes": 2785048,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/gota-70.glb"
+        },
+        "blend": {
+          "sha256": "d31005a1fd1651bfefc43adbb05bd617f07686ea3ee1802b1db57759f04a99be",
+          "bytes": 2831782,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/gota-70.blend"
+        },
+        "studio": {
+          "sha256": "9e700fb8b58cba41be4b3b120b056a8cc8b54f5bfdefb16a794998cf63f87bb1",
+          "bytes": 138354,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/gota-70-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "grao-70",
+      "nome": "Mesa de centro Arboreal em grão",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/grao-70/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 70.0,
+        "largura": 35.0,
+        "altura": 23.5
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "5e711cee7b7dc069c909c9abc53b3c4178480dd3a9ca390678cee35285fffff1",
+          "bytes": 2793004,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/grao-70.glb"
+        },
+        "blend": {
+          "sha256": "2fd8ab87e52bdd1acf51a027a27b3486a466fc735546819e372e810dd22b3182",
+          "bytes": 2838434,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/grao-70.blend"
+        },
+        "studio": {
+          "sha256": "da5222f7fb647e696ea727936d44c052155a6bb6eda5a2c8297643193e41dbd7",
+          "bytes": 118841,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/grao-70-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "inteiro-350",
+      "nome": "Banco Arboreal de tronco inteiro",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/inteiro-350/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 350.0,
+        "largura": 112.0,
+        "altura": 46.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "66059a7c43d4998b590439e585c13a94da03f6beead074ada66409104281b1e3",
+          "bytes": 2758196,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/inteiro-350.glb"
+        },
+        "blend": {
+          "sha256": "389e72d118fd54212b9d9811776870eb0885e25b45566bd3ec558c0255f82b97",
+          "bytes": 2815845,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/inteiro-350.blend"
+        },
+        "studio": {
+          "sha256": "b64b46d537743ac42b6e788295592fdc1be6e64cc4f858b47896686927009c07",
+          "bytes": 129280,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/inteiro-350-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "larga-189",
+      "nome": "Mesa ampla Arboreal de madeira maciça",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/larga-189/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 189.0,
+        "largura": 165.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "405308216d56042c27b434b0e28e86d65e068651f3b02276bf44dd502c2d4fe7",
+          "bytes": 2796900,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/larga-189.glb"
+        },
+        "blend": {
+          "sha256": "3ecd0825fc5b2175d87bc5968b49bf1160da9b2803ab2d746b29d00123944710",
+          "bytes": 2829295,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/larga-189.blend"
+        },
+        "studio": {
+          "sha256": "a1bd4cc5abac1c6470149f655a521b287040883d99b6213fb9af7ba2d7449f8b",
+          "bytes": 164840,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/larga-189-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "linear-240",
+      "nome": "Tampo longo Arboreal com lateral reta",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/linear-240/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 240.0,
+        "largura": 34.0,
+        "altura": 4.5
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "cf0407670e189236c5decd1f39492333cab0ff757a936ecf780170aa0baa5227",
+          "bytes": 2761084,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/linear-240.glb"
+        },
+        "blend": {
+          "sha256": "78c9b00ed015bcebf38909747ef9859341500fce6c2a9a438eb00f12d739951b",
+          "bytes": 2825469,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/linear-240.blend"
+        },
+        "studio": {
+          "sha256": "fb06ecda5ad4d42f539b68f1bfdd56b39ef711a6653593285e796f2040e64131",
+          "bytes": 88722,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/linear-240-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "margem-110",
+      "nome": "Tampo Arboreal com borda livre",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/margem-110/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 110.0,
+        "largura": 61.0,
+        "altura": 6.5
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "939747821aad87f5f00669e9acc82e76b992c2c4a5413352db9543268d40d1eb",
+          "bytes": 2762268,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/margem-110.glb"
+        },
+        "blend": {
+          "sha256": "35a18e7a5704150843b5b01d7286e4819758e7ae633d2f6d49210c47c777f6d3",
+          "bytes": 2826779,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/margem-110.blend"
+        },
+        "studio": {
+          "sha256": "dc03a0b246c26fa42616c62cbc7f430076d253c404670fb512f5efeac6148a42",
+          "bytes": 136948,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/margem-110-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mc-110",
+      "nome": "Mesa de centro Arboreal com oco natural",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mc-110/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 110,
+        "largura": 73,
+        "altura": 33
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "929d16ca20939c27a3469ec29a511018ff901ddfbfc808f6128207216f596576",
+          "bytes": 2877928,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-110.glb"
+        },
+        "blend": {
+          "sha256": "207352dfcae6765fec73faccb298ed623953f5fa77cc2d08c2f4be328e531967",
+          "bytes": 2899768,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-110.blend"
+        },
+        "studio": {
+          "sha256": "7798d51523b2b425912dad7d2556b976612c6904165d78c0dc14e5475d235d32",
+          "bytes": 171531,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-110-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mc-120",
+      "nome": "Mesa de centro reta Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mc-120/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 120,
+        "largura": 65,
+        "altura": 35
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "5a803c41376b5a008b023a475aa5fd5baa1760aeb746aa31fa4c6f9d20efa49b",
+          "bytes": 2824184,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-120.glb"
+        },
+        "blend": {
+          "sha256": "888250e43f0763e09285851ddce11c9b842ba217912084ce62f99ed4c3344e71",
+          "bytes": 2821367,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-120.blend"
+        },
+        "studio": {
+          "sha256": "cf0fe78c4e8738c1d713812a4eb28642147381a91abd9f5464a92e92d48fb4f6",
+          "bytes": 173628,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-120-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mc-130",
+      "nome": "Mesa de centro Arboreal em bloco",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mc-130/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 130,
+        "largura": 78,
+        "altura": 34
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "c5dfbee218d05ee9201911eebd253843a6931c306873af786f8a95f49846b171",
+          "bytes": 2844096,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-130.glb"
+        },
+        "blend": {
+          "sha256": "a63dc5c230699084bdbc10141775a6c905e45a934bc7d37814e371a9db616fb2",
+          "bytes": 2876316,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-130.blend"
+        },
+        "studio": {
+          "sha256": "941e9fe0cebd4cef83407d0ea3cf3b28fdd47cb42f7c41b16ae9128633e92d5b",
+          "bytes": 167973,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-130-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mc-140",
+      "nome": "Mesa de centro Arboreal sem brancal com oco",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mc-140/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 140,
+        "largura": 75,
+        "altura": 34
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "6ba7454bce25387d8e1967355a41119299e3373f831db47635f3f2cf62b549ba",
+          "bytes": 2841820,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-140.glb"
+        },
+        "blend": {
+          "sha256": "eae9807037380a6a7f8f4156656480910577f93ffa58fa281edb341a5810a9d9",
+          "bytes": 2863695,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-140.blend"
+        },
+        "studio": {
+          "sha256": "1e14e7531c612c67ff5930bba11e779ecf2cd7818c3b87b943e7b889ca5ba8bf",
+          "bytes": 165993,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-140-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mc-145",
+      "nome": "Mesa de centro Arboreal com fenda e oco",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mc-145/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 145,
+        "largura": 78,
+        "altura": 36
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "58d8e02b41c2a70d543990fb1b0ac18492ee013ab6197e0b56c6fa910124b4af",
+          "bytes": 2887624,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-145.glb"
+        },
+        "blend": {
+          "sha256": "dc92922bb61ac148d1add5070fc7518a8e8360a08daf404c5d82d0c61a07a427",
+          "bytes": 2910155,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-145.blend"
+        },
+        "studio": {
+          "sha256": "ff571b0c2c28122c43835000686b07623c8381cf0a99c756442b4aad132e4a1c",
+          "bytes": 167849,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-145-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mc-85",
+      "nome": "Mesa de centro em tora oca Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mc-85/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 85,
+        "largura": 80,
+        "altura": 34
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "0250da2e2eec3a1c7920ea2d68cb5cbcb5c4caf1885d0994b38c84bd826100ff",
+          "bytes": 2452944,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-85.glb"
+        },
+        "blend": {
+          "sha256": "3a6320d497986ff29c62831e904111ef651700709b2bd601d8ee01a840a32fb7",
+          "bytes": 2536976,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-85.blend"
+        },
+        "studio": {
+          "sha256": "cc6a5483a276d84b17ef888e563e42c428869da4581b0ae10758e5e3fdd852ea",
+          "bytes": 176087,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-85-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mc-95",
+      "nome": "Mesa de centro Arboreal em tora",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mc-95/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 95,
+        "largura": 86,
+        "altura": 32
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "cb1b1174f295cfcdb9d7c0f2aac8beebe60a74eeb94056d655290d938ba50875",
+          "bytes": 2392988,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-95.glb"
+        },
+        "blend": {
+          "sha256": "d725352d11004ca6c255c4ad7e5b9da6c5071acc8f96bc24782bfca92d994382",
+          "bytes": 2480066,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-95.blend"
+        },
+        "studio": {
+          "sha256": "aa0b941e6f5fb0d9327a0a36524c22c3dee73f00896b508abccd5269d7e984b8",
+          "bytes": 178266,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mc-95-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "meia-272",
+      "nome": "Banco Arboreal de meia tora",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/meia-272/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 272.0,
+        "largura": 40.0,
+        "altura": 45.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "10a79b030e8b5620385c13e7e836961e269144c4e33a216f5da090cb9c4559c3",
+          "bytes": 2817520,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/meia-272.glb"
+        },
+        "blend": {
+          "sha256": "a70c88663a7cf524f3f221c00f098fa43b50638acddb15ee8ec050cb7e0d107e",
+          "bytes": 2851015,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/meia-272.blend"
+        },
+        "studio": {
+          "sha256": "7bdab7cd8e7e1c794efe3bb4219279b10d6292b34dbf7e8c63ffc7c723b34c74",
+          "bytes": 97244,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/meia-272-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-180",
+      "nome": "Mesa de jantar Arboreal com uma borda reta",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-180/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 180,
+        "largura": 88,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "d33ebc0ab16e342be5590ca653c9de633105035c22499cfea1f2862e5b1f65b2",
+          "bytes": 2995960,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-180.glb"
+        },
+        "blend": {
+          "sha256": "6888a0450f7c19c571b890ffba3f4e1c43b0f4b5267379184ebfec78e684774d",
+          "bytes": 2880637,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-180.blend"
+        },
+        "studio": {
+          "sha256": "16f81067faa1d5ecc36854aacb52348c4320d73728d61536a220291c998bb33b",
+          "bytes": 132562,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-180-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-190",
+      "nome": "Mesa Clean Arboreal sem brancal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-190/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 190,
+        "largura": 93,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "e284529ed928b78b22ff9fd73cd2e58e952948b678992649fc2b471a8ed3af41",
+          "bytes": 2967800,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-190.glb"
+        },
+        "blend": {
+          "sha256": "cef40af5b82e6f9b75e7d36c6f35bc827363a3a5212d4224f05e342053fe5cbf",
+          "bytes": 2829019,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-190.blend"
+        },
+        "studio": {
+          "sha256": "befc6932d853f29c44695a2766158f495ed3b8af81b88eb20cd585199ef0674b",
+          "bytes": 135867,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-190-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-200",
+      "nome": "Mesa de jantar reta Arboreal com brancal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-200/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 200,
+        "largura": 95,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "42d1ae285a7e81f7b093dd23755c9a3940cb6583c19f9a5de7cac09f766dc38b",
+          "bytes": 2985240,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-200.glb"
+        },
+        "blend": {
+          "sha256": "cfff0aab24a13d8dee3d44759010da327a0689cad0eada4dfa1b739a6c1aa639",
+          "bytes": 2853484,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-200.blend"
+        },
+        "studio": {
+          "sha256": "82b806c8b95d8358e3e3c79e093545e29c42b2e5dfde82787b5f993b57ba2218",
+          "bytes": 138320,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-200-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-210",
+      "nome": "Mesa Arboreal com borda orgânica e reta",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-210/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 210,
+        "largura": 96,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "cd9a8d0f0905e4013dff6147680f747b86c24c10b13240455758d6060b4187d5",
+          "bytes": 2991952,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-210.glb"
+        },
+        "blend": {
+          "sha256": "4081ef037d0c6df965de8af99393c242a81d481a0a38661ed9d8610aa9398d93",
+          "bytes": 2872225,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-210.blend"
+        },
+        "studio": {
+          "sha256": "7a67c9edbdcdc1bc04c43a64d0c8bcc61d54647bec11d3f577d0679c02376a6f",
+          "bytes": 131135,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-210-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-230",
+      "nome": "Mesa Arboreal com uma borda de casca para cima",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-230/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 230,
+        "largura": 98,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "d4e065c57b78844359223ecbf40851ccd9e15254340fe2bfe95c1e607d117178",
+          "bytes": 2993724,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-230.glb"
+        },
+        "blend": {
+          "sha256": "b7cde7ee47d575fc383c250f9465661f44f8b068963378d49afac7e86ca4e67a",
+          "bytes": 2874586,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-230.blend"
+        },
+        "studio": {
+          "sha256": "1277b71be9680bb5c24612c4a42ea8b770e3eed3b7204ff6adf41bc6ebf0ff70",
+          "bytes": 130475,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-230-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-245",
+      "nome": "Mesa Clean Arboreal sem brancal com fenda",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-245/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 245,
+        "largura": 101,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "e55f163fd1be88a8f6da628e516ee3aa663de229e6720c9763e799f861f3af65",
+          "bytes": 2950460,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-245.glb"
+        },
+        "blend": {
+          "sha256": "960720c7e84e7cb40fa1603271273359c247c8d17c2b45562339cf0e89cc24d8",
+          "bytes": 2849219,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-245.blend"
+        },
+        "studio": {
+          "sha256": "59c8b1186feb83134f05b030e8a4f634aba8896f85df6522d7684a1173486539",
+          "bytes": 128952,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-245-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-250",
+      "nome": "Mesa de jantar chanfrada Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-250/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 250,
+        "largura": 103,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "0061546bd69131a11f607fffbaa334b45ad7905dfeea76ada9a4f63363731ded",
+          "bytes": 2984672,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-250.glb"
+        },
+        "blend": {
+          "sha256": "d6828131e096dd6d6aceaeb4ec201143ca3961902e3df542498d12ff5dcc4194",
+          "bytes": 2856529,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-250.blend"
+        },
+        "studio": {
+          "sha256": "0a65886a910dd7bf360b0de7007d3268ee3e5ffa52e3982ef914cda38cc61e17",
+          "bytes": 131239,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-250-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-260",
+      "nome": "Mesa Clean Arboreal de madeira maciça",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-260/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 260,
+        "largura": 105,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "660b54faed7607677285add7a7f3ea00126fce0c08f061a3084b68316360e29c",
+          "bytes": 3000144,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-260.glb"
+        },
+        "blend": {
+          "sha256": "7b014cbbaf0cef56fac965a387f360fd925d89326d163b1daa59885dc93e31e6",
+          "bytes": 2859473,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-260.blend"
+        },
+        "studio": {
+          "sha256": "b09ee3b64a1cc5e0a53b4ca288f506865791d57ced89f0cfb13206304baf9e76",
+          "bytes": 127383,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-260-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-270",
+      "nome": "Mesa de jantar Arboreal com fenda",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-270/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 270,
+        "largura": 106,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "19df418b6085f0d2dc56affa7ef5024bcb597f9880aaaaee87232f173f520415",
+          "bytes": 2981076,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-270.glb"
+        },
+        "blend": {
+          "sha256": "2be375f15307c5fdb974ffcdb8a42efe18aa610ccc156a48425dd82ffa716a77",
+          "bytes": 2913412,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-270.blend"
+        },
+        "studio": {
+          "sha256": "d5224a934f08703e1d1cee50bbed41b19c18d441e4e3e45e676bd1e14291be48",
+          "bytes": 126830,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-270-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-275",
+      "nome": "Mesa Clean Arboreal com fenda e oco",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-275/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 275,
+        "largura": 105,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "16261688c66fa7a9d7149994f4ddbe6d58a686aaa19ddbf793c339d9cd529aa4",
+          "bytes": 2990540,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-275.glb"
+        },
+        "blend": {
+          "sha256": "f8f50a99a09f62e1166fa004458eb6af3934a96d8921004dbdd285edd1f8dc2e",
+          "bytes": 2881719,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-275.blend"
+        },
+        "studio": {
+          "sha256": "adf0740cb67ac3fd65bad0e9ea1f76df865075621c7953da8aac67290a2eb00a",
+          "bytes": 126677,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-275-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-280",
+      "nome": "Mesa Clean Arboreal com fenda",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-280/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 280,
+        "largura": 106,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "2341b8112d0359e95bb1cd9f12e4c253213f89ec022a31c8d0d430f593ac737d",
+          "bytes": 2986240,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-280.glb"
+        },
+        "blend": {
+          "sha256": "08e9734ea34db11ac857c7bc743b88c98adcfd85cfa89490bf3b090cb1dbea42",
+          "bytes": 2885036,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-280.blend"
+        },
+        "studio": {
+          "sha256": "02e4d5bddb1c7be552955b66dbde6f98bbc1699b67fa7f48dcdd46c448d9530c",
+          "bytes": 125631,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-280-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-290",
+      "nome": "Mesa de jantar Arboreal com oco natural",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-290/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 290,
+        "largura": 109,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "f1375319a69ab4f82691de35ac0fcb62e53a5d89c63508cb6972cc0b4aabd772",
+          "bytes": 2987464,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-290.glb"
+        },
+        "blend": {
+          "sha256": "b5f4a1283640e219e33aba15f7395adb52a273d7a827d070e26edb91cbb13f36",
+          "bytes": 2922956,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-290.blend"
+        },
+        "studio": {
+          "sha256": "ea1aa4912cdd2c4ce9b56c322f4361f702e59a10013e3360d09bf2685604eb91",
+          "bytes": 124592,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-290-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-300",
+      "nome": "Mesa de jantar orgânica Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-300/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 300,
+        "largura": 110,
+        "altura": 76
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "500dc6f2d752e78021e98e992763af3299561d42272cda413b13e06881ae15e7",
+          "bytes": 2997024,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-300.glb"
+        },
+        "blend": {
+          "sha256": "5ace6504522da9d221e741e1aaa47cd6fae31252c64e7d015ea964ee3ebeb482",
+          "bytes": 2892399,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-300.blend"
+        },
+        "studio": {
+          "sha256": "9e3032e5eaf724a54ee75270b873a66907111e4b636e478de7ecfaffc22dc0b6",
+          "bytes": 119247,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-300-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-310",
+      "nome": "Mesa de jantar Arboreal com fenda e oco",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-310/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 310,
+        "largura": 113,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "18c90627798759cde6b132e7614d1ded918d7530b077c09ac9f8ce1939326036",
+          "bytes": 3030700,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-310.glb"
+        },
+        "blend": {
+          "sha256": "02f755f05f8081a4c121797e5ec9c8c556d4cbebca6ff0b6b902cd697cc1de5c",
+          "bytes": 2952543,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-310.blend"
+        },
+        "studio": {
+          "sha256": "bb456d62fc6c763ac68054a598b930f0d06faa08e4e6a4d0fd2f61bc17cbaeb0",
+          "bytes": 121954,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-310-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-320",
+      "nome": "Mesa orgânica Arboreal sem brancal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-320/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 320,
+        "largura": 114,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "28ad6d91bd8d6beff6f48cb430c3eed9c243d428d8965c11cd2cad626dc947a7",
+          "bytes": 2969412,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-320.glb"
+        },
+        "blend": {
+          "sha256": "056b798370a641f48afe70fb8dd871c69771624879cd6e3e66681b9fc4f92b06",
+          "bytes": 2862218,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-320.blend"
+        },
+        "studio": {
+          "sha256": "7203621d50a2a1b39eab55a1e50bca11ca48e3de0ea929c7dcfc6a1688de3e34",
+          "bytes": 120904,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-320-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-340",
+      "nome": "Mesa de jantar Arboreal em duas pranchas",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-340/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 340,
+        "largura": 124,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "71c72b355534ca1204f27f0649f31f4f13cd06e223a826190c2ff6eb893c4506",
+          "bytes": 3107812,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-340.glb"
+        },
+        "blend": {
+          "sha256": "2bc100921dbfa5a527600fb85d825f089073eadcfbb117d7b148b7500a8f497e",
+          "bytes": 2907946,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-340.blend"
+        },
+        "studio": {
+          "sha256": "6a5c6f94989a7a155fa1a78b6800116dd4b85499d1068f90ea9fa7e37c070f5a",
+          "bytes": 122724,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-340-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "mj-360",
+      "nome": "Mesa Clean Arboreal em duas pranchas",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/mj-360/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 360,
+        "largura": 130,
+        "altura": 77
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "0dcbee99fe05e780cd7d50e745c29de8b6da98496bcff26b0c3ed4cdc612de87",
+          "bytes": 3111384,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-360.glb"
+        },
+        "blend": {
+          "sha256": "601d579498032c01e55e7f9ceeafc88c5826394da3616ab70b19bd8922db3486",
+          "bytes": 2864532,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-360.blend"
+        },
+        "studio": {
+          "sha256": "0eca39d2d8f4f2aa6842860a81d3342fda3f30cb735d0bc8e49532392bb58842",
+          "bytes": 124359,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/mj-360-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ml-42",
+      "nome": "Mesa lateral Arboreal em tora",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ml-42/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 42,
+        "largura": 42,
+        "altura": 49
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "5ca03f95273c7b828f66755b6d99c8832c316a1d5bd04cbe35cf1473b5be7f30",
+          "bytes": 2425632,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ml-42.glb"
+        },
+        "blend": {
+          "sha256": "1b12ebef459c5a40bc8f20e6963f06cc964b1b5d3a6acfea1ebee3e7c373789c",
+          "bytes": 2511939,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ml-42.blend"
+        },
+        "studio": {
+          "sha256": "79d6a17d6b30cb94f28bc33868a42922ce47299647d70aaa8d88b4fa4f164f94",
+          "bytes": 139943,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ml-42-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "natural-120",
+      "nome": "Mesa de jantar compacta Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/natural-120/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 120.0,
+        "largura": 107.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "bc10d673f5971c1b67e3287336ea5637234f10efa263280d1501cf16dc2bf967",
+          "bytes": 2794516,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/natural-120.glb"
+        },
+        "blend": {
+          "sha256": "8a94697bba68d7587341a7efaca755bea4f27e042cb5a2566fcf1fdbf30f391d",
+          "bytes": 2832355,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/natural-120.blend"
+        },
+        "studio": {
+          "sha256": "a4d9cf9a9ec8877193cd4018307aaf606967c7646f943c0e1bc8af107d6a842a",
+          "bytes": 145390,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/natural-120-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "orla-200",
+      "nome": "Tampo Arboreal em prancha de dois metros",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/orla-200/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 200.0,
+        "largura": 30.0,
+        "altura": 7.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "b140949a220d6740016a57587ca07499aba5fe00de429e2ccc04c7d6a851587e",
+          "bytes": 2762248,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/orla-200.glb"
+        },
+        "blend": {
+          "sha256": "e6318713c907a3dd26b2f506f14c7b4807fd7d35492695d02edaf37537904f3f",
+          "bytes": 2831477,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/orla-200.blend"
+        },
+        "studio": {
+          "sha256": "a4e70eff1cae66a6e54174f70e7d9335b7340ae33da4f7f2d424307e31f579bb",
+          "bytes": 92671,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/orla-200-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "poltrona-61",
+      "nome": "Poltrona Arboreal com encosto suspenso",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/poltrona-61/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 61.0,
+        "largura": 56.0,
+        "altura": 72.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "d121c67865fb4dc3f695728e54665e1db6aed69e83e895fef1fbd431cfacc92b",
+          "bytes": 2738728,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/poltrona-61.glb"
+        },
+        "blend": {
+          "sha256": "4f2e84c5bd5bcca56bafbf87bb0ad2027e90dd577f2862bed4893961264fcda5",
+          "bytes": 2795958,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/poltrona-61.blend"
+        },
+        "studio": {
+          "sha256": "8d21b3827de1e43eb646d220b0e9e84b650969c439407ca674f0a8339742d570",
+          "bytes": 146999,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/poltrona-61-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "poltrona-75",
+      "nome": "Poltrona Arboreal com braços inteiros",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/poltrona-75/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 75.0,
+        "largura": 73.0,
+        "altura": 68.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "620d6d8eb4335ce3f951206067e71a6a9c4ac75f81df4aee4339cd5ddddd747a",
+          "bytes": 2715624,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/poltrona-75.glb"
+        },
+        "blend": {
+          "sha256": "1470c22e50338ba3bd7192bb84a7d3330f8541d76774d493f57f947bfa5c0787",
+          "bytes": 2788065,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/poltrona-75.blend"
+        },
+        "studio": {
+          "sha256": "c591cdc6514d3034bb7f7660eaa324e2969cd7af3d8bc89a8686a7fb91880b9c",
+          "bytes": 154570,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/poltrona-75-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ponte-275",
+      "nome": "Banco Arboreal com laterais inteiras",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ponte-275/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 275.0,
+        "largura": 70.0,
+        "altura": 46.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "096dd5f455ec3fa285066c710e91e93a7a4b1de5639323dc8e058014556bed60",
+          "bytes": 2721712,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ponte-275.glb"
+        },
+        "blend": {
+          "sha256": "e9c4c23838f5087da3730b08c2961b3f6823a0498ac0519ec476b8a82e77877e",
+          "bytes": 2796001,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ponte-275.blend"
+        },
+        "studio": {
+          "sha256": "052c8658c16a74b5d9c77eaed22422ec2746c91d8ca6e3226aa4884cff4221b8",
+          "bytes": 116259,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ponte-275-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "prancha-80",
+      "nome": "Mesa de centro Arboreal de prancha baixa",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/prancha-80/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 80.0,
+        "largura": 40.0,
+        "altura": 31.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "daa4f121ffd88c5ed26c5670aaff48c413c53de76a0c483cdfd08186834a8904",
+          "bytes": 2792260,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/prancha-80.glb"
+        },
+        "blend": {
+          "sha256": "2b4544d780d5bbedbe068e7ace181c1015c139c0ffa6cd341e39234b3bbe4655",
+          "bytes": 2835186,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/prancha-80.blend"
+        },
+        "studio": {
+          "sha256": "d686ec38b0e00bce6a9e66dc2d03d758f040d6385804385da1c92f5c5ccebfac",
+          "bytes": 148582,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/prancha-80-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "prisma-44",
+      "nome": "Bloco Arboreal em prisma vertical",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/prisma-44/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 44.0,
+        "largura": 44.0,
+        "altura": 70.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "5d61e60ecdfeb9f3cd85e5aabbcaa29bd74ab35c9585cf69ce95c82818f36eaa",
+          "bytes": 2694340,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/prisma-44.glb"
+        },
+        "blend": {
+          "sha256": "225b7cb09e5733060592ad75c69eed8b5b0d54ef324fb4f4c02963d11aa08605",
+          "bytes": 2779353,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/prisma-44.blend"
+        },
+        "studio": {
+          "sha256": "122f48a3b50c49f3b906781386e5898e99f888aad6ef13490e2b4698cf04e4e6",
+          "bytes": 140838,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/prisma-44-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "radicular-135",
+      "nome": "Mesa de centro Arboreal de raiz compacta",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/radicular-135/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 135.0,
+        "largura": 134.0,
+        "altura": 41.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "ed00a01de7f3c9ea6727784a8e023bea61b8c44c0f9b2e6911ba6ede19865f1f",
+          "bytes": 3458740,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/radicular-135.glb"
+        },
+        "blend": {
+          "sha256": "fb6764527e14aba6fde0b853fb9d0a9c02a5546075db75286369c04ab57ef17f",
+          "bytes": 3250379,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/radicular-135.blend"
+        },
+        "studio": {
+          "sha256": "195e8bc122d47f8d60a98caec64fbe2e013a7611c1508d9ae029162f61fa3bb0",
+          "bytes": 211904,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/radicular-135-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "radicular-220",
+      "nome": "Mesa de centro Arboreal de raiz ampla",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/radicular-220/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 220.0,
+        "largura": 190.0,
+        "altura": 48.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "3543dc1863466c53750084bc8246d16ee0e01fd1a1867319e8801fa42d8823b8",
+          "bytes": 3698688,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/radicular-220.glb"
+        },
+        "blend": {
+          "sha256": "64949d1f57ac24f4fe55a2baf7de58c19d923f11f8c90cf1d90fd16da04a5b3a",
+          "bytes": 3404983,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/radicular-220.blend"
+        },
+        "studio": {
+          "sha256": "f9911aa3b92c47871241b6a88632a43e3d82b94f21b7758fbbf351951205e7e2",
+          "bytes": 184510,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/radicular-220-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "raiz-79",
+      "nome": "Tampo Arboreal de raiz alongada",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/raiz-79/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 79.0,
+        "largura": 47.0,
+        "altura": 5.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "2324910e58f84403219d0d93de61442a457c4943d71a24d3af9e94c220ffdf72",
+          "bytes": 2453716,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/raiz-79.glb"
+        },
+        "blend": {
+          "sha256": "af7365e994ee7fc23ff1d382120c203d924b9d7542b83721057dae3fec3994af",
+          "bytes": 2527373,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/raiz-79.blend"
+        },
+        "studio": {
+          "sha256": "bafb7c990fb822bc39356bffb172e0ef74798e2a9248cc60a4e690e133c64fdd",
+          "bytes": 129690,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/raiz-79-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "ramo-69",
+      "nome": "Tampo Arboreal ramificado",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/ramo-69/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 69.0,
+        "largura": 65.0,
+        "altura": 3.5
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "75c4b7f17c6567403d136d8a923129cf90c289ca8d77437eeb5f0b3027620145",
+          "bytes": 2480108,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ramo-69.glb"
+        },
+        "blend": {
+          "sha256": "6d91874b6f2bd386cd8642970414a3543ec2f99ed221641c96242d0f532c7ff8",
+          "bytes": 2558266,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ramo-69.blend"
+        },
+        "studio": {
+          "sha256": "aba66eb8a5892f1ea934535eb7a7395a871cfb31de96a795858658a6c0599098",
+          "bytes": 117378,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/ramo-69-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "recorte-156",
+      "nome": "Banco baixo Arboreal de borda recortada",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/recorte-156/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 156.0,
+        "largura": 64.0,
+        "altura": 35.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "25ca4849a6a6c7204cf03d62aa7d8632c4b0d22f2b17914cdf2be6fcf9e1a9b2",
+          "bytes": 2803472,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/recorte-156.glb"
+        },
+        "blend": {
+          "sha256": "c56df0439d1926759e30f3e86f5adf011eca7d623754d6c8a7c220fc0ea9804d",
+          "bytes": 2820062,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/recorte-156.blend"
+        },
+        "studio": {
+          "sha256": "c8c4c23c99e5f67a7bd6bb4f1a3b72da1f21376e12020ff128b4121ab00c8a6d",
+          "bytes": 131169,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/recorte-156-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "seixo-39",
+      "nome": "Tampo triangular Arboreal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/seixo-39/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 39.0,
+        "largura": 39.0,
+        "altura": 6.5
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "d1b66641bc300ffdfd029918b653255f1569ca38ae2edb1f45ef631c0bcf08b9",
+          "bytes": 2730764,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/seixo-39.glb"
+        },
+        "blend": {
+          "sha256": "964d4798ef5fb52dc87537bb7b710f58de297515a090dfaf2aff0eccd8d013de",
+          "bytes": 2825007,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/seixo-39.blend"
+        },
+        "studio": {
+          "sha256": "afdf82ee145c7a9acf00883cb5ab0981f4874951a8b763063943d6f6cfb218df",
+          "bytes": 186768,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/seixo-39-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "seixo-40",
+      "nome": "Tampo Arboreal de três cantos",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/seixo-40/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 40.0,
+        "largura": 38.0,
+        "altura": 6.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "ddb7f575645c45013ef8fb76da65d4a40901e1b9552dd9055a5ed696189f8952",
+          "bytes": 2725804,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/seixo-40.glb"
+        },
+        "blend": {
+          "sha256": "082ae484ebbed7c73830b7f1f6ac719c09a1f9b99aa1ef2cda5ec4d8c422045a",
+          "bytes": 2817396,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/seixo-40.blend"
+        },
+        "studio": {
+          "sha256": "7aeff115223359b98e5a5359febad08754a0b5c85156d527f4337552e214dc8b",
+          "bytes": 190682,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/seixo-40-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "semente-29",
+      "nome": "Mesa de centro Arboreal em meia esfera",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/semente-29/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 29.0,
+        "largura": 29.0,
+        "altura": 23.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "5772b2babc18bf6ff7f69d0fa8ba7c3d32c79c87099b921208ae8af334d2731c",
+          "bytes": 3014104,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-29.glb"
+        },
+        "blend": {
+          "sha256": "a1673816a8e420e676eb475f68b9d53f9d2907998d1433b4bc6d701ffc4251c0",
+          "bytes": 2654082,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-29.blend"
+        },
+        "studio": {
+          "sha256": "7a4c380649a2c8791d087ee021fc2e247a7841c5b0bce4c9070cb33a084a9854",
+          "bytes": 118287,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-29-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "semente-43",
+      "nome": "Mesa de centro Arboreal em meia esfera baixa",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/semente-43/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 43.0,
+        "largura": 43.0,
+        "altura": 22.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "c5cc56ef7e13be7132f3eee5875decebc08d613fad857ff034d597b5879f8fe4",
+          "bytes": 2983632,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-43.glb"
+        },
+        "blend": {
+          "sha256": "665d4c6b3cd607a4a93b52f3ac723b2dd6e3641edd2456d3db6b4d2366c3b830",
+          "bytes": 2628792,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-43.blend"
+        },
+        "studio": {
+          "sha256": "90a8940c9519630c56d6ed71eddfeb84ecd98ca8aa6015870afb929b5bcb3c14",
+          "bytes": 154296,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-43-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "semente-49",
+      "nome": "Mesa de centro Arboreal de topo ovalado",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/semente-49/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 49.5,
+        "largura": 48.5,
+        "altura": 30.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "79ee61ddf6eb9ec90f9e376a91ae6d0d4aa61bfe5ff6e2921d587572656c4f10",
+          "bytes": 2989880,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-49.glb"
+        },
+        "blend": {
+          "sha256": "3cd0d58b183a0cb0c8917d8d202dd9768caeae111f8a20a13b266cd20da46923",
+          "bytes": 2626696,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-49.blend"
+        },
+        "studio": {
+          "sha256": "fd22f45fae1d453b4f953beba62c7308a72f37083ddaccbc6dec6062a2442d1f",
+          "bytes": 138174,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/semente-49-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "sulco-220",
+      "nome": "Tampo Arboreal de desenho longitudinal",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/sulco-220/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 220.0,
+        "largura": 44.0,
+        "altura": 7.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "0c2460bcb1ec03f4766ed5cab70658cb8471e7503e86a6230fdb60347df05345",
+          "bytes": 2762040,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/sulco-220.glb"
+        },
+        "blend": {
+          "sha256": "034f1de4b039b32c853d3db978cde362e3fcf60202c5a32e9252c57695aad5bd",
+          "bytes": 2826238,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/sulco-220.blend"
+        },
+        "studio": {
+          "sha256": "d82909098ab63c3470424a1442206ea16beff21c37f3378b05a13a41bb69671e",
+          "bytes": 98527,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/sulco-220-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "tora-40",
+      "nome": "Banco Arboreal em tora",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/tora-40/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 40.0,
+        "largura": 40.0,
+        "altura": 45.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "8a73ce0128b96bb9483eb9a0eae76aaad9592190f4b532d4938e87dd103a1f77",
+          "bytes": 2432620,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/tora-40.glb"
+        },
+        "blend": {
+          "sha256": "8387af0f8d30bc88ff06af4b645c0e6bfd248f9175c7b00ff6f80871e146affd",
+          "bytes": 2504647,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/tora-40.blend"
+        },
+        "studio": {
+          "sha256": "591e75cf930f2adb21207ef196d91ba9a6a2476ed19a28496674846708c527d8",
+          "bytes": 147332,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/tora-40-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "trevo-125",
+      "nome": "Mesa de centro Arboreal em bloco orgânico",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/trevo-125/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 125.0,
+        "largura": 125.0,
+        "altura": 34.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "91663d23a87f0357c1b658870352395d915b0c44866b64f335a9e2beb020e446",
+          "bytes": 2402688,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/trevo-125.glb"
+        },
+        "blend": {
+          "sha256": "8289da7ec6cd993121ee0fddba4e3a33f7c57edee5bc72e71d145e4abb45a570",
+          "bytes": 2495183,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/trevo-125.blend"
+        },
+        "studio": {
+          "sha256": "2f100451ad57c70c3958e895670602dab2b504ba85c46c0b188da9344c783381",
+          "bytes": 154514,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/trevo-125-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "triangulo-175",
+      "nome": "Mesa orgânica Arboreal de cantos arredondados",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/triangulo-175/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 175.0,
+        "largura": 147.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "5b11605e39f89afac3ce4bf88f09f55f9e04e944bc7e43797f7465e51d9f3fe6",
+          "bytes": 2744244,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/triangulo-175.glb"
+        },
+        "blend": {
+          "sha256": "25138e9f49db1058552614c539b78af05ce35e799309e7796b5114402c4681b4",
+          "bytes": 2817520,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/triangulo-175.blend"
+        },
+        "studio": {
+          "sha256": "a7cd763b89fa3823f409b45b50313f2372bb07bc463b2d0e8d4a4176f6a86b5c",
+          "bytes": 183171,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/triangulo-175-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "tripe-34",
+      "nome": "Mesa baixa Arboreal sobre três pés",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/tripe-34/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 34.0,
+        "largura": 34.0,
+        "altura": 28.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "63f47173280df07d1d3062023f8e8ce69665bc1b3eebd1e82e70a9828ffc1efd",
+          "bytes": 2770788,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/tripe-34.glb"
+        },
+        "blend": {
+          "sha256": "0802677fe106e3eb27484a962abe633610a5ad417b1bf8f3c95f224c4bedce2b",
+          "bytes": 2817642,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/tripe-34.blend"
+        },
+        "studio": {
+          "sha256": "d2f5bac884933e938eac897413e1485251ec72574254c0bcee7a704deb1ab8dd",
+          "bytes": 136831,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/tripe-34-studio.jpg"
+        }
+      }
+    },
+    {
+      "modelo_id": "veio-102",
+      "nome": "Mesa orgânica Arboreal de veio escuro",
+      "marca": "ArboREAL",
+      "url": "https://www.arboreal.com.br/modelos/veio-102/",
+      "material_representado": "Pequiá acetinado (estudo de material)",
+      "dimensoes_cm": {
+        "comprimento": 102.0,
+        "largura": 114.0,
+        "altura": 75.0
+      },
+      "unidade_3d": "m",
+      "arquivos": {
+        "glb": {
+          "sha256": "38f6aba7c365091e91e29e9b76cd52d7d4b89a3176dcd38b119e83b851a26141",
+          "bytes": 2830648,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/veio-102.glb"
+        },
+        "blend": {
+          "sha256": "a02db68a9464b3b7eb757031fd70b5ce885c65f3d599c438d8fe764b38a35b0d",
+          "bytes": 2843996,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/veio-102.blend"
+        },
+        "studio": {
+          "sha256": "974ab41c278e4128f5670e359d977408475c814d3a3139b483e0024c0ae126a7",
+          "bytes": 145767,
+          "url": "https://img.arboreal.com.br/arbo-arch/pequia-v3/veio-102-studio.jpg"
         }
       }
     }
