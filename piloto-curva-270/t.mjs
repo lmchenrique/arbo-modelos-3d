@@ -1,0 +1,4 @@
+import {createRequire} from 'module';const rq=createRequire(process.env.PW+'/');const {chromium}=rq('playwright-core')
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=metal','--enable-gpu']});const M={antes:'ref/tecnico.glb',pequia2:'ref/atual-curva-270.glb',novo:'saida/curva-270-e8310.glb'}
+for(const [n,m] of Object.entries(M))for(const luz of ['arch','neutra'])for(const v of n=='novo'?['frente','tras','baixo']:['frente']){const p=await b.newPage({viewport:{width:1500,height:950}});const er=[];p.on('console',x=>x.type()=='error'&&er.push(x.text()));p.on('pageerror',e=>er.push(String(e)));await p.goto(`http://127.0.0.1:8931/v.html?m=${m}&luz=${luz}&v=${v}`);await p.waitForFunction('window.R',{timeout:30000});console.log(n,luz,v,JSON.stringify(await p.evaluate('R')),er.filter(x=>!/favicon|404/.test(x)).join('|'));await p.screenshot({path:`../web-${n}-${luz}-${v}.png`});await p.close()}
+await b.close()
