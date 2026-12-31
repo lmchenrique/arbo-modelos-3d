@@ -2,7 +2,7 @@
 
 Reconstrói a mesa a partir de seis fotos da fábrica. O modelo `curva-270` do catálogo não muda.
 
-Arquivos em revisão, fora do catálogo: https://img.arboreal.com.br/arbo-arch/curva-270-r1/ficha.json
+Piloto aprovado em 30/12/2026. Arquivos: https://img.arboreal.com.br/arbo-arch/curva-270-r1/ficha.json. O catálogo só passa a apontar para eles quando o site integrar a revisão.
 
 ## Refazer
 
