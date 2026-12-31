@@ -1,7 +1,7 @@
 import numpy as np,subprocess,tempfile,shutil,os
 from PIL import Image
 S=__import__('os').environ['PILOTO']+'/';d=np.load(S+'malha-skp.npz');v=d['v'].copy();uv=d['uv'];F=[[int(i) for i in q if i>=0] for q in d['f']];M=d['m']
-y0,y1=-.366,.034;x0,x1=2.205,2.285;e=.03
+y0,y1=-.366,.034;x0,x1=2.235,2.305;e=.03
 c=np.array([(v[:,0].min()+v[:,0].max())/2,(v[:,1].min()+v[:,1].max())/2,0]);v-=c
 # une vértices coincidentes: SketchUp precisa de arestas compartilhadas para suavizar
 k=np.round(v/2e-4).astype(int);_,ix,inv=np.unique(k,axis=0,return_index=True,return_inverse=True);inv=inv.ravel();P=v[ix]

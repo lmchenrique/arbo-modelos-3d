@@ -26,11 +26,11 @@ def peca(malha,larg,forca=1.):
     o=bpy.data.objects.new('Tampo e perna curva',me);bpy.context.collection.objects.link(o);me.shade_smooth();me.set_sharp_from_angle(angle=math.radians(48))
     return o
 def base():
-    y0,y1=-.366,.034;x0,x1=2.205,2.285;e=.03;pol=[(y0,.70),(y0,0),(y1,0),(y1,.70),(y1-e,.70),(y1-e,e),(y0+e,e),(y0+e,.70)]
+    y0,y1=-.366,.034;x0,x1=2.235,2.305;e=.03;pol=[(y0,.70),(y0,0),(y1,0),(y1,.70),(y1-e,.70),(y1-e,e),(y0+e,e),(y0+e,.70)]
     v=[(x,a,b) for x in (x0,x1) for a,b in pol];f=[tuple(range(8))[::-1],tuple(range(8,16))]+[(i,(i+1)%8,8+(i+1)%8,8+i) for i in range(8)]
     # faces U côncavas: dividir em três retângulos
     q=[(0,1,6,7),(1,2,5,6),(2,3,4,5)];f=[t[::-1] for t in q]+[tuple(8+i for i in t) for t in q]+f[2:]
-    me=bpy.data.meshes.new('Pé U 80x30');me.from_pydata(v,[],f);o=bpy.data.objects.new('Pé U 80x30',me);bpy.context.collection.objects.link(o);me.materials.append(metal())
+    me=bpy.data.meshes.new('Pé U 70x30');me.from_pydata(v,[],f);o=bpy.data.objects.new('Pé U 70x30',me);bpy.context.collection.objects.link(o);me.materials.append(metal())
     bpy.context.view_layer.objects.active=o;bpy.ops.object.select_all(action='DESELECT');o.select_set(True);bpy.ops.object.mode_set(mode='EDIT');bpy.ops.mesh.select_all(action='SELECT');bpy.ops.mesh.normals_make_consistent(inside=False);bpy.ops.object.mode_set(mode='OBJECT')
     b=o.modifiers.new('Quina','BEVEL');b.width=.0025;b.segments=3;b.limit_method='ANGLE';b.angle_limit=math.radians(60);me.shade_smooth();o.modifiers.new('Normais','WEIGHTED_NORMAL').keep_sharp=True;return o
 def area(p,alvo,t,e,cor=(1,1,1)):
